@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: seo
 tags: ["Core Web Vitals", "Tốc độ website", "Technical SEO"]
 service: seo
+cover: { id: 12969403, slug: "close-up-shot-of-a-laptop-computer-12969403", alt: "Laptop hiển thị biểu đồ phân tích hiệu suất website" }
 faq:
   - q: "PageSpeed Insights báo điểm thấp nhưng Search Console báo đạt, tin cái nào?"
     a: "Tin dữ liệu thực tế (field data) trong Search Console và phần 'Khám phá trải nghiệm của người dùng thực' của PageSpeed Insights. Điểm Lighthouse là phép đo mô phỏng, chỉ dùng để tìm nguyên nhân."

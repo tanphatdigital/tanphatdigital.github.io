@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: seo
 tags: ["Internal link", "Cấu trúc website", "Content SEO"]
 service: seo
+cover: { id: 5842061, slug: "cutout-paper-appliques-of-hand-with-magnifier-and-chart-5842061", alt: "Hình minh họa kính lúp và biểu đồ tìm kiếm" }
 faq:
   - q: "Mỗi bài viết nên có bao nhiêu internal link?"
     a: "Không có con số cố định. Hãy đặt link ở nơi người đọc thực sự cần thông tin thêm. Với bài 1.000–1.500 chữ, thường 3–8 liên kết nội bộ là hợp lý."

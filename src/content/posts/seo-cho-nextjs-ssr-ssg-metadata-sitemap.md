@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: seo
 tags: ["Next.js", "Technical SEO", "Lập trình"]
 service: seo
+cover: { id: 1972464, slug: "javascript-code-1972464", alt: "Mã JavaScript trên màn hình soạn thảo" }
 faq:
   - q: "Next.js có tốt cho SEO không?"
     a: "Có, nếu nội dung được render phía server hoặc dựng tĩnh. Rủi ro SEO chỉ xuất hiện khi nội dung chính được tải bằng JavaScript phía client sau khi trang hiển thị."

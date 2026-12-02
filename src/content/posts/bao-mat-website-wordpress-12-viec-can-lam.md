@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: cong-nghe-web
 tags: ["WordPress", "Bảo mật", "Bảo trì website"]
 service: maintain
+cover: { id: 1102797, slug: "programming-codes-screengrab-1102797", alt: "Đoạn mã nguồn trên màn hình máy tính" }
 faq:
   - q: "Website nhỏ có bị hacker nhắm tới không?"
     a: "Có. Phần lớn cuộc tấn công WordPress là tự động: bot quét hàng loạt website tìm plugin có lỗ hổng, không phân biệt website lớn hay nhỏ."

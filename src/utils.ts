@@ -3,7 +3,10 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 export type Post = CollectionEntry<'posts'>;
 
 export async function getPosts(): Promise<Post[]> {
-  const posts = await getCollection('posts', ({ data }) => !data.draft);
+  // Bài có pubDate trong tương lai sẽ tự xuất hiện ở lần build sau ngày đó (cron chạy mỗi sáng).
+  // Ngày đăng hiểu theo giờ Việt Nam (UTC+7)
+  const now = Date.now() + 7 * 3600 * 1000;
+  const posts = await getCollection('posts', ({ data }) => !data.draft && data.pubDate.valueOf() <= now);
   return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
@@ -37,4 +40,9 @@ export function relatedPosts(current: Post, all: Post[], limit = 3): Post[] {
     .sort((a, b) => b.s - a.s || b.p.data.pubDate.valueOf() - a.p.data.pubDate.valueOf())
     .slice(0, limit)
     .map((x) => x.p);
+}
+
+export function pexels(id: number, w = 1200, h?: number): string {
+  const base = `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
+  return h ? `${base}&h=${h}&fit=crop` : base;
 }

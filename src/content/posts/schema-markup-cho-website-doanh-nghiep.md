@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: seo
 tags: ["Schema", "Dữ liệu có cấu trúc", "Technical SEO"]
 service: seo
+cover: { id: 270360, slug: "turned-on-computer-monitor-displaying-text-270360", alt: "Màn hình máy tính hiển thị mã HTML" }
 faq:
   - q: "Thêm schema có giúp tăng thứ hạng không?"
     a: "Schema không trực tiếp đẩy thứ hạng. Nó giúp Google hiểu chính xác nội dung và có thể giúp trang đủ điều kiện hiển thị kết quả nhiều định dạng, từ đó cải thiện tỉ lệ nhấp."

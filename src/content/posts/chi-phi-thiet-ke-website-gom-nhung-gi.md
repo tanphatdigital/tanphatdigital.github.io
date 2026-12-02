@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: cong-nghe-web
 tags: ["Chi phí website", "Báo giá", "Thiết kế website"]
 service: contact
+cover: { id: 4173195, slug: "businessman-singing-a-contract-4173195", alt: "Doanh nhân ký hợp đồng thiết kế website" }
 faq:
   - q: "Vì sao cùng một website mà các nơi báo giá chênh nhau nhiều?"
     a: "Vì phạm vi công việc khác nhau: dùng theme có sẵn hay thiết kế riêng, có viết nội dung và tối ưu SEO không, có bảo hành và bàn giao mã nguồn không. Hãy so sánh theo hạng mục, không so tổng tiền."

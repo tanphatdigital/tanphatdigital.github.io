@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 category: seo
 tags: ["Google Search Console", "Lập chỉ mục", "Technical SEO"]
 service: seo
+cover: { id: 185576, slug: "analytics-text-185576", alt: "Màn hình phân tích dữ liệu truy cập website" }
 faq:
   - q: "Bấm 'Yêu cầu lập chỉ mục' nhiều lần có giúp được index không?"
     a: "Hiếm khi. Nếu Google đã crawl mà không index, vấn đề nằm ở chất lượng hoặc giá trị của trang. Yêu cầu lại nhiều lần không thay đổi đánh giá đó."

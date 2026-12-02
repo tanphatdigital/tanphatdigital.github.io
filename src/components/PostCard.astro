@@ -1,6 +1,6 @@
 ---
 import type { Post } from '../utils';
-import { formatDate } from '../utils';
+import { formatDate, pexels } from '../utils';
 import { CATEGORIES } from '../consts';
 
 interface Props { post: Post }
@@ -9,6 +9,11 @@ const cat = CATEGORIES[post.data.category];
 ---
 
 <article class="card">
+  {post.data.cover && (
+    <a class="card-thumb" href={`/bai-viet/${post.id}/`} tabindex="-1" aria-hidden="true">
+      <img src={pexels(post.data.cover.id, 640, 336)} width="640" height="336" alt="" loading="lazy" decoding="async" onerror="this.parentElement.remove()" />
+    </a>
+  )}
   <a class="card-cat" href={`/chuyen-muc/${post.data.category}/`}>{cat.name}</a>
   <h3><a href={`/bai-viet/${post.id}/`}>{post.data.title}</a></h3>
   <p>{post.data.description}</p>

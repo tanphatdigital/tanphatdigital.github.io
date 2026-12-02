@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: cong-nghe-web
 tags: ["Next.js", "WordPress", "Chọn nền tảng"]
 service: web
+cover: { id: 326503, slug: "two-imac-s-with-keyboard-and-phones-on-desk-326503", alt: "Hai màn hình iMac trên bàn làm việc thiết kế website" }
 faq:
   - q: "Website Next.js có SEO tốt hơn WordPress không?"
     a: "Không tự động tốt hơn. Next.js cho phép đạt tốc độ và kiểm soát kỹ thuật cao hơn, nhưng thứ hạng vẫn phụ thuộc nội dung, cấu trúc và backlink. Một website WordPress được tối ưu tốt vẫn có thể xếp hạng cao."

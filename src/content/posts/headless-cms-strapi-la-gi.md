@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: cong-nghe-web
 tags: ["Headless CMS", "Strapi", "Next.js"]
 service: web
+cover: { id: 1921326, slug: "display-coding-programming-development-1921326", alt: "Màn hình hiển thị mã nguồn lập trình website" }
 faq:
   - q: "Strapi có miễn phí không?"
     a: "Bản Community của Strapi là mã nguồn mở và miễn phí khi tự triển khai trên server của bạn. Chi phí thực tế nằm ở server, tên miền và công vận hành."

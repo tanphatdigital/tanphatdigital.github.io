@@ -5,6 +5,7 @@ pubDate: 2026-12-03
 category: cong-nghe-web
 tags: ["Bảo trì website", "Bảo mật", "Vận hành website"]
 service: maintain
+cover: { id: 577195, slug: "turned-on-laptop-computer-577195", alt: "Laptop mở trên bàn làm việc khi bảo trì website" }
 faq:
   - q: "Website ít cập nhật nội dung có cần bảo trì không?"
     a: "Có. Mã nguồn, plugin, máy chủ và chứng chỉ SSL vẫn cần cập nhật. Website bỏ mặc lâu ngày là mục tiêu dễ bị tấn công nhất."

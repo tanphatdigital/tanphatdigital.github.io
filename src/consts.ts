@@ -24,6 +24,9 @@ export const ORG = {
     'https://www.facebook.com/tanphatdigital',
     'https://www.instagram.com/tanphatdigital',
     'https://www.tiktok.com/@tanphatdigital',
+    'https://www.youtube.com/@tanphatdigital',
+    'https://www.threads.com/@tanphatdigital',
+    'https://www.linkedin.com/in/tanphatdigital',
     'https://github.com/tanphatdigital',
     'https://tanphatdigital.hashnode.dev',
     'https://tanphatdigitalvn.blogspot.com',
@@ -62,6 +65,61 @@ export const SERVICES = {
     url: `${BASE}/vi/contact`,
     pitch: 'Trao đổi trực tiếp về dự án của bạn. Hotline/Zalo: 0374 225 294.',
   },
+  crm: {
+    label: 'Dịch vụ thiết kế Dashboard & CRM doanh nghiệp',
+    url: `${BASE}/vi/services/thiet-ke-dashboard-crm-doanh-nghiep`,
+    pitch: 'CRM, dashboard điều hành và web app quản lý nội bộ may đo theo đúng quy trình của doanh nghiệp, bàn giao mã nguồn.',
+  },
+  geo: {
+    label: 'Dịch vụ GEO tổng thể',
+    url: `${BASE}/vi/services/dich-vu-geo`,
+    pitch: 'Tối ưu để website được AI Overviews, AI Mode, ChatGPT, Perplexity chọn làm nguồn, đo bằng số liệu thật.',
+  },
+  seoTotal: {
+    label: 'Dịch vụ SEO tổng thể',
+    url: `${BASE}/vi/services/dich-vu-seo-tong-the`,
+    pitch: 'SEO Onpage, Offpage và Technical trong một kế hoạch thống nhất, báo cáo theo dữ liệu thật.',
+  },
+  maps: {
+    label: 'Dịch vụ SEO Google Maps',
+    url: `${BASE}/vi/services/dich-vu-google-maps`,
+    pitch: 'Tối ưu Google Business Profile và Local SEO để khách quanh khu vực tìm thấy doanh nghiệp.',
+  },
+  landing: {
+    label: 'Dịch vụ thiết kế landing page',
+    url: `${BASE}/vi/services/dich-vu-thiet-ke-landing-page`,
+    pitch: 'Landing page tối ưu chuyển đổi cho chiến dịch quảng cáo, có tracking và kết nối CRM.',
+  },
+  ecommerce: {
+    label: 'Thiết kế website thương mại điện tử',
+    url: `${BASE}/vi/services/goi-website-thuong-mai-dien-tu`,
+    pitch: 'Website bán hàng có giỏ hàng, thanh toán online, quản lý đơn và kho, tối ưu SEO cho danh mục sản phẩm.',
+  },
+  speed: {
+    label: 'Dịch vụ tối ưu tốc độ website',
+    url: `${BASE}/vi/services/dich-vu-toi-uu-toc-do-website`,
+    pitch: 'Đưa Core Web Vitals về vùng xanh, có báo cáo trước và sau khi tối ưu.',
+  },
+  wordpress: {
+    label: 'Thiết kế website WordPress',
+    url: `${BASE}/vi/services/thiet-ke-website-wordpress`,
+    pitch: 'Website WordPress dễ tự quản trị, cấu hình SEO chuẩn từ đầu, bảo mật đầy đủ.',
+  },
+  uiux: {
+    label: 'Dịch vụ UI/UX Design',
+    url: `${BASE}/vi/services/ui-ux-design`,
+    pitch: 'Nghiên cứu người dùng, wireframe, prototype và design system để giao diện dễ dùng, dễ chuyển đổi.',
+  },
+  content: {
+    label: 'Dịch vụ viết content SEO',
+    url: `${BASE}/vi/services/dich-vu-viet-content-seo`,
+    pitch: 'Xây content pillar và cluster theo nghiên cứu từ khóa, có internal link và cập nhật định kỳ.',
+  },
+  enterprise: {
+    label: 'Gói giải pháp doanh nghiệp',
+    url: `${BASE}/vi/services/goi-giai-phap-doanh-nghiep`,
+    pitch: 'Web app, CRM, ERP và hệ thống nội bộ theo yêu cầu riêng, tư vấn kiến trúc trước khi làm.',
+  },
 } as const;
 
 export type ServiceKey = keyof typeof SERVICES;
@@ -74,6 +132,14 @@ export const CATEGORIES = {
   seo: {
     name: 'SEO',
     description: 'Technical SEO, cấu trúc nội dung, schema và cách đọc dữ liệu Google Search Console.',
+  },
+  'crm-dashboard': {
+    name: 'CRM & Dashboard',
+    description: 'Xây CRM và dashboard điều hành may đo: quy trình, dữ liệu, tích hợp và đo hiệu quả.',
+  },
+  geo: {
+    name: 'GEO & AI Search',
+    description: 'Tối ưu để doanh nghiệp xuất hiện trong AI Overviews, AI Mode, ChatGPT và Perplexity.',
   },
 } as const;
 

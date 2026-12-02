@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import ServiceCta from '../../components/ServiceCta.astro';
-import { getPosts, formatDate, readingTime, relatedPosts, slugify, type Post } from '../../utils';
+import { getPosts, formatDate, readingTime, relatedPosts, slugify, pexels, type Post } from '../../utils';
 import { SITE, ORG, AUTHOR, CATEGORIES } from '../../consts';
 
 export async function getStaticPaths() {
@@ -20,6 +20,8 @@ const url = new URL(`/bai-viet/${post.id}/`, SITE.url).href;
 const toc = headings.filter((h) => h.depth === 2);
 const related = relatedPosts(post, all);
 const modified = d.updatedDate ?? d.pubDate;
+const ogImage = d.cover ? pexels(d.cover.id, 1200, 630) : SITE.ogImage;
+const schemaImage = d.cover ? pexels(d.cover.id, 1200, 630) : new URL(SITE.ogImage, SITE.url).href;
 
 const schema: Record<string, unknown>[] = [
   {
@@ -29,12 +31,12 @@ const schema: Record<string, unknown>[] = [
     description: d.description,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     url,
-    image: new URL(SITE.ogImage, SITE.url).href,
+    image: schemaImage,
     datePublished: d.pubDate.toISOString(),
     dateModified: modified.toISOString(),
     inLanguage: 'vi-VN',
     articleSection: cat.name,
-    keywords: d.tags.join(', '),
+    keywords: [d.mainKeyword, ...d.secondaryKeywords, ...d.tags].filter(Boolean).join(', '),
     author: {
       '@type': 'Person',
       name: AUTHOR.name,
@@ -69,6 +71,7 @@ if (d.faq.length) {
   type="article"
   publishedTime={d.pubDate}
   modifiedTime={modified}
+  image={ogImage}
   schema={schema}
 >
   <div class="wrap">
@@ -89,6 +92,20 @@ if (d.faq.length) {
         {` · ${readingTime(post.body)} phút đọc`}
       </p>
     </header>
+
+    {d.cover && (
+      <figure class="post-cover">
+        <img
+          src={pexels(d.cover.id, 1200, 630)}
+          srcset={`${pexels(d.cover.id, 640, 336)} 640w, ${pexels(d.cover.id, 1200, 630)} 1200w`}
+          sizes="(max-width: 900px) 100vw, 920px"
+          width="1200" height="630" alt={d.cover.alt}
+          fetchpriority="high" decoding="async"
+          onerror="this.closest('figure').remove()"
+        />
+        <figcaption>Ảnh: <a href={`https://www.pexels.com/photo/${d.cover.slug}/`} rel="nofollow noopener" target="_blank">Pexels</a></figcaption>
+      </figure>
+    )}
 
     <div class="post-grid">
       {toc.length > 2 && (

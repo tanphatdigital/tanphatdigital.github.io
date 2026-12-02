@@ -156,3 +156,11 @@ a.card.service .link { color: var(--link); font-weight: 600; font-size: 15px; }
 .btn, .site-header nav a.btn-sm { color: #000 !important; }
 .prose a { color: var(--text); }
 .prose a:hover { color: var(--link); }
+
+.post-cover { margin: 0 0 32px; max-width: 920px; }
+.post-cover img { width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 14px; background: var(--surface-2); display: block; }
+.post-cover figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+.post-cover figcaption a { color: var(--muted); }
+.card { overflow: hidden; }
+.card-thumb { display: block; margin: -22px -22px 8px; }
+.card-thumb img { width: 100%; height: auto; aspect-ratio: 640 / 336; object-fit: cover; display: block; background: var(--surface-2); }
