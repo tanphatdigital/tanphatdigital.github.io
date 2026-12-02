@@ -1,0 +1,95 @@
+---
+import Seo from '../components/Seo.astro';
+import { SITE, ORG, CATEGORIES, SERVICES } from '../consts';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  type?: 'website' | 'article';
+  publishedTime?: Date;
+  modifiedTime?: Date;
+  noindex?: boolean;
+  schema?: Record<string, unknown>[];
+}
+
+const props = Astro.props;
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': `${ORG.url}/#organization`,
+  name: ORG.name,
+  url: ORG.url,
+  logo: ORG.logo,
+  email: ORG.email,
+  telephone: ORG.phone,
+  address: { '@type': 'PostalAddress', addressLocality: 'Bình Thạnh', addressRegion: 'TP. Hồ Chí Minh', addressCountry: 'VN' },
+  sameAs: ORG.sameAs,
+};
+const schema = [orgSchema, ...(props.schema ?? [])];
+const path = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang={SITE.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <Seo {...props} schema={schema} />
+  </head>
+  <body>
+    <a class="skip" href="#main">Bỏ qua đến nội dung</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="/" class="brand" aria-label="Trang chủ">
+          <span class="brand-mark">TPD</span>
+          <span class="brand-text">Tấn Phát Digital <em>Knowledge</em></span>
+        </a>
+        <nav aria-label="Điều hướng chính">
+          <ul>
+            {Object.entries(CATEGORIES).map(([slug, c]) => (
+              <li><a href={`/chuyen-muc/${slug}/`} aria-current={path.startsWith(`/chuyen-muc/${slug}`) ? 'page' : undefined}>{c.name}</a></li>
+            ))}
+            <li><a href="/gioi-thieu/" aria-current={path.startsWith('/gioi-thieu') ? 'page' : undefined}>Giới thiệu</a></li>
+            <li><a class="btn-sm" href={SERVICES.contact.url} rel="noopener">Tư vấn dự án</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="brand-text">Tấn Phát Digital <em>Knowledge</em></p>
+          <p class="muted">Kiến thức công nghệ web và SEO do đội ngũ <a href={ORG.url}>Tấn Phát Digital</a> biên soạn từ kinh nghiệm hơn 100 dự án thực tế.</p>
+        </div>
+        <div>
+          <p class="footer-title">Dịch vụ</p>
+          <ul>
+            <li><a href={SERVICES.web.url}>Thiết kế website chuẩn SEO</a></li>
+            <li><a href={SERVICES.seo.url}>Dịch vụ SEO website</a></li>
+            <li><a href={SERVICES.maintain.url}>Bảo trì website</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Liên hệ</p>
+          <ul>
+            <li>Hotline/Zalo: <a href="tel:+84374225294">0374 225 294</a></li>
+            <li><a href={`mailto:${ORG.email}`}>{ORG.email}</a></li>
+            <li>{ORG.address}</li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap footer-bottom muted">
+        © {new Date().getFullYear()} Tấn Phát Digital · <a href="/rss.xml">RSS</a> · <a href="/sitemap-index.xml">Sitemap</a>
+      </div>
+    </footer>
+  </body>
+</html>

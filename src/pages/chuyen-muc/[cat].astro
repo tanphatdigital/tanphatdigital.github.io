@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPosts, type Post } from '../../utils';
+import { CATEGORIES, SITE, type CategoryKey } from '../../consts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return (Object.keys(CATEGORIES) as CategoryKey[]).map((cat) => ({
+    params: { cat },
+    props: { cat, posts: posts.filter((p) => p.data.category === cat) },
+  }));
+}
+
+interface Props { cat: CategoryKey; posts: Post[] }
+const { cat, posts } = Astro.props;
+const c = CATEGORIES[cat];
+const schema = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: c.name, item: new URL(`/chuyen-muc/${cat}/`, SITE.url).href },
+  ],
+}];
+---
+
+<Base title={`${c.name}: kiến thức thực chiến cho website doanh nghiệp`} description={c.description} schema={schema}>
+  <section class="wrap page-head">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a></nav>
+    <h1>{c.name}</h1>
+    <p class="lede">{c.description}</p>
+  </section>
+  <section class="wrap">
+    <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+  </section>
+</Base>

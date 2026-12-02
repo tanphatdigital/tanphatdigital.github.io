@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPosts } from '../../utils';
+import { AUTHOR, ORG, SITE } from '../../consts';
+
+export function getStaticPaths() {
+  return [{ params: { author: AUTHOR.slug } }];
+}
+
+const posts = await getPosts();
+const schema = [{
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person',
+    name: AUTHOR.name,
+    alternateName: AUTHOR.shortName,
+    jobTitle: AUTHOR.jobTitle,
+    description: AUTHOR.bio,
+    url: new URL(`/tac-gia/${AUTHOR.slug}/`, SITE.url).href,
+    worksFor: { '@id': `${ORG.url}/#organization` },
+    sameAs: [AUTHOR.github, ORG.url],
+    knowsAbout: ['Thiết kế website', 'SEO', 'Next.js', 'WordPress', 'Strapi', 'NestJS', 'Technical SEO'],
+  },
+}];
+---
+
+<Base title={`${AUTHOR.name} – ${AUTHOR.jobTitle}`} description={AUTHOR.bio.slice(0, 160)} schema={schema}>
+  <section class="wrap page-head">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a></nav>
+    <h1>{AUTHOR.name}</h1>
+    <p class="muted">{AUTHOR.jobTitle}</p>
+    <p class="lede">{AUTHOR.bio}</p>
+    <p><a href={ORG.url}>Website Tấn Phát Digital</a> · <a href={AUTHOR.github} rel="me noopener">GitHub</a></p>
+  </section>
+  <section class="wrap">
+    <h2 class="section-title">Bài viết của {AUTHOR.shortName}</h2>
+    <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+  </section>
+</Base>

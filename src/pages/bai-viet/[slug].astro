@@ -1,0 +1,139 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import ServiceCta from '../../components/ServiceCta.astro';
+import { getPosts, formatDate, readingTime, relatedPosts, slugify, type Post } from '../../utils';
+import { SITE, ORG, AUTHOR, CATEGORIES } from '../../consts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, all: posts } }));
+}
+
+interface Props { post: Post; all: Post[] }
+const { post, all } = Astro.props;
+const { Content, headings } = await render(post);
+const d = post.data;
+const cat = CATEGORIES[d.category];
+const url = new URL(`/bai-viet/${post.id}/`, SITE.url).href;
+const toc = headings.filter((h) => h.depth === 2);
+const related = relatedPosts(post, all);
+const modified = d.updatedDate ?? d.pubDate;
+
+const schema: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: d.title,
+    description: d.description,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    url,
+    image: new URL(SITE.ogImage, SITE.url).href,
+    datePublished: d.pubDate.toISOString(),
+    dateModified: modified.toISOString(),
+    inLanguage: 'vi-VN',
+    articleSection: cat.name,
+    keywords: d.tags.join(', '),
+    author: {
+      '@type': 'Person',
+      name: AUTHOR.name,
+      jobTitle: AUTHOR.jobTitle,
+      url: new URL(`/tac-gia/${AUTHOR.slug}/`, SITE.url).href,
+      worksFor: { '@id': `${ORG.url}/#organization` },
+    },
+    publisher: { '@id': `${ORG.url}/#organization` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: cat.name, item: new URL(`/chuyen-muc/${d.category}/`, SITE.url).href },
+      { '@type': 'ListItem', position: 3, name: d.title, item: url },
+    ],
+  },
+];
+if (d.faq.length) {
+  schema.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+---
+
+<Base
+  title={d.seoTitle ?? d.title}
+  description={d.description}
+  type="article"
+  publishedTime={d.pubDate}
+  modifiedTime={modified}
+  schema={schema}
+>
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Trang chủ</a> <span>/</span>
+      <a href={`/chuyen-muc/${d.category}/`}>{cat.name}</a>
+    </nav>
+  </div>
+
+  <article class="wrap post">
+    <header class="post-header">
+      <h1>{d.title}</h1>
+      <p class="lede">{d.description}</p>
+      <p class="meta muted">
+        <a href={`/tac-gia/${AUTHOR.slug}/`}>{AUTHOR.name}</a>{' · '}
+        <time datetime={d.pubDate.toISOString()}>{formatDate(d.pubDate)}</time>
+        {d.updatedDate && <>{' · Cập nhật '}<time datetime={d.updatedDate.toISOString()}>{formatDate(d.updatedDate)}</time></>}
+        {` · ${readingTime(post.body)} phút đọc`}
+      </p>
+    </header>
+
+    <div class="post-grid">
+      {toc.length > 2 && (
+        <aside class="toc" aria-label="Mục lục">
+          <p class="toc-title">Mục lục</p>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </aside>
+      )}
+
+      <div class="prose">
+        <Content />
+
+        {d.faq.length > 0 && (
+          <section class="faq">
+            <h2 id="cau-hoi-thuong-gap">Câu hỏi thường gặp</h2>
+            {d.faq.map((f) => (
+              <details>
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </section>
+        )}
+
+        <ServiceCta service={d.service} />
+
+        {d.tags.length > 0 && (
+          <p class="tags">
+            {d.tags.map((t) => <a href={`/tag/${slugify(t)}/`}>#{t}</a>)}
+          </p>
+        )}
+
+        <div class="author-box">
+          <p class="author-name"><a href={`/tac-gia/${AUTHOR.slug}/`}>{AUTHOR.name}</a></p>
+          <p class="muted">{AUTHOR.jobTitle}</p>
+          <p>{AUTHOR.bio}</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  {related.length > 0 && (
+    <section class="wrap related">
+      <h2>Bài viết liên quan</h2>
+      <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
+    </section>
+  )}
+</Base>

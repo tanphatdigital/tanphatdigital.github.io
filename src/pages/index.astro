@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { getPosts } from '../utils';
+import { SITE, CATEGORIES, SERVICES, ORG } from '../consts';
+
+const posts = await getPosts();
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: SITE.url + '/',
+    inLanguage: 'vi-VN',
+    description: SITE.description,
+    publisher: { '@id': `${ORG.url}/#organization` },
+  },
+];
+---
+
+<Base title="Kiến thức thiết kế website & SEO thực chiến – Tấn Phát Digital" description={SITE.description} schema={schema}>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Tấn Phát Digital Knowledge</p>
+      <h1>Kiến thức công nghệ web &amp; SEO, viết từ dự án thật</h1>
+      <p class="lede">
+        Chia sẻ của đội ngũ <a href={ORG.url}>Tấn Phát Digital</a> sau hơn 100 dự án website ở 21 ngành nghề:
+        chọn nền tảng, tối ưu tốc độ, technical SEO và vận hành website doanh nghiệp.
+      </p>
+      <div class="hero-actions">
+        {Object.entries(CATEGORIES).map(([slug, c]) => (
+          <a class="btn-ghost" href={`/chuyen-muc/${slug}/`}>{c.name}</a>
+        ))}
+        <a class="btn" href={SERVICES.web.url}>Dịch vụ thiết kế website</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2 class="section-title">Bài viết mới</h2>
+    <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+  </section>
+
+  <section class="wrap services">
+    <h2 class="section-title">Cần triển khai thực tế?</h2>
+    <div class="grid">
+      {(['web', 'seo', 'maintain'] as const).map((k) => (
+        <a class="card service" href={SERVICES[k].url}>
+          <h3>{SERVICES[k].label}</h3>
+          <p>{SERVICES[k].pitch}</p>
+          <span class="link">Xem chi tiết →</span>
+        </a>
+      ))}
+    </div>
+  </section>
+</Base>

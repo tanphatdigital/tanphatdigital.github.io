@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { ORG, SERVICES, AUTHOR } from '../consts';
+---
+
+<Base
+  title="Giới thiệu Tấn Phát Digital Knowledge"
+  description="Trang kiến thức công nghệ web và SEO của Tấn Phát Digital, agency thiết kế website chuẩn SEO tại Bình Thạnh, TP.HCM."
+>
+  <section class="wrap page-head">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a></nav>
+    <h1>Giới thiệu</h1>
+  </section>
+  <div class="wrap prose">
+    <p>
+      Đây là trang kiến thức của <a href={ORG.url}>Tấn Phát Digital</a>, agency thiết kế website và SEO tại Bình Thạnh, TP.HCM.
+      Mỗi bài viết ở đây đến từ việc chúng tôi làm hằng ngày: dựng website trên Next.js, Strapi, NestJS và WordPress,
+      xử lý lỗi index trong Google Search Console, tối ưu tốc độ và bảo trì hệ thống cho khách hàng.
+    </p>
+    <h2>Chúng tôi viết cho ai</h2>
+    <p>
+      Chủ doanh nghiệp đang cân nhắc làm website, người phụ trách marketing cần hiểu SEO đủ sâu để làm việc với agency,
+      và lập trình viên muốn tham khảo cách một đội nhỏ triển khai dự án thực tế.
+    </p>
+    <h2>Nguyên tắc nội dung</h2>
+    <ul>
+      <li>Viết từ trải nghiệm triển khai, không chép lại tài liệu.</li>
+      <li>Ghi rõ ngày cập nhật, sửa bài khi thông tin thay đổi.</li>
+      <li>Khi một việc nên thuê chuyên gia, chúng tôi nói thẳng và giới thiệu dịch vụ phù hợp.</li>
+    </ul>
+    <h2>Dịch vụ của Tấn Phát Digital</h2>
+    <ul>
+      <li><a href={SERVICES.web.url}>Thiết kế website chuẩn SEO tại TP.HCM</a></li>
+      <li><a href={SERVICES.seo.url}>Dịch vụ SEO website</a></li>
+      <li><a href={SERVICES.maintain.url}>Bảo trì website</a></li>
+    </ul>
+    <p>
+      Biên tập: <a href={`/tac-gia/${AUTHOR.slug}/`}>{AUTHOR.name}</a>, {AUTHOR.jobTitle}.
+      Liên hệ: Hotline/Zalo <a href="tel:+84374225294">0374 225 294</a> · <a href={`mailto:${ORG.email}`}>{ORG.email}</a>.
+    </p>
+  </div>
+</Base>

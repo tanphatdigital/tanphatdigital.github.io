@@ -1,0 +1,16 @@
+---
+import { SERVICES, type ServiceKey } from '../consts';
+
+interface Props { service: ServiceKey }
+const s = SERVICES[Astro.props.service];
+---
+
+<aside class="cta" aria-label="Dịch vụ liên quan">
+  <p class="cta-kicker">Cần đội ngũ làm giúp?</p>
+  <p class="cta-title">{s.label}</p>
+  <p>{s.pitch}</p>
+  <div class="cta-actions">
+    <a class="btn" href={s.url}>{s.label} →</a>
+    <a class="btn-ghost" href="https://zalo.me/0374225294" rel="noopener">Zalo 0374 225 294</a>
+  </div>
+</aside>
