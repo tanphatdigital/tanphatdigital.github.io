@@ -8,7 +8,7 @@ export const SITE = {
   lang: 'vi',
   ogImage: '/og-default.png',
   // Dán mã xác minh Google Search Console / Bing vào đây (chỉ phần content="...")
-  googleVerification: '',
+  googleVerification: 'ydR69MRU-g9Cy_fdwLbskbNiRP72NHnKuMwvd2TONNM',
   bingVerification: '',
 };
 
