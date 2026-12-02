@@ -167,6 +167,61 @@ Trọng tâm: Merchant Center, dữ liệu sản phẩm đầy đủ, nội dung
 
 Trọng tâm: tìm nguồn sai, sửa tại nguồn, củng cố thông tin chính thức trên website và hồ sơ doanh nghiệp.
 
+## Các nền tảng AI tìm nguồn như thế nào
+
+Mỗi nền tảng có cơ chế riêng và thay đổi theo thời gian, nhưng nắm được bức tranh chung giúp doanh nghiệp biết ưu tiên việc gì.
+
+| Nền tảng | Nguồn thông tin chính | Doanh nghiệp cần chú ý |
+|---|---|---|
+| Google AI Overviews, AI Mode | Chỉ mục Google Search, hồ sơ doanh nghiệp, Merchant Center | Lập chỉ mục, chất lượng nội dung, Google Business Profile |
+| ChatGPT (có tìm kiếm) | Kết quả tìm kiếm web qua bot tìm kiếm của OpenAI và đối tác | Cho phép bot tìm kiếm, nội dung rõ ràng, uy tín |
+| Perplexity | Tìm kiếm web theo thời gian thực, hiển thị nhiều nguồn | Cho phép bot, trang trả lời trực tiếp, nguồn có số liệu |
+| Copilot | Chỉ mục Bing | Bing Webmaster Tools, sitemap gửi cho Bing |
+| Gemini | Hệ sinh thái Google | Tương tự Google Search |
+
+Hai việc thường bị bỏ quên với doanh nghiệp Việt: **gửi sitemap cho Bing Webmaster Tools** (vì nhiều trải nghiệm AI dùng dữ liệu Bing) và **kiểm tra bot tìm kiếm AI không bị chặn** ở tầng CDN.
+
+Một điểm chung của gần như mọi nền tảng: khi người dùng hỏi, hệ thống tách câu hỏi thành nhiều truy vấn con và tìm kiếm. Google gọi kỹ thuật này là **query fan-out**. Vì vậy, một trang trả lời đầy đủ cả câu hỏi chính lẫn các câu hỏi phụ liên quan có nhiều cơ hội được chọn hơn một trang chỉ nhắm đúng một cụm từ khóa.
+
+## Ví dụ bộ câu hỏi mục tiêu theo ngành
+
+Bộ câu hỏi là xương sống của mọi dịch vụ GEO. Một vài ví dụ để bạn hình dung cách xây:
+
+### Công ty thiết kế website
+
+- Công ty thiết kế website chuẩn SEO uy tín ở TP.HCM?
+- Làm website doanh nghiệp bằng Next.js hay WordPress?
+- Chi phí thiết kế website doanh nghiệp gồm những gì?
+- Thiết kế website mất bao lâu?
+- [Tên thương hiệu] có bàn giao mã nguồn không?
+
+### Phòng khám nha khoa
+
+- Nha khoa uy tín ở quận 7 làm việc Chủ nhật?
+- Bọc răng sứ loại nào bền, giá bao nhiêu?
+- Niềng răng trong suốt mất bao lâu?
+- [Tên phòng khám] có trả góp không?
+
+### Doanh nghiệp phần mềm B2B
+
+- Nên làm CRM riêng hay thuê CRM có sẵn?
+- Phần mềm quản lý bán hàng cho doanh nghiệp xây dựng?
+- Đơn vị nào làm dashboard điều hành cho doanh nghiệp vừa?
+
+Mỗi câu hỏi được gán cho một trang trên website. Câu nào chưa có trang trả lời tốt là khoảng trống nội dung cần lấp. Câu có tên thương hiệu dùng để kiểm tra AI mô tả doanh nghiệp đúng hay sai.
+
+## Lộ trình 90 ngày đầu tiên
+
+| Tuần | Trọng tâm | Kết quả cần đạt |
+|---|---|---|
+| 1–2 | Bộ câu hỏi, audit AI, audit kỹ thuật, ghi số liệu nền | Biết đang ở đâu |
+| 3–4 | Sửa lỗi lập chỉ mục, robots.txt, CDN, schema, Bing Webmaster Tools | Không còn rào cản kỹ thuật |
+| 5–6 | Google Business Profile, đồng bộ thông tin thương hiệu, trang giới thiệu, tác giả | AI có nguồn thông tin chính thức nhất quán |
+| 7–10 | Cập nhật 5–10 trang quan trọng nhất với thông tin nguyên bản | Trang trả lời tốt nhất cho câu hỏi chính |
+| 11–12 | Báo cáo đầu tiên, so với số liệu nền, kế hoạch quý tiếp | Có dữ liệu để ra quyết định |
+
+Sau 90 ngày, nhịp làm việc chuyển sang hằng tháng: viết và cập nhật nội dung theo khoảng trống, chạy lại bộ câu hỏi, báo cáo.
+
 ## Những lời hứa cần cảnh giác
 
 - **"Cam kết lên AI Overviews trong 30 ngày."** Không ai kiểm soát được việc Google chọn nguồn.

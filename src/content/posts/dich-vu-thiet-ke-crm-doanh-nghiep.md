@@ -1,80 +1,236 @@
 ---
-title: "Dịch vụ thiết kế CRM doanh nghiệp: khi nào nên làm CRM riêng và cần chuẩn bị gì"
-seoTitle: "Dịch vụ thiết kế CRM doanh nghiệp: khi nào cần và làm thế nào"
-description: "CRM may đo là gì, doanh nghiệp nào nên làm, phạm vi của một dịch vụ thiết kế CRM, chi phí phụ thuộc vào đâu và cách chuẩn bị để dự án không thất bại."
+title: "Dịch vụ thiết kế CRM doanh nghiệp: khi nào cần, gồm những gì và triển khai thế nào"
+seoTitle: "Dịch vụ thiết kế CRM doanh nghiệp: phạm vi, quy trình, chi phí"
+description: "Hướng dẫn đầy đủ về dịch vụ thiết kế CRM doanh nghiệp: CRM may đo là gì, khi nào nên làm, module cần có, tích hợp, quy trình triển khai, chi phí và cách tránh dự án thất bại."
 pubDate: 2026-12-04
 category: crm-dashboard
 tags: ["Thiết kế CRM", "CRM doanh nghiệp", "Phần mềm may đo"]
+mainKeyword: "dịch vụ thiết kế CRM doanh nghiệp"
+secondaryKeywords: ["thiết kế CRM", "phần mềm CRM may đo", "xây dựng CRM riêng", "CRM cho doanh nghiệp vừa và nhỏ", "phần mềm quản lý khách hàng", "chi phí làm CRM", "công ty làm CRM TP.HCM"]
 service: crm
 cover: { id: 7658251, slug: "people-working-in-office-7658251", alt: "Nhóm nhân viên làm việc trong văn phòng" }
 faq:
   - q: "Làm một CRM riêng mất bao lâu?"
-    a: "Phiên bản đầu tiên với các module cốt lõi (khách hàng, cơ hội bán hàng, công việc, báo cáo) thường mất 6–12 tuần. Các module mở rộng được làm tiếp theo từng giai đoạn."
+    a: "Phiên bản đầu tiên với các module cốt lõi (khách hàng, cơ hội bán hàng, công việc, báo cáo) thường mất 6–12 tuần. Các module mở rộng như báo giá, tích hợp, cổng khách hàng được làm tiếp theo từng giai đoạn."
   - q: "Doanh nghiệp nhỏ có nên làm CRM riêng không?"
     a: "Đa số doanh nghiệp nhỏ nên bắt đầu bằng CRM có sẵn. CRM riêng hợp lý khi quy trình đặc thù, cần tích hợp sâu với hệ thống khác, hoặc chi phí thuê bao theo số người dùng đã quá cao."
   - q: "Sau khi bàn giao, doanh nghiệp có sở hữu mã nguồn không?"
-    a: "Với dịch vụ của Tấn Phát Digital, doanh nghiệp được bàn giao mã nguồn, tài liệu và toàn quyền quản trị hệ thống."
+    a: "Nên yêu cầu ghi rõ trong hợp đồng. Với dịch vụ của Tấn Phát Digital, doanh nghiệp được bàn giao mã nguồn, tài liệu và toàn quyền quản trị hệ thống."
+  - q: "CRM may đo có dùng được trên điện thoại không?"
+    a: "Có. Giao diện web được thiết kế tương thích di động ngay từ đầu. Nếu đội bán hàng làm việc ngoài hiện trường nhiều, có thể làm thêm ứng dụng di động ở giai đoạn sau."
+  - q: "Dữ liệu CRM lưu ở đâu?"
+    a: "Doanh nghiệp chọn: máy chủ riêng (VPS) trong nước hoặc nước ngoài, hoặc hạ tầng đám mây. Việc lựa chọn nên cân nhắc cả yêu cầu pháp lý về dữ liệu cá nhân."
+  - q: "Nếu đơn vị phát triển ngừng hỗ trợ thì sao?"
+    a: "Đây là lý do nên yêu cầu công nghệ phổ biến, mã nguồn có tài liệu và bàn giao đầy đủ. Khi đó một đơn vị khác có thể tiếp quản bảo trì mà không phải làm lại."
 ---
 
-CRM (Customer Relationship Management) là hệ thống quản lý khách hàng và quy trình bán hàng. Thị trường có rất nhiều CRM đóng gói sẵn, nhưng ngày càng nhiều doanh nghiệp Việt chọn **thiết kế CRM riêng** vì quy trình bán hàng của họ không khớp với phần mềm có sẵn. Bài này giúp bạn xác định mình có thuộc nhóm đó không, và nếu có thì một dịch vụ thiết kế CRM nên bao gồm những gì.
+CRM (Customer Relationship Management) là hệ thống quản lý khách hàng và quy trình bán hàng. Thị trường có rất nhiều CRM đóng gói sẵn, nhưng ngày càng nhiều doanh nghiệp Việt chọn **thiết kế CRM riêng** vì quy trình bán hàng của họ không khớp với phần mềm có sẵn: báo giá phải qua nhiều cấp duyệt, khách hàng cần được chăm sóc theo chu kỳ đặc thù, dữ liệu phải kết nối với kế toán, kho, tổng đài, Zalo.
 
-## CRM may đo khác CRM có sẵn ở đâu
+Bài này là hướng dẫn đầy đủ cho doanh nghiệp đang tìm **dịch vụ thiết kế CRM doanh nghiệp**: CRM may đo khác CRM có sẵn thế nào, dấu hiệu cho thấy bạn nên làm CRM riêng, các module cần có, tích hợp, quy trình triển khai, chi phí phụ thuộc vào đâu và vì sao nhiều dự án CRM thất bại.
+
+## CRM là gì và CRM may đo là gì
+
+**CRM** là phần mềm giúp doanh nghiệp quản lý tập trung mọi thông tin về khách hàng và quá trình bán hàng: khách là ai, đã trao đổi những gì, đang ở giai đoạn nào, ai phụ trách, cần làm gì tiếp theo, đã mua gì, còn nợ bao nhiêu.
+
+**CRM may đo** (custom CRM) là CRM được thiết kế và lập trình riêng theo quy trình của một doanh nghiệp cụ thể, thay vì doanh nghiệp phải thay đổi quy trình để vừa với phần mềm.
+
+### CRM giải quyết vấn đề gì
+
+Những vấn đề chúng tôi gặp nhiều nhất trước khi doanh nghiệp làm CRM:
+
+- **Dữ liệu khách hàng nằm rải rác:** file Excel của từng nhân viên, tin nhắn Zalo cá nhân, email, sổ tay.
+- **Nhân viên nghỉ việc mang theo khách hàng**, người mới không biết lịch sử trao đổi.
+- **Lead bị bỏ sót:** form website về email nhưng không ai xử lý, khách gọi đến nhưng không được ghi nhận.
+- **Ban giám đốc không biết pipeline thật:** bao nhiêu cơ hội đang mở, dự kiến chốt bao nhiêu tháng này.
+- **Báo cáo tuần làm tay** mất nhiều giờ, số liệu mỗi phòng ban một kiểu.
+- **Không biết kênh marketing nào ra khách thật**, chỉ biết kênh nào ra nhiều form.
+
+## CRM may đo hay CRM có sẵn
 
 | Tiêu chí | CRM có sẵn (SaaS) | CRM may đo |
 |---|---|---|
 | Thời gian bắt đầu dùng | Vài ngày | 6–12 tuần cho phiên bản đầu |
 | Quy trình | Doanh nghiệp thay đổi theo phần mềm | Phần mềm làm theo quy trình doanh nghiệp |
-| Chi phí | Thuê bao theo người dùng, trả mãi | Đầu tư ban đầu + bảo trì |
+| Chi phí | Thuê bao theo người dùng, trả liên tục | Đầu tư ban đầu cộng bảo trì |
 | Tích hợp | Theo các kết nối nhà cung cấp hỗ trợ | Tích hợp bất kỳ hệ thống nào có API |
-| Dữ liệu | Lưu trên hạ tầng nhà cung cấp | Lưu trên server doanh nghiệp chọn |
+| Dữ liệu | Lưu trên hạ tầng nhà cung cấp | Lưu trên máy chủ doanh nghiệp chọn |
 | Mở rộng | Phụ thuộc lộ trình nhà cung cấp | Thêm tính năng khi cần |
+| Rủi ro | Đổi giá, ngừng dịch vụ, giới hạn xuất dữ liệu | Chất lượng đơn vị phát triển, cần bảo trì |
 
-So sánh chi tiết hơn trong bài [CRM may đo hay CRM có sẵn](/bai-viet/crm-may-do-hay-crm-co-san/).
+Không có lựa chọn nào luôn đúng. Phân tích chi phí 3 năm và khung quyết định chi tiết trong bài [CRM may đo hay CRM có sẵn](/bai-viet/crm-may-do-hay-crm-co-san/).
 
 ## 6 dấu hiệu doanh nghiệp nên làm CRM riêng
 
-1. **Quy trình bán hàng nhiều bước đặc thù:** báo giá nhiều vòng, duyệt nội bộ, khảo sát hiện trường, hợp đồng theo giai đoạn.
-2. **Đã dùng thử 1–2 CRM có sẵn nhưng nhân viên bỏ dùng** vì phải nhập liệu lòng vòng.
+1. **Quy trình bán hàng nhiều bước đặc thù:** báo giá nhiều vòng, duyệt nội bộ, khảo sát hiện trường, hợp đồng theo giai đoạn, nghiệm thu từng hạng mục.
+2. **Đã dùng thử 1–2 CRM có sẵn nhưng nhân viên bỏ dùng** vì phải nhập liệu lòng vòng, nhiều trường không liên quan.
 3. **Dữ liệu nằm rải rác** ở Excel, Zalo, email, phần mềm kế toán, không ai có bức tranh đầy đủ.
 4. **Cần tích hợp sâu:** tổng đài, Zalo OA, website, phần mềm kế toán, kho, sàn thương mại điện tử.
 5. **Số người dùng lớn**, chi phí thuê bao hằng năm tương đương hoặc vượt chi phí làm riêng.
-6. **Yêu cầu dữ liệu đặc biệt:** phân quyền phức tạp, lưu trữ trong nước, nhật ký thao tác chi tiết.
+6. **Yêu cầu dữ liệu đặc biệt:** phân quyền phức tạp theo chi nhánh và phòng ban, lưu trữ trên máy chủ riêng, nhật ký thao tác chi tiết.
 
 Nếu chỉ có 1 dấu hiệu, CRM có sẵn cộng tùy biến thường đủ. Từ 3 dấu hiệu trở lên, CRM may đo đáng cân nhắc nghiêm túc.
 
-## Một dịch vụ thiết kế CRM nên bao gồm
+## Một dịch vụ thiết kế CRM nên bao gồm những gì
 
-- **Khảo sát quy trình:** phỏng vấn các phòng ban, vẽ lại quy trình bán hàng và chăm sóc khách hiện tại.
-- **Thiết kế dữ liệu và luồng:** các đối tượng (khách hàng, liên hệ, cơ hội, hợp đồng...), trạng thái, quyền.
-- **Thiết kế giao diện (UI/UX):** prototype để người dùng thật bấm thử trước khi lập trình.
-- **Lập trình và tích hợp.**
-- **Chuyển dữ liệu cũ** từ Excel hoặc phần mềm cũ, xem [chuyển dữ liệu từ Excel sang CRM](/bai-viet/chuyen-du-lieu-khach-hang-tu-excel-sang-crm/).
-- **Đào tạo và hỗ trợ triển khai.**
-- **Bàn giao mã nguồn, tài liệu, bảo hành và bảo trì.**
+| Hạng mục | Nội dung | Vì sao quan trọng |
+|---|---|---|
+| Khảo sát quy trình | Phỏng vấn các phòng ban, vẽ quy trình hiện tại và mong muốn | CRM sai quy trình sẽ không ai dùng |
+| Thiết kế dữ liệu | Đối tượng, trạng thái, quan hệ, báo cáo cần có | Quyết định báo cáo có đúng không |
+| Phân quyền | Ai xem, sửa, duyệt dữ liệu nào | Bảo mật, tránh tranh chấp |
+| Prototype UI/UX | Màn hình bấm thử được trước khi lập trình | Sửa sai rẻ nhất ở giai đoạn này |
+| Lập trình | Phát triển theo vòng lặp, demo định kỳ | Doanh nghiệp thấy tiến độ thật |
+| Tích hợp | Website, Zalo OA, tổng đài, kế toán, quảng cáo | Dữ liệu tự chảy vào, không nhập tay |
+| Chuyển dữ liệu | Làm sạch, gộp trùng, nhập dữ liệu cũ | Người dùng tin hệ thống từ ngày đầu |
+| Kiểm thử | Nghiệp vụ, phân quyền, bảo mật | Tránh lỗi khi vận hành thật |
+| Đào tạo | Theo vai trò, có tài liệu và video | Người dùng dùng đúng |
+| Bàn giao | Mã nguồn, tài liệu kỹ thuật, tài khoản | Doanh nghiệp làm chủ hệ thống |
+| Bảo hành, bảo trì | Sửa lỗi, cập nhật bảo mật, sao lưu | Hệ thống ổn định lâu dài |
 
-Danh sách module thường có xem trong bài [các module cần có trong CRM](/bai-viet/cac-module-can-co-trong-crm/).
+## Các module cần có trong CRM
 
-## Chi phí phụ thuộc vào đâu
+Chia module thành ba tầng và triển khai dần là cách giữ chi phí hợp lý và đưa hệ thống vào sử dụng nhanh.
 
-- Số module và độ phức tạp của quy trình.
-- Số hệ thống cần tích hợp và mức độ (một chiều hay hai chiều, thời gian thực hay theo lịch).
-- Có ứng dụng di động không.
-- Khối lượng và độ "bẩn" của dữ liệu cần chuyển.
-- Yêu cầu bảo mật, phân quyền, nhật ký.
+### Tầng 1: Cốt lõi (phiên bản đầu)
 
-Cách giữ chi phí hợp lý: **làm theo giai đoạn**. Phiên bản đầu chỉ gồm những gì đội bán hàng dùng hằng ngày. Module mở rộng làm sau khi đã có người dùng thật và dữ liệu thật.
+- **Khách hàng và liên hệ:** hồ sơ công ty, người liên hệ, nguồn khách, lịch sử tương tác, chống trùng theo số điện thoại và email, người phụ trách.
+- **Cơ hội bán hàng (pipeline):** các giai đoạn theo quy trình riêng, giá trị dự kiến, ngày dự kiến chốt, giao diện kéo thả, lý do thắng/thua.
+- **Công việc và nhắc việc:** lịch gọi lại, lịch hẹn, danh sách việc hôm nay.
+- **Báo cáo cơ bản:** lead theo nguồn, pipeline theo giai đoạn và nhân viên, tỉ lệ chuyển đổi, doanh số so mục tiêu.
+
+### Tầng 2: Mở rộng
+
+Báo giá và hợp đồng, sản phẩm và bảng giá, chăm sóc sau bán, phiếu hỗ trợ, chiến dịch email/Zalo ZNS, tích hợp, dashboard điều hành.
+
+### Tầng 3: Nâng cao
+
+Tự động hóa quy trình, cổng khách hàng hoặc đại lý, ứng dụng di động, hoa hồng và KPI thời gian thực, AI hỗ trợ (tóm tắt lịch sử, gợi ý bước tiếp theo).
+
+Danh sách chi tiết và cách chọn module cho phiên bản đầu trong bài [các module cần có trong CRM](/bai-viet/cac-module-can-co-trong-crm/).
+
+### Module "ẩn" nhưng bắt buộc
+
+Phân quyền theo vai trò và theo dữ liệu, nhật ký thao tác, nhập xuất Excel có kiểm soát, sao lưu tự động, trường tùy chỉnh. Không ai liệt kê những thứ này trong yêu cầu, nhưng thiếu chúng thì hệ thống không vận hành được lâu dài.
+
+## Tích hợp: nơi CRM tạo ra giá trị thật
+
+Một CRM không kết nối với gì là một bảng tính đắt tiền. Các tích hợp có tác động lớn nhất với doanh nghiệp Việt Nam:
+
+| Tích hợp | Lợi ích |
+|---|---|
+| Website, landing page | Lead vào CRM ngay lập tức kèm nguồn chiến dịch, tự giao cho nhân viên |
+| Zalo Official Account | Lưu tin nhắn, gửi thông báo giao dịch qua ZNS |
+| Tổng đài IP | Bấm gọi từ CRM, tự lưu cuộc gọi và ghi âm |
+| Email | Đồng bộ trao đổi vào hồ sơ khách hàng |
+| Phần mềm kế toán | Đồng bộ đơn hàng, trạng thái thanh toán, công nợ |
+| Nền tảng quảng cáo | Gửi chuyển đổi thật ngược lại để tối ưu quảng cáo |
+| Dashboard | Ban giám đốc xem báo cáo hợp nhất |
+
+Chi tiết kỹ thuật và thứ tự ưu tiên trong bài [tích hợp CRM với website, Zalo OA, tổng đài và kế toán](/bai-viet/tich-hop-crm-zalo-oa-website-tong-dai/).
+
+## CRM theo ngành
+
+Quy trình bán hàng mỗi ngành rất khác nhau, đây là lý do chính để làm CRM may đo:
+
+- **Bất động sản:** giỏ hàng, giữ chỗ, chống tranh khách giữa sale, đại lý F1/F2, tiến độ thanh toán. Xem [CRM cho doanh nghiệp bất động sản](/bai-viet/crm-cho-doanh-nghiep-bat-dong-san/).
+- **Giáo dục, đào tạo:** lead tư vấn, học thử, lớp học, điểm danh, học phí, cổng phụ huynh. Xem [CRM cho trung tâm đào tạo](/bai-viet/crm-cho-trung-tam-dao-tao/).
+- **Xây dựng, B2B dự án:** khảo sát, dự toán, hạng mục, nghiệm thu, công nợ theo giai đoạn.
+- **Dịch vụ:** lịch hẹn, phiếu dịch vụ, bảo hành, chăm sóc định kỳ.
+- **Phân phối, bán sỉ:** đại lý, chính sách giá theo cấp, đơn hàng, công nợ, tuyến bán hàng.
+
+## Quy trình triển khai CRM 6 giai đoạn
+
+| Giai đoạn | Thời gian tham khảo | Đầu ra |
+|---|---|---|
+| 1. Khảo sát quy trình | 1–2 tuần | Tài liệu quy trình, yêu cầu xếp ưu tiên |
+| 2. Thiết kế dữ liệu, phân quyền | 1 tuần | Sơ đồ dữ liệu, ma trận quyền, danh sách báo cáo |
+| 3. Prototype giao diện | 1–2 tuần | Prototype đã được người dùng thật thử |
+| 4. Phát triển theo vòng lặp | 4–8 tuần | Phần mềm dùng được sau mỗi vòng |
+| 5. Chuyển dữ liệu, kiểm thử | 1–2 tuần | Dữ liệu đã đối soát, biên bản kiểm thử |
+| 6. Đào tạo, vận hành, bàn giao | 2–4 tuần | Người dùng thành thạo, mã nguồn, tài liệu |
+
+Chi tiết từng giai đoạn trong bài [quy trình xây dựng CRM doanh nghiệp](/bai-viet/quy-trinh-xay-dung-crm-doanh-nghiep/). Phần chuyển dữ liệu cũ được hướng dẫn trong bài [chuyển dữ liệu khách hàng từ Excel sang CRM](/bai-viet/chuyen-du-lieu-khach-hang-tu-excel-sang-crm/).
+
+## Công nghệ và hạ tầng
+
+Một CRM may đo tốt nên dùng công nghệ phổ biến để doanh nghiệp không phụ thuộc một đơn vị duy nhất. Kiến trúc Tấn Phát Digital thường dùng:
+
+```text
+Giao diện web (Next.js, React)  ←→  API (NestJS)  ←→  PostgreSQL
+                                        │
+              Tích hợp: website · Zalo OA · tổng đài · kế toán · quảng cáo
+                                        │
+            Hàng đợi xử lý nền · sao lưu tự động · nhật ký · giám sát
+```
+
+Hạ tầng có thể đặt trên VPS riêng hoặc đám mây, có giới hạn truy cập, sao lưu ngoài máy chủ. Xem thêm [chọn hosting, VPS cho hệ thống doanh nghiệp](/bai-viet/chon-hosting-vps-cho-website-doanh-nghiep/).
+
+## Bảo mật và tuân thủ dữ liệu cá nhân
+
+CRM là nơi tập trung dữ liệu giá trị nhất của doanh nghiệp. Bảo mật phải được thiết kế từ đầu:
+
+- Xác thực hai lớp cho quản trị viên.
+- Phân quyền theo chức năng và theo dữ liệu, kiểm tra ở phía máy chủ.
+- Giới hạn và ghi nhật ký xuất dữ liệu, chống nhân viên mang danh sách khách hàng đi.
+- Nhật ký thao tác không sửa được.
+- Sao lưu tự động, thử khôi phục định kỳ.
+
+Về pháp lý, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026, cùng các nghị định hướng dẫn và xử phạt. Hệ thống được thiết kế tốt giúp việc tuân thủ dễ hơn nhiều. Doanh nghiệp nên tham khảo luật sư về nghĩa vụ cụ thể. Chi tiết trong bài [bảo mật dữ liệu khách hàng trong CRM](/bai-viet/bao-mat-du-lieu-khach-hang-trong-crm/).
+
+## Chi phí thiết kế CRM phụ thuộc vào đâu
+
+- **Số module và độ phức tạp của quy trình:** số giai đoạn, số cấp duyệt, số loại đối tượng dữ liệu.
+- **Số hệ thống cần tích hợp** và mức độ: một chiều hay hai chiều, thời gian thực hay theo lịch.
+- **Ứng dụng di động** hay chỉ giao diện web.
+- **Khối lượng và độ "bẩn" của dữ liệu** cần chuyển.
+- **Yêu cầu bảo mật**, phân quyền, nhật ký.
+- **Số người dùng đồng thời** ảnh hưởng hạ tầng.
+- **Bảo trì và phát triển thêm** sau bàn giao.
+
+Cách giữ chi phí hợp lý nhất là **làm theo giai đoạn**: phiên bản đầu chỉ gồm những gì đội bán hàng dùng hằng ngày, module mở rộng làm sau khi đã có người dùng thật và dữ liệu thật. Câu hỏi giúp chọn: "nếu thiếu tính năng này, nhân viên có quay lại Excel không?".
 
 ## Chuẩn bị gì trước khi bắt đầu
 
-- Chỉ định **một người đầu mối** phía doanh nghiệp có quyền quyết định.
+- Chỉ định **một người đầu mối** phía doanh nghiệp có quyền quyết định, dành 2–4 giờ mỗi tuần.
 - Thu thập mẫu biểu đang dùng: file Excel khách hàng, mẫu báo giá, hợp đồng, báo cáo.
 - Liệt kê **5–10 báo cáo** ban giám đốc muốn xem mỗi tuần. Báo cáo quyết định dữ liệu nào phải được nhập.
 - Xác định ai sẽ dùng CRM và họ đang mất thời gian ở đâu nhiều nhất.
+- Ghi lại **số liệu nền** hiện tại: tỉ lệ chuyển đổi, thời gian phản hồi lead, thời gian làm báo cáo. Không có số nền thì không đo được hiệu quả.
 
 ## Vì sao nhiều dự án CRM thất bại
 
-Không phải do công nghệ. Phần lớn thất bại vì **nhân viên không dùng**: phải nhập quá nhiều trường, không thấy lợi ích cho chính mình, lãnh đạo không dùng dữ liệu từ CRM để họp. Một CRM tốt phải giúp nhân viên bán hàng bán nhanh hơn, không chỉ giúp quản lý giám sát. Cách đo việc này xem ở bài [đo lường hiệu quả CRM](/bai-viet/do-luong-hieu-qua-crm/).
+Không phải do công nghệ. Phần lớn thất bại vì **nhân viên không dùng**:
 
-## Tấn Phát Digital làm CRM như thế nào
+| Nguyên nhân | Cách phòng tránh |
+|---|---|
+| Phải nhập quá nhiều trường | Chỉ bắt buộc trường thật sự cần, tự động điền từ nguồn |
+| Nhân viên không thấy lợi ích cho mình | Nhắc việc, mẫu báo giá nhanh, hoa hồng tạm tính thời gian thực |
+| Lãnh đạo vẫn hỏi số liệu qua Zalo | Dùng báo cáo CRM trong họp giao ban từ tuần đầu |
+| Quy trình trong phần mềm khác thực tế | Khảo sát kỹ, prototype với người dùng thật |
+| Yêu cầu phình to, dự án kéo dài | Chia giai đoạn, chỉ làm phần bắt buộc trước |
+| Dữ liệu cũ lộn xộn | Làm sạch dữ liệu ngay từ giai đoạn khảo sát |
+| Nhập song song Excel và CRM quá lâu | Chốt thời điểm chuyển hẳn sang CRM |
 
-Tấn Phát Digital đã xây CRM cho các doanh nghiệp xây dựng, đào tạo, dịch vụ và khách hàng quốc tế, trên nền Next.js, NestJS và PostgreSQL. Quy trình triển khai được mô tả trong bài [quy trình xây dựng CRM 6 giai đoạn](/bai-viet/quy-trinh-xay-dung-crm-doanh-nghiep/). Xem phạm vi dịch vụ tại [Thiết kế Dashboard & CRM doanh nghiệp](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep).
+Một CRM tốt phải giúp nhân viên bán hàng **bán nhanh hơn**, không chỉ giúp quản lý giám sát. Cách đo việc này trong bài [đo lường hiệu quả CRM](/bai-viet/do-luong-hieu-qua-crm/).
+
+## Câu hỏi nên đặt khi chọn đơn vị làm CRM
+
+1. Đơn vị đã làm CRM cho ngành tương tự chưa? Có thể xem demo không?
+2. Quy trình khảo sát gồm những gì, có làm prototype trước khi lập trình không?
+3. Dùng công nghệ gì, có phổ biến để đơn vị khác tiếp quản được không?
+4. Có bàn giao mã nguồn và tài liệu kỹ thuật không?
+5. Chuyển dữ liệu cũ có nằm trong phạm vi không?
+6. Bảo hành bao lâu, chi phí bảo trì và phát triển thêm tính thế nào?
+7. Thời gian phản hồi khi hệ thống gặp sự cố?
+8. Dữ liệu lưu ở đâu, sao lưu thế nào?
+
+## Dịch vụ thiết kế CRM tại Tấn Phát Digital
+
+Tấn Phát Digital đã xây CRM và hệ thống quản lý nội bộ cho các doanh nghiệp trong lĩnh vực xây dựng, đào tạo, dịch vụ và khách hàng quốc tế, trên nền Next.js, NestJS và PostgreSQL.
+
+- **Khảo sát kỹ trước khi làm:** phỏng vấn từng phòng ban, prototype cho người dùng thật thử.
+- **Làm theo giai đoạn:** phiên bản đầu đi vào sử dụng nhanh, phát triển tiếp theo nhu cầu.
+- **Tích hợp:** kế toán, Zalo OA, cổng thanh toán, website, tổng đài.
+- **Dữ liệu tập trung, phân quyền theo phòng ban.**
+- **Bàn giao mã nguồn, tài liệu, đào tạo sử dụng, bảo hành và bảo trì.**
+
+Xem phạm vi dịch vụ tại [Thiết kế Dashboard & CRM doanh nghiệp](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) hoặc [Gói giải pháp doanh nghiệp](https://tanphatdigital.com/vi/services/goi-giai-phap-doanh-nghiep) cho hệ thống lớn hơn (CRM, ERP, web app). Liên hệ Hotline/Zalo 0374 225 294 hoặc [trang liên hệ](https://tanphatdigital.com/vi/contact) để đặt lịch khảo sát. CRM thường đi cùng dashboard điều hành, xem thêm [dịch vụ thiết kế dashboard doanh nghiệp](/bai-viet/dich-vu-thiet-ke-dashboard-doanh-nghiep/).
