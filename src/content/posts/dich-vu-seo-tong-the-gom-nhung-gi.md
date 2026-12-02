@@ -1,80 +1,208 @@
 ---
 title: "Dịch vụ SEO tổng thể gồm những gì? Phạm vi, lộ trình 6 tháng và cách đánh giá"
-description: "SEO tổng thể khác SEO từ khóa ở đâu, gồm các hạng mục technical, onpage, content, offpage, local, lộ trình 6 tháng điển hình và các chỉ số nên có trong báo cáo."
+seoTitle: "Dịch vụ SEO tổng thể: phạm vi, lộ trình 6 tháng, cách đánh giá"
+description: "Hướng dẫn đầy đủ về dịch vụ SEO tổng thể: khác SEO từ khóa thế nào, các hạng mục technical, onpage, content, offpage, local, lộ trình 6 tháng, báo cáo, chi phí và dấu hiệu dịch vụ kém."
 pubDate: 2026-12-07
 category: seo
 tags: ["SEO tổng thể", "Dịch vụ SEO", "Lộ trình SEO"]
+mainKeyword: "dịch vụ SEO tổng thể"
+secondaryKeywords: ["SEO tổng thể là gì", "SEO tổng thể website", "dịch vụ SEO website", "lộ trình SEO", "báo cáo SEO", "SEO từ khóa và SEO tổng thể", "công ty SEO uy tín"]
 service: seoTotal
 cover: { id: 669612, slug: "person-holding-chart-and-bar-graph-669612", alt: "Biểu đồ tăng trưởng trên giấy" }
 faq:
   - q: "SEO tổng thể khác SEO từ khóa thế nào?"
     a: "SEO từ khóa tập trung đẩy một danh sách từ khóa cụ thể. SEO tổng thể cải thiện toàn bộ website để tăng traffic tự nhiên trên nhiều nhóm từ khóa, bao gồm kỹ thuật, nội dung, cấu trúc và uy tín."
   - q: "Bao lâu thì thấy kết quả SEO?"
-    a: "Thường 3–6 tháng để thấy thay đổi rõ về lượt hiển thị và traffic, tùy độ cạnh tranh của ngành, tình trạng website ban đầu và mức độ đầu tư nội dung."
+    a: "Thường 3–6 tháng để thấy thay đổi rõ về lượt hiển thị và traffic, tùy độ cạnh tranh của ngành, tình trạng website ban đầu và mức độ đầu tư nội dung. Website mới thường cần lâu hơn website đã có lịch sử."
+  - q: "Ngừng làm SEO thì thứ hạng có mất không?"
+    a: "Không mất ngay, nhưng thường giảm dần nếu đối thủ tiếp tục đầu tư và nội dung của bạn trở nên cũ. Những cải thiện kỹ thuật và nội dung tốt vẫn giữ giá trị lâu dài."
+  - q: "Doanh nghiệp cần cung cấp gì cho đơn vị SEO?"
+    a: "Quyền truy cập Search Console, Analytics và quản trị website; thông tin chuyên môn để viết nội dung (quy trình, giá, dự án); người đầu mối duyệt nội dung và phản hồi trong thời gian hợp lý."
+  - q: "SEO tổng thể có bao gồm GEO không?"
+    a: "Nền tảng của GEO chính là SEO tốt. Một gói SEO tổng thể hiện đại nên tính đến khả năng hiển thị trong AI Overviews và AI Mode, còn việc theo dõi nhiều nền tảng AI và xây thực thể thương hiệu thường là phần mở rộng."
 ---
 
-"SEO tổng thể" là một trong những dịch vụ có phạm vi mơ hồ nhất trên thị trường. Cùng tên gọi, có nơi chỉ viết vài bài mỗi tháng, có nơi làm toàn diện từ kỹ thuật đến nội dung và liên kết. Bài này giúp bạn biết một gói SEO tổng thể đầy đủ gồm những gì để so sánh báo giá.
+"SEO tổng thể" là một trong những dịch vụ có phạm vi mơ hồ nhất trên thị trường. Cùng tên gọi, có nơi chỉ viết vài bài mỗi tháng và gửi báo cáo thứ hạng, có nơi làm toàn diện từ kỹ thuật đến nội dung, liên kết và đo lường chuyển đổi. Doanh nghiệp so sánh báo giá chỉ bằng tổng tiền thường chọn sai.
+
+Bài này là hướng dẫn đầy đủ về **dịch vụ SEO tổng thể**: định nghĩa, khác gì SEO từ khóa, các hạng mục một gói đầy đủ cần có, lộ trình 6 tháng điển hình, báo cáo nên có gì, chi phí phụ thuộc vào đâu, và dấu hiệu nhận biết dịch vụ kém.
 
 ## SEO tổng thể là gì
 
-Là cách tiếp cận cải thiện **toàn bộ website** để tăng lượng truy cập tự nhiên có giá trị, thay vì chỉ đẩy một vài từ khóa. Mục tiêu đo bằng traffic tự nhiên, lead, doanh thu từ tìm kiếm, không chỉ bằng thứ hạng của 10 từ khóa.
+**SEO tổng thể** là cách tiếp cận cải thiện **toàn bộ website** để tăng lượng truy cập tự nhiên có giá trị từ công cụ tìm kiếm, thay vì chỉ đẩy một vài từ khóa. Mục tiêu đo bằng:
 
-## Các hạng mục
+- Lượt hiển thị và lượt nhấp tự nhiên trên toàn bộ các nhóm chủ đề liên quan.
+- Lead, cuộc gọi, đơn hàng đến từ tìm kiếm tự nhiên.
+- Doanh thu từ kênh tìm kiếm.
 
-| Hạng mục | Công việc chính |
+Thứ hạng của từng từ khóa chỉ là chỉ báo phụ.
+
+## SEO tổng thể và SEO từ khóa
+
+| Tiêu chí | SEO từ khóa | SEO tổng thể |
+|---|---|---|
+| Mục tiêu | Lên top danh sách từ khóa cố định | Tăng traffic và chuyển đổi tự nhiên trên toàn website |
+| Phạm vi | Vài trang đích | Toàn bộ website |
+| Đo lường | Thứ hạng từng từ khóa | Traffic, chuyển đổi, doanh thu, cộng thứ hạng |
+| Kỹ thuật | Chỉ sửa khi ảnh hưởng trang đích | Audit và sửa toàn diện |
+| Nội dung | Tập trung trang đích | Cụm chủ đề, cập nhật nội dung cũ |
+| Rủi ro | Phụ thuộc vài từ khóa, dễ bị đẩy chiến thuật ngắn hạn | Phân tán, bền vững hơn |
+| Phù hợp | Ngân sách nhỏ, mục tiêu rất cụ thể | Doanh nghiệp coi tìm kiếm là kênh dài hạn |
+
+SEO từ khóa không sai. Nó phù hợp khi doanh nghiệp có một vài từ khóa mang lại phần lớn doanh thu. Nhưng nếu website có nhiều dịch vụ, sản phẩm và muốn phát triển bền vững, SEO tổng thể hiệu quả hơn.
+
+## Các hạng mục của SEO tổng thể
+
+### 1. Audit toàn diện
+
+| Mảng | Nội dung kiểm tra |
 |---|---|
-| Audit | Kỹ thuật, nội dung, liên kết, đối thủ, dữ liệu Search Console |
-| Technical SEO | Lập chỉ mục, tốc độ, cấu trúc URL, canonical, schema, sitemap, di động |
-| Nghiên cứu từ khóa | Nhóm theo ý định, gán cho trang, xác định khoảng trống |
-| Onpage | Title, meta, heading, nội dung trang dịch vụ, liên kết nội bộ |
-| Content | Kế hoạch nội dung theo cụm chủ đề, viết và cập nhật bài |
-| Offpage | Liên kết từ website uy tín, PR, hợp tác, nhắc tên thương hiệu |
-| Local SEO | Google Business Profile, NAP, đánh giá (nếu có địa điểm) |
-| Đo lường | Search Console, GA4, báo cáo định kỳ |
+| Kỹ thuật | Lập chỉ mục, thu thập, tốc độ, di động, URL, canonical, redirect, sitemap, robots.txt, schema |
+| Nội dung | Trang mỏng, trùng lặp, ăn thịt từ khóa, trang thiếu, nội dung cũ |
+| Cấu trúc | Sơ đồ trang, liên kết nội bộ, trang mồ côi, độ sâu click |
+| Liên kết ngoài | Hồ sơ backlink, liên kết độc hại, cơ hội |
+| Đối thủ | Ai đang xếp hạng, bằng loại trang nào, khoảng cách nội dung |
+| Dữ liệu | Search Console, Analytics: trang nào đang có giá trị |
 
-Ngày nay, một gói SEO tổng thể tốt cũng nên tính đến khả năng hiển thị trong các tính năng AI của Google, xem [GEO là gì, khác SEO thế nào](/bai-viet/geo-la-gi-khac-seo-the-nao/).
+Đầu ra là danh sách việc **xếp theo tác động**, không phải danh sách 300 lỗi không biết sửa cái nào trước.
+
+### 2. Technical SEO
+
+- Sửa lỗi lập chỉ mục, đặc biệt nhóm trang quan trọng bị "Đã thu thập dữ liệu – chưa lập chỉ mục". Xem [hướng dẫn xử lý](/bai-viet/da-thu-thap-du-lieu-chua-lap-chi-muc/).
+- Tối ưu Core Web Vitals. Xem [Core Web Vitals](/bai-viet/core-web-vitals-do-va-toi-uu/).
+- Chuẩn hóa URL, canonical, redirect.
+- Dữ liệu có cấu trúc. Xem [schema markup](/bai-viet/schema-markup-cho-website-doanh-nghiep/).
+- Kiểm soát trang lọc, phân trang, tag (với website lớn).
+
+### 3. Nghiên cứu từ khóa và bản đồ nội dung
+
+- Nhóm từ khóa theo ý định, gán cho trang hiện có hoặc trang cần tạo.
+- Phát hiện các trang tranh nhau cùng từ khóa.
+- Xây bản đồ cụm chủ đề quanh các trang dịch vụ. Xem [content pillar và cluster](/bai-viet/content-seo-pillar-cluster/).
+
+### 4. Onpage
+
+- Title, meta description, heading cho trang quan trọng.
+- Nội dung trang dịch vụ: bổ sung quy trình, giá, dự án, FAQ. Xem [viết nội dung trang dịch vụ chuẩn SEO](/bai-viet/viet-noi-dung-trang-dich-vu-chuan-seo/).
+- Liên kết nội bộ theo cấu trúc silo. Xem [internal link](/bai-viet/internal-link-cau-truc-silo/).
+- Ảnh: nén, alt, kích thước.
+
+### 5. Content
+
+- Kế hoạch nội dung theo cụm chủ đề, ưu tiên cụm gần trang dịch vụ.
+- Viết bài mới với thông tin chuyên môn thật từ doanh nghiệp.
+- **Cập nhật bài cũ** có lượt hiển thị nhưng thứ hạng chưa tốt. Đây thường là việc có tác động nhanh nhất.
+- Gộp các bài mỏng, trùng ý.
+
+### 6. Offpage
+
+- Liên kết từ website uy tín, liên quan ngành: báo chí, hiệp hội, đối tác, sự kiện.
+- Nhắc tên thương hiệu tự nhiên qua chia sẻ chuyên môn.
+- Tránh mua liên kết hàng loạt từ mạng lưới website kém chất lượng.
+
+### 7. Local SEO (nếu có địa điểm)
+
+Google Business Profile, thông tin nhất quán, đánh giá. Xem [SEO Google Maps](/bai-viet/seo-google-maps-google-business-profile/).
+
+### 8. Đo lường và báo cáo
+
+Search Console, GA4, theo dõi chuyển đổi, báo cáo định kỳ.
+
+### 9. Khả năng hiển thị trong AI Search
+
+Theo dõi báo cáo hiệu suất AI tạo sinh trong Search Console, đảm bảo nội dung đủ điều kiện được dùng làm nguồn. Xem [GEO là gì, khác SEO thế nào](/bai-viet/geo-la-gi-khac-seo-the-nao/).
 
 ## Lộ trình 6 tháng điển hình
 
-**Tháng 1: Audit và sửa nền tảng**
-- Audit toàn diện, ưu tiên lỗi theo tác động.
-- Sửa lỗi kỹ thuật nghiêm trọng: lập chỉ mục, redirect, tốc độ.
-- Nghiên cứu từ khóa, xây bản đồ nội dung.
+| Tháng | Trọng tâm | Kết quả mong đợi |
+|---|---|---|
+| 1 | Audit, sửa lỗi kỹ thuật nghiêm trọng, nghiên cứu từ khóa, bản đồ nội dung | Website không còn rào cản lớn |
+| 2 | Onpage trang dịch vụ, danh mục; liên kết nội bộ; schema; Google Business Profile | Trang quan trọng được tối ưu |
+| 3 | Viết cụm nội dung đầu tiên quanh dịch vụ chủ lực; cập nhật bài cũ | Lượt hiển thị bắt đầu tăng |
+| 4 | Mở rộng nội dung; bắt đầu xây uy tín | Một số nhóm từ khóa cải thiện thứ hạng |
+| 5 | Tiếp tục nội dung và uy tín; tối ưu theo dữ liệu Search Console | Traffic tự nhiên tăng rõ hơn |
+| 6 | Đánh giá tổng thể, so với số liệu nền, kế hoạch 6 tháng tiếp | Có dữ liệu để quyết định đầu tư |
 
-**Tháng 2: Onpage các trang quan trọng**
-- Tối ưu trang dịch vụ, danh mục mang doanh thu.
-- Cấu trúc liên kết nội bộ theo [silo](/bai-viet/internal-link-cau-truc-silo/).
-- Schema, Google Business Profile.
+Lộ trình thực tế thay đổi theo tình trạng website. Website có nhiều lỗi kỹ thuật cần nhiều thời gian hơn cho tháng 1–2. Website mới hoàn toàn cần thời gian để Google tin tưởng.
 
-**Tháng 3–4: Nội dung**
-- Viết bài theo cụm chủ đề, ưu tiên cụm gần trang dịch vụ.
-- Cập nhật bài cũ có lượt hiển thị nhưng chưa có thứ hạng tốt.
+## Báo cáo SEO nên có gì
 
-**Tháng 4–6: Uy tín và mở rộng**
-- Xây liên kết và nhắc tên thương hiệu từ nguồn liên quan.
-- Mở rộng sang cụm chủ đề mới dựa trên dữ liệu Search Console.
-- Đánh giá, điều chỉnh chiến lược.
+| Mục | Nguồn | Ý nghĩa |
+|---|---|---|
+| Lượt hiển thị, lượt nhấp tự nhiên theo nhóm trang | Search Console | Website có được thấy và chọn nhiều hơn không |
+| Chuyển đổi từ tìm kiếm tự nhiên | GA4 | SEO có ra khách không |
+| Số trang được lập chỉ mục, lỗi còn tồn | Search Console | Sức khỏe kỹ thuật |
+| Thứ hạng nhóm từ khóa chính | Công cụ theo dõi | Chỉ báo phụ |
+| Lượt hiển thị trong tính năng AI | Search Console | Hiện diện trong AI Overviews, AI Mode |
+| Việc đã làm trong kỳ | Đơn vị SEO | Minh bạch |
+| Kế hoạch kỳ tới | Đơn vị SEO | Định hướng |
 
-## Báo cáo nên có gì
+Báo cáo chỉ có thứ hạng mà không có traffic và chuyển đổi là báo cáo thiếu. Báo cáo không liệt kê việc đã làm cụ thể trên website là dấu hiệu đáng lo.
 
-- **Lượt hiển thị và lượt nhấp tự nhiên** theo nhóm trang (dịch vụ, blog, danh mục), từ Search Console.
-- **Chuyển đổi từ tìm kiếm tự nhiên:** form, cuộc gọi, đơn hàng từ GA4.
-- **Số trang được lập chỉ mục** và các lỗi kỹ thuật còn tồn tại.
-- **Thứ hạng nhóm từ khóa chính** như một chỉ báo phụ.
-- **Danh sách việc đã làm** trong kỳ và kế hoạch kỳ tới.
+## Chi phí SEO tổng thể phụ thuộc vào đâu
 
-Báo cáo chỉ có thứ hạng mà không có traffic và chuyển đổi là báo cáo thiếu.
+- **Quy mô website:** số trang, số dịch vụ, số sản phẩm.
+- **Tình trạng kỹ thuật ban đầu:** website nhiều lỗi cần nhiều công sửa.
+- **Mức độ cạnh tranh ngành:** ngành cạnh tranh cao cần nhiều nội dung và uy tín hơn.
+- **Khối lượng nội dung mỗi tháng** và độ chuyên sâu.
+- **Offpage:** chiến dịch xây uy tín, PR.
+- **Local SEO:** số địa điểm.
+- **Ai sửa kỹ thuật:** đơn vị SEO tự sửa hay cần đội phát triển của doanh nghiệp.
 
 ## Dấu hiệu dịch vụ SEO kém
 
-- Cam kết "top 1" trong thời gian ngắn.
-- Không yêu cầu quyền truy cập Search Console và Analytics.
-- Không giải thích được đã làm gì cụ thể trên website của bạn.
-- Mua hàng loạt backlink từ mạng lưới website kém chất lượng.
-- Sản xuất hàng loạt bài viết na ná nhau. Google xếp việc này vào lạm dụng nội dung quy mô lớn.
+- **Cam kết "top 1"** trong thời gian ngắn cho từ khóa cạnh tranh.
+- **Không yêu cầu quyền truy cập** Search Console và Analytics.
+- **Không giải thích được** đã làm gì cụ thể trên website.
+- **Mua hàng loạt backlink** từ mạng lưới website kém chất lượng.
+- **Sản xuất hàng loạt bài viết na ná nhau.** Google xếp việc tạo hàng loạt trang cho các biến thể truy vấn để thao túng thứ hạng vào lạm dụng nội dung quy mô lớn.
+- **Chỉ báo cáo thứ hạng** những từ khóa dễ, không có traffic và chuyển đổi.
+- **Không đụng đến kỹ thuật** dù website có lỗi rõ ràng.
+
+## Đọc báo cáo SEO thế nào cho đúng
+
+Nhiều chủ doanh nghiệp nhận báo cáo SEO hằng tháng nhưng không biết đánh giá. Một vài nguyên tắc:
+
+- **So sánh cùng kỳ, không so tháng liền kề** với ngành có mùa vụ. Tháng Tết giảm traffic là bình thường với nhiều ngành.
+- **Nhìn xu hướng 3 tháng**, không phản ứng với biến động một tuần. Thứ hạng dao động là chuyện thường ngày.
+- **Tách traffic thương hiệu và không thương hiệu.** Lượt tìm tên công ty tăng thường đến từ quảng cáo, PR, không hẳn từ SEO. SEO tổng thể đáng giá khi traffic từ truy vấn không chứa tên thương hiệu tăng.
+- **Hỏi "trang nào ra khách?"** Một bài blog có 5.000 lượt xem nhưng không ra lead nào ít giá trị hơn trang dịch vụ có 300 lượt xem và 15 lead.
+- **Kiểm tra việc đã làm có khớp với kế hoạch không.** Nếu ba tháng liền báo cáo chỉ ghi "viết 4 bài", cần hỏi về kỹ thuật, onpage, liên kết.
+
+## Khi nào nên dừng hoặc đổi đơn vị SEO
+
+- Sau 6 tháng, lượt hiển thị và traffic không thương hiệu không cải thiện, và đơn vị không giải thích được nguyên nhân cụ thể.
+- Website bị cảnh báo thủ công (manual action) trong Search Console do liên kết hoặc nội dung spam.
+- Đơn vị không cấp lại quyền truy cập công cụ, không chia sẻ dữ liệu gốc.
+- Báo cáo không trung thực: thứ hạng tự đo không khớp với Search Console.
+
+Trước khi đổi, hãy yêu cầu bàn giao: danh sách việc đã làm, nội dung đã viết, danh sách liên kết đã xây, tài khoản công cụ.
+
+## Doanh nghiệp cần đóng góp gì
+
+SEO không phải việc đơn vị bên ngoài tự làm được hoàn toàn. Doanh nghiệp cần:
+
+- Cấp quyền truy cập công cụ và website.
+- **Cung cấp thông tin chuyên môn:** quy trình, giá, dự án, câu hỏi khách hay hỏi. Đây là nguyên liệu để nội dung khác đối thủ.
+- Duyệt nội dung trong thời gian hợp lý.
+- Thông báo trước khi thay đổi website (đổi giao diện, đổi URL).
 
 ## SEO tổng thể có phù hợp với bạn không
 
-Phù hợp khi website đã có nền tảng tương đối (hoặc sẵn sàng sửa), doanh nghiệp xác định tìm kiếm tự nhiên là kênh dài hạn và có thể đóng góp thông tin chuyên môn cho nội dung. Nếu website quá cũ, nhiều lỗi nền tảng, đôi khi [thiết kế lại website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/) là bước hiệu quả hơn.
+**Phù hợp khi:**
 
-[Dịch vụ SEO tổng thể của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-seo-tong-the) gồm Onpage, Offpage và Technical trong một kế hoạch thống nhất, báo cáo theo dữ liệu Search Console và Analytics của chính website. Nếu website đang gặp lỗi lập chỉ mục, xem trước bài [xử lý lỗi "Đã thu thập dữ liệu – chưa lập chỉ mục"](/bai-viet/da-thu-thap-du-lieu-chua-lap-chi-muc/).
+- Website đã có nền tảng tương đối hoặc sẵn sàng sửa.
+- Doanh nghiệp xác định tìm kiếm tự nhiên là kênh dài hạn.
+- Có thể kiên nhẫn 3–6 tháng trước khi thấy kết quả rõ.
+- Có thể đóng góp thông tin chuyên môn cho nội dung.
+
+**Cân nhắc phương án khác khi:**
+
+- Website quá cũ, nhiều lỗi nền tảng: [thiết kế lại website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/) thường hiệu quả hơn.
+- Cần khách hàng ngay trong tháng này: quảng cáo kết hợp [landing page](/bai-viet/thiet-ke-landing-page-chuyen-doi-cao/) song song với SEO.
+- Doanh nghiệp địa phương nhỏ: ưu tiên [SEO Google Maps](/bai-viet/seo-google-maps-google-business-profile/) trước.
+
+## Dịch vụ SEO tổng thể tại Tấn Phát Digital
+
+[Dịch vụ SEO tổng thể của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-seo-tong-the) gồm Onpage, Offpage và Technical trong một kế hoạch thống nhất: audit toàn diện, SEO kỹ thuật chuyên sâu, content SEO theo cụm chủ đề, xây liên kết chất lượng, Local SEO cho doanh nghiệp địa phương, báo cáo theo dữ liệu Search Console và Analytics của chính website.
+
+Vì Tấn Phát Digital cũng là đơn vị thiết kế và lập trình website, các lỗi kỹ thuật được sửa trực tiếp thay vì chỉ liệt kê trong báo cáo. Doanh nghiệp đang có website lỗi lập chỉ mục hoặc mất traffic sau khi đổi website có thể bắt đầu với [dịch vụ SEO website](https://tanphatdigital.com/vi/services/seo-website). Liên hệ Hotline/Zalo 0374 225 294 để trao đổi.
