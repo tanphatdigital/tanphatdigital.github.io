@@ -1,6 +1,6 @@
 ---
 import Seo from '../components/Seo.astro';
-import { SITE, ORG, CATEGORIES, SERVICES } from '../consts';
+import { SITE, ORG, CATEGORIES, SERVICES, LOGO_MARK } from '../consts';
 import '../styles/global.css';
 
 interface Props {
@@ -36,8 +36,8 @@ const path = Astro.url.pathname;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href={LOGO_MARK} />
     <Seo {...props} schema={schema} />
   </head>
   <body>
@@ -45,7 +45,7 @@ const path = Astro.url.pathname;
     <header class="site-header">
       <div class="wrap header-inner">
         <a href="/" class="brand" aria-label="Trang chủ">
-          <span class="brand-mark">TPD</span>
+          <img class="brand-logo" src={LOGO_MARK} alt="Logo Tấn Phát Digital" width="34" height="34" />
           <span class="brand-text">Tấn Phát Digital <em>Knowledge</em></span>
         </a>
         <nav aria-label="Điều hướng chính">

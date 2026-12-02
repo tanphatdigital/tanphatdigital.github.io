@@ -15,7 +15,7 @@ export const SITE = {
 export const ORG = {
   name: 'Tấn Phát Digital',
   url: 'https://tanphatdigital.com',
-  logo: 'https://tanphatdigital.github.io/logo.png',
+  logo: 'https://tanphatdigital.com/logo/tan-phat-digital-mark.svg',
   phone: '+84374225294',
   email: 'info@tanphatdigital.com',
   address: 'Bình Thạnh, TP. Hồ Chí Minh',
@@ -78,3 +78,6 @@ export const CATEGORIES = {
 } as const;
 
 export type CategoryKey = keyof typeof CATEGORIES;
+
+// Logo chính thức lấy từ tanphatdigital.com
+export const LOGO_MARK = 'https://tanphatdigital.com/logo/tan-phat-digital-mark.svg';
