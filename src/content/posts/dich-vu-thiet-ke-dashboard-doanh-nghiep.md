@@ -204,6 +204,124 @@ Cách tiết kiệm: bắt đầu với 2–3 nguồn quan trọng nhất và 8�
 
 Cách khắc phục hiệu quả nhất: giám đốc mở dashboard trong buổi họp giao ban đầu tuần, hỏi trực tiếp người phụ trách về các chỉ số màu đỏ.
 
+## Bộ KPI mẫu theo phòng ban
+
+Dưới đây là bộ chỉ số khởi đầu chúng tôi hay dùng làm khung thảo luận trong buổi khảo sát. Không doanh nghiệp nào cần tất cả; mục tiêu là chọn 5–8 chỉ số thật sự dùng để ra quyết định cho mỗi vai trò.
+
+| Phòng ban | Chỉ số kết quả | Chỉ số dẫn dắt |
+|---|---|---|
+| Ban giám đốc | Doanh thu thuần, lợi nhuận gộp, dòng tiền, công nợ quá hạn | Pipeline có trọng số, đơn hàng mới, tỉ lệ khách quay lại |
+| Kinh doanh | Doanh số so mục tiêu, số hợp đồng mới, giá trị đơn trung bình | Số cuộc gọi, lịch hẹn, báo giá gửi đi, thời gian phản hồi lead |
+| Marketing | Khách hàng mới theo kênh, chi phí trên mỗi khách hàng | Lead, lead đạt chuẩn, lượt truy cập tự nhiên, lượt hiển thị trong tính năng AI |
+| Chăm sóc khách hàng | Tỉ lệ giữ chân, tỉ lệ gia hạn, điểm hài lòng | Thời gian xử lý yêu cầu, số yêu cầu tồn |
+| Vận hành, kho | Tỉ lệ giao đúng hạn, tỉ lệ hoàn hàng | Đơn chờ xử lý, đơn sắp trễ, tồn khả dụng |
+| Tài chính | Doanh thu thực thu, chi phí theo nhóm, biên lợi nhuận | Công nợ sắp đến hạn, chi phí vượt kế hoạch |
+| Nhân sự | Tỉ lệ nghỉ việc, chi phí nhân sự trên doanh thu | Vị trí đang tuyển, giờ đào tạo, tỉ lệ đi làm |
+
+Chỉ số dẫn dắt cho biết sớm điều gì sắp xảy ra với chỉ số kết quả. Một dashboard chỉ có chỉ số kết quả giống như lái xe chỉ nhìn gương chiếu hậu.
+
+Chi tiết từng loại: [dashboard điều hành cho giám đốc](/bai-viet/dashboard-dieu-hanh-cho-giam-doc/), [dashboard bán hàng](/bai-viet/dashboard-ban-hang-thoi-gian-thuc/), [dashboard marketing hợp nhất](/bai-viet/dashboard-marketing-hop-nhat/), [dashboard vận hành kho và đơn hàng](/bai-viet/dashboard-van-hanh-kho-va-don-hang/).
+
+## Dashboard theo ngành
+
+### Bán lẻ, chuỗi cửa hàng
+
+- Doanh thu theo cửa hàng, theo giờ, so với cùng kỳ.
+- Giá trị hóa đơn trung bình, số hóa đơn.
+- Sản phẩm bán chạy, sản phẩm tồn lâu.
+- Tồn kho dưới ngưỡng theo cửa hàng.
+- Quản lý từng cửa hàng chỉ thấy số của cửa hàng mình.
+
+### Phân phối B2B
+
+- Doanh số theo khu vực, đại lý, nhân viên.
+- Công nợ theo tuổi nợ, đại lý vượt hạn mức.
+- Đơn hàng chờ giao, tỉ lệ giao đúng hạn.
+- Biên lợi nhuận theo nhóm sản phẩm sau chiết khấu.
+
+### Giáo dục, đào tạo
+
+- Phễu tuyển sinh theo nguồn, chi phí trên mỗi học viên.
+- Sĩ số theo lớp, cơ sở; lớp chưa đủ để khai giảng.
+- Học phí đã thu, công nợ quá hạn.
+- Tỉ lệ chuyên cần, tỉ lệ tái đăng ký.
+
+Xem [CRM cho trung tâm đào tạo](/bai-viet/crm-cho-trung-tam-dao-tao/).
+
+### Bất động sản
+
+- Tình trạng giỏ hàng theo dự án (còn trống, giữ chỗ, đặt cọc, đã ký).
+- Phễu giao dịch theo nhóm, đại lý.
+- Chi phí trên mỗi giao dịch theo chiến dịch.
+- Dòng tiền dự kiến theo tiến độ thanh toán.
+
+Xem [CRM cho doanh nghiệp bất động sản](/bai-viet/crm-cho-doanh-nghiep-bat-dong-san/).
+
+### Sản xuất
+
+- Sản lượng so kế hoạch theo ca, chuyền.
+- Tỉ lệ lỗi, thời gian dừng máy.
+- Đơn hàng sản xuất trễ tiến độ.
+- Tiêu hao nguyên vật liệu so với định mức.
+
+### Dịch vụ chuyên môn (agency, tư vấn, xây dựng)
+
+- Doanh thu theo dự án, biên lợi nhuận dự án.
+- Giờ công thực tế so với dự toán.
+- Dự án trễ mốc, công nợ theo mốc thanh toán.
+- Hiệu suất sử dụng nhân sự.
+
+## Ví dụ: từ 12 file Excel đến một dashboard điều hành
+
+Một doanh nghiệp phân phối có 4 chi nhánh. Mỗi thứ Hai, kế toán gom 12 file Excel từ các chi nhánh và phòng ban, mất gần một ngày để ra báo cáo tuần. Số liệu thường lệch vì mỗi chi nhánh tính doanh số theo thời điểm khác nhau.
+
+**Cách triển khai:**
+
+1. **Tuần 1–2:** khảo sát, thống nhất từ điển 14 chỉ số với giám đốc, kế toán trưởng và trưởng chi nhánh. Quyết định doanh số tính theo ngày xuất hóa đơn.
+2. **Tuần 3–4:** chuẩn hóa mẫu dữ liệu, kết nối phần mềm bán hàng và kế toán qua API, các số liệu còn lại nhập qua Google Sheets theo mẫu cố định.
+3. **Tuần 5–6:** dựng kho dữ liệu báo cáo, tính chỉ số, thiết kế màn hình cho giám đốc và trưởng chi nhánh.
+4. **Tuần 7–8:** chạy song song với báo cáo Excel, đối chiếu từng tuần, sửa chênh lệch.
+5. **Tuần 9:** ngừng báo cáo Excel, dashboard thành màn hình mở đầu cuộc họp giao ban.
+
+**Kết quả:** kế toán không còn mất ngày thứ Hai để tổng hợp; giám đốc thấy số liệu mỗi sáng thay vì mỗi tuần; công nợ quá hạn được cảnh báo qua Zalo cho trưởng chi nhánh. Quan trọng hơn, cả công ty dùng cùng một con số.
+
+Chi tiết quy trình chuyển đổi: [từ báo cáo Excel đến dashboard tự động](/bai-viet/tu-bao-cao-excel-den-dashboard-tu-dong/).
+
+## Bàn giao và vận hành sau triển khai
+
+Một dashboard được bàn giao đầy đủ nên có:
+
+- **Từ điển chỉ số** bản cuối, có người chịu trách nhiệm từng chỉ số.
+- **Sơ đồ nguồn dữ liệu** và lịch đồng bộ.
+- **Tài khoản và phân quyền** theo vai trò, do doanh nghiệp quản lý.
+- **Hướng dẫn sử dụng** ngắn theo vai trò, video thao tác.
+- **Mã nguồn và tài liệu kỹ thuật** (với dashboard may đo).
+- **Cơ chế cảnh báo lỗi đồng bộ** gửi đến người phụ trách.
+
+Trong vận hành, dashboard cần được xem lại mỗi quý: chỉ số nào không ai dùng thì bỏ, câu hỏi mới nào cần bổ sung, nguồn dữ liệu nào thay đổi. Dashboard tốt là dashboard thay đổi theo cách doanh nghiệp vận hành.
+
+## Câu hỏi nên hỏi đơn vị làm dashboard
+
+1. Anh/chị bắt đầu từ đâu: từ câu hỏi của chúng tôi hay từ mẫu giao diện có sẵn?
+2. Từ điển chỉ số được xây dựng và duyệt thế nào?
+3. Đối chiếu số liệu với kế toán ra sao, trong bao lâu?
+4. Dữ liệu lưu ở đâu, ai sở hữu, có xuất ra được không?
+5. Khi nguồn dữ liệu lỗi, dashboard hiển thị gì và ai được báo?
+6. Phân quyền theo vai trò, chi nhánh thế nào?
+7. Chi phí vận hành hằng tháng gồm những gì (máy chủ, giấy phép, bảo trì)?
+8. Sau bàn giao, thêm chỉ số mới tính phí thế nào?
+
+## AI và dashboard
+
+Trợ lý AI có thể giúp người xem đặt câu hỏi bằng ngôn ngữ tự nhiên ("doanh thu chi nhánh Thủ Đức tuần này so với tuần trước?") hoặc tự viết đoạn nhận xét về thay đổi bất thường. Để dùng an toàn:
+
+- AI chỉ truy vấn trên **lớp chỉ số đã định nghĩa** trong từ điển, không tự tính lại theo cách riêng.
+- Câu trả lời luôn kèm con số gốc và đường dẫn đến biểu đồ, để người xem kiểm tra.
+- Phân quyền áp dụng cho cả câu hỏi qua AI: trưởng chi nhánh không hỏi được số của chi nhánh khác.
+- Nhận xét tự động là gợi ý, không thay thế phân tích của người hiểu nghiệp vụ.
+
+Nền tảng vẫn là dữ liệu sạch và từ điển chỉ số thống nhất. Không có những thứ đó, AI chỉ làm con số sai trông thuyết phục hơn.
+
 ## Dashboard và CRM
 
 Dashboard bán hàng và dashboard điều hành thường lấy dữ liệu chính từ CRM. Nếu doanh nghiệp đang cân nhắc cả hai, nên thiết kế cùng lúc để dữ liệu CRM được nhập đúng cách cho báo cáo cần có. Xem [dịch vụ thiết kế CRM doanh nghiệp](/bai-viet/dich-vu-thiet-ke-crm-doanh-nghiep/) và [đo lường hiệu quả CRM](/bai-viet/do-luong-hieu-qua-crm/).

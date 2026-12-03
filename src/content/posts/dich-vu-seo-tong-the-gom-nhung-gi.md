@@ -138,6 +138,61 @@ Lộ trình thực tế thay đổi theo tình trạng website. Website có nhi�
 
 Báo cáo chỉ có thứ hạng mà không có traffic và chuyển đổi là báo cáo thiếu. Báo cáo không liệt kê việc đã làm cụ thể trên website là dấu hiệu đáng lo.
 
+## SEO tổng thể theo loại website
+
+Cùng một bộ hạng mục, trọng tâm thay đổi rất nhiều theo loại website:
+
+| Loại website | Trọng tâm | Bài chuyên sâu |
+|---|---|---|
+| Doanh nghiệp dịch vụ | Trang dịch vụ đầy đủ, cụm nội dung kiến thức, tín hiệu tin cậy, Google Maps nếu có địa điểm | [Website chuẩn SEO cho doanh nghiệp dịch vụ](/bai-viet/thiet-ke-website-chuan-seo-cho-doanh-nghiep-dich-vu/) |
+| Doanh nghiệp địa phương | Google Business Profile, đánh giá, trang khu vực có nội dung thật | [SEO Google Maps](/bai-viet/seo-google-maps-google-business-profile/) |
+| Thương mại điện tử | Kiến trúc danh mục, bộ lọc, trang sản phẩm, schema Product, tốc độ | [Website thương mại điện tử chuẩn SEO](/bai-viet/thiet-ke-website-thuong-mai-dien-tu-chuan-seo/) |
+| B2B, phần mềm | Nội dung chuyên sâu theo vấn đề, so sánh, case study, thực thể thương hiệu | [Pillar – cluster](/bai-viet/content-seo-pillar-cluster/) |
+| Website đa ngôn ngữ | Hreflang, bản địa hóa, nghiên cứu từ khóa theo thị trường | [Website đa ngôn ngữ chuẩn SEO](/bai-viet/thiet-ke-website-da-ngon-ngu-chuan-seo/) |
+| Website vừa làm lại | Chuyển hướng, lập chỉ mục, khôi phục thứ hạng | [Chuyển website không mất SEO](/bai-viet/chuyen-website-cu-sang-moi-khong-mat-seo/) |
+
+## Technical SEO: những việc cụ thể
+
+"Technical SEO" thường được ghi một dòng trong báo giá. Với website doanh nghiệp, phần này gồm những việc có thể kiểm chứng:
+
+- Rà soát báo cáo Lập chỉ mục, xử lý trang quan trọng chưa được lập chỉ mục. Xem [cách xử lý](/bai-viet/da-thu-thap-du-lieu-chua-lap-chi-muc/).
+- Dọn trang rác: tag, đính kèm, tham số, trang trùng lặp.
+- Canonical, chuyển hướng, chuỗi chuyển hướng, liên kết hỏng.
+- Sitemap, robots.txt, chính sách bot AI.
+- Core Web Vitals trên di động. Xem [Core Web Vitals](/bai-viet/core-web-vitals-do-va-toi-uu/).
+- Dữ liệu có cấu trúc. Xem [schema markup](/bai-viet/schema-markup-cho-website-doanh-nghiep/).
+- Cấu trúc URL và liên kết nội bộ. Xem [internal link và cấu trúc silo](/bai-viet/internal-link-cau-truc-silo/).
+- Kết xuất với website JavaScript. Xem [SEO cho Next.js](/bai-viet/seo-cho-nextjs-ssr-ssg-metadata-sitemap/).
+
+Mỗi việc nên có trạng thái trước và sau trong báo cáo.
+
+## Ví dụ: 6 tháng SEO cho một doanh nghiệp dịch vụ
+
+Một công ty dịch vụ kỹ thuật B2B tại TP.HCM có website 3 năm tuổi, khoảng 120 trang, lượng truy cập tự nhiên thấp, gần như không có lead từ Google.
+
+**Tháng 1 – Audit và nền tảng:** phát hiện gần một nửa URL là trang tag và đính kèm được lập chỉ mục; 5 trang dịch vụ chỉ có vài đoạn ngắn; trang chủ chậm trên di động; không có sự kiện chuyển đổi trong GA4. Thiết lập đo lường, dọn trang rác, sửa tốc độ.
+
+**Tháng 2 – Từ khóa và cấu trúc:** nghiên cứu từ khóa, gom thành 4 cụm theo 4 dịch vụ; viết lại cấu trúc menu, thêm breadcrumb, schema.
+
+**Tháng 3–4 – Nội dung trang dịch vụ:** phỏng vấn kỹ sư và sale, viết lại 5 trang dịch vụ với quy trình, khoảng giá, dự án thực tế, FAQ. Thêm trang dự án có số liệu.
+
+**Tháng 4–6 – Cụm nội dung và uy tín:** mỗi cụm thêm bài kiến thức trả lời câu hỏi thật của khách; liên kết nội bộ về trang dịch vụ; tối ưu Google Business Profile; xây vài liên kết từ hiệp hội ngành và đối tác.
+
+**Đọc kết quả:** lượt hiển thị tăng trước, lượt nhấp và lead đến sau. Báo cáo tháng 6 so với số liệu nền tháng 1 theo từng cụm, và quan trọng nhất là số lead đạt chuẩn từ tìm kiếm tự nhiên trong CRM. Kết quả cụ thể khác nhau theo ngành và mức cạnh tranh; không ai đảm bảo được vị trí.
+
+## SEO và GEO: làm cùng nhau
+
+Từ năm 2026, phần lớn việc SEO tổng thể cũng phục vụ khả năng hiển thị trong AI Search: website được thu thập tốt, nội dung trả lời trực tiếp, thực thể rõ ràng, nguồn bên thứ ba uy tín. GEO bổ sung phần đo lường trên các nền tảng AI và trọng tâm vào thực thể, nguồn trích dẫn. Một kế hoạch SEO năm 2027 nên tính đến cả hai. Xem [dịch vụ GEO tổng thể 2027](/bai-viet/dich-vu-geo-tong-the-2027/).
+
+## Hợp đồng SEO nên có
+
+- Phạm vi hạng mục và đầu ra từng tháng, không chỉ "tối ưu SEO".
+- Bộ chỉ số báo cáo và nguồn dữ liệu (Search Console, GA4, CRM).
+- Số liệu nền tại thời điểm bắt đầu.
+- Quyền truy cập: doanh nghiệp sở hữu tài khoản Search Console, GA4, Google Business Profile; đơn vị chỉ được cấp quyền.
+- Cách xử lý nội dung, liên kết khi kết thúc hợp đồng (nội dung thuộc về doanh nghiệp).
+- Cam kết không dùng thủ thuật vi phạm hướng dẫn của Google.
+
 ## Chi phí SEO tổng thể phụ thuộc vào đâu
 
 - **Quy mô website:** số trang, số dịch vụ, số sản phẩm.

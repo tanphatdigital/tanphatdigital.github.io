@@ -176,6 +176,59 @@ CRM là nơi tập trung dữ liệu giá trị nhất của doanh nghiệp. B�
 
 Về pháp lý, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 01/01/2026, cùng các nghị định hướng dẫn và xử phạt. Hệ thống được thiết kế tốt giúp việc tuân thủ dễ hơn nhiều. Doanh nghiệp nên tham khảo luật sư về nghĩa vụ cụ thể. Chi tiết trong bài [bảo mật dữ liệu khách hàng trong CRM](/bai-viet/bao-mat-du-lieu-khach-hang-trong-crm/).
 
+## CRM trên điện thoại
+
+Nhân viên kinh doanh, kỹ thuật, giao hàng làm việc ngoài văn phòng nhiều. CRM chỉ dùng tốt trên máy tính sẽ bị cập nhật dồn vào cuối ngày, hoặc không được cập nhật. Phiên bản di động (web responsive, ứng dụng cài lên màn hình hoặc ứng dụng riêng) nên tập trung vào:
+
+- Danh sách việc hôm nay, lịch hẹn, khách cần gọi lại.
+- Bấm gọi, nhắn Zalo ngay từ hồ sơ khách, tự ghi nhận lịch sử.
+- Cập nhật giai đoạn cơ hội, ghi chú bằng vài lần chạm, có thể nhập bằng giọng nói.
+- Chụp ảnh hiện trường, hợp đồng, đính kèm vào hồ sơ.
+- Check-in vị trí khi gặp khách (nếu doanh nghiệp cần và nhân viên được thông báo rõ).
+- Xem nhanh doanh số và hoa hồng tạm tính của bản thân.
+
+## AI trong CRM: dùng ở đâu cho đúng
+
+AI đang được đưa vào hầu hết phần mềm, nhưng trong CRM doanh nghiệp vừa và nhỏ, những ứng dụng mang lại giá trị rõ ràng nhất thường khá cụ thể:
+
+| Ứng dụng | Giá trị | Lưu ý |
+|---|---|---|
+| Tóm tắt lịch sử khách hàng trước cuộc gọi | Sale nắm bối cảnh trong vài giây | Chỉ dùng dữ liệu trong hệ thống, có phân quyền |
+| Soạn nháp email, tin nhắn theo mẫu | Tiết kiệm thời gian | Người gửi kiểm tra trước khi gửi |
+| Tóm tắt, phân loại cuộc gọi đã ghi âm | Không cần ghi chú tay | Cần thông báo và có căn cứ ghi âm phù hợp |
+| Chấm điểm lead theo dữ liệu lịch sử | Ưu tiên lead có khả năng chốt cao | Cần đủ dữ liệu, kiểm tra định kỳ |
+| Trợ lý hỏi đáp số liệu ("tháng này chi nhánh 2 chốt bao nhiêu?") | Quản lý tra cứu nhanh | Câu trả lời phải dựa trên chỉ số đã định nghĩa |
+| Gợi ý việc tiếp theo | Giảm cơ hội bị bỏ quên | Không thay thế quy trình rõ ràng |
+
+Nguyên tắc: AI làm phần việc lặp lại và tóm tắt, con người ra quyết định. Dữ liệu khách hàng gửi đến dịch vụ AI bên ngoài cần được cân nhắc theo quy định bảo vệ dữ liệu cá nhân và điều khoản của nhà cung cấp. CRM có dữ liệu sạch, quy trình rõ thì AI mới hữu ích; CRM dữ liệu lộn xộn thì AI chỉ tóm tắt sai nhanh hơn.
+
+## Ví dụ: CRM cho công ty phân phối thiết bị 20 nhân viên kinh doanh
+
+**Trước khi có CRM:** mỗi sale giữ danh sách khách trong Excel và Zalo riêng; lead từ website gửi về email chung, nhiều lead nửa ngày sau mới được gọi; trưởng phòng tổng hợp báo cáo tuần bằng cách hỏi từng người; kế toán và kinh doanh đối chiếu công nợ qua tin nhắn.
+
+**Phạm vi phiên bản đầu (khoảng 10–12 tuần):**
+
+- Quản lý khách hàng, người liên hệ, chống trùng theo số điện thoại.
+- Lead từ website và quảng cáo vào thẳng CRM, tự phân bổ theo khu vực, nhắc nếu chưa liên hệ sau 30 phút.
+- Pipeline 6 giai đoạn, báo giá theo mẫu, phê duyệt chiết khấu.
+- Đồng bộ trạng thái thanh toán từ phần mềm kế toán.
+- Dashboard cho trưởng phòng và màn hình cá nhân cho sale với hoa hồng tạm tính.
+
+**Sau 3 tháng sử dụng:** gần như toàn bộ lead được liên hệ trong ngày; báo cáo tuần lấy trực tiếp từ hệ thống; khi một sale nghỉ việc, khách hàng và lịch sử trao đổi được chuyển giao ngay cho người khác. Giai đoạn tiếp theo bổ sung chăm sóc sau bán và nhắc gia hạn hợp đồng bảo trì.
+
+Cách đo hiệu quả chi tiết: [đo lường hiệu quả CRM](/bai-viet/do-luong-hieu-qua-crm/).
+
+## Bàn giao: doanh nghiệp nhận được gì
+
+- **Mã nguồn đầy đủ** và quyền sử dụng, chỉnh sửa.
+- **Cơ sở dữ liệu** trên hạ tầng do doanh nghiệp sở hữu hoặc có quyền truy cập đầy đủ.
+- **Tài liệu kỹ thuật:** kiến trúc, mô hình dữ liệu, API, cách triển khai.
+- **Tài liệu người dùng** theo vai trò, video hướng dẫn.
+- **Tài khoản quản trị cao nhất** thuộc doanh nghiệp.
+- **Kế hoạch bảo trì, sao lưu** và cách liên hệ khi có sự cố.
+
+Nhờ vậy doanh nghiệp không bị phụ thuộc vào một đơn vị duy nhất, có thể tự phát triển tiếp hoặc thuê đơn vị khác nếu cần.
+
 ## Chi phí thiết kế CRM phụ thuộc vào đâu
 
 - **Số module và độ phức tạp của quy trình:** số giai đoạn, số cấp duyệt, số loại đối tượng dữ liệu.

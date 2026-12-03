@@ -210,6 +210,48 @@ Bộ câu hỏi là xương sống của mọi dịch vụ GEO. Một vài ví d
 
 Mỗi câu hỏi được gán cho một trang trên website. Câu nào chưa có trang trả lời tốt là khoảng trống nội dung cần lấp. Câu có tên thương hiệu dùng để kiểm tra AI mô tả doanh nghiệp đúng hay sai.
 
+## GEO trong bức tranh marketing chung
+
+GEO không đứng riêng. Hiệu quả nhất khi phối hợp với các kênh doanh nghiệp đang làm:
+
+| Kênh | Đóng góp cho GEO | GEO đóng góp lại |
+|---|---|---|
+| SEO | Nền tảng thu thập, lập chỉ mục, nội dung, liên kết | Nội dung trả lời trực tiếp cũng tăng khả năng xuất hiện ở đoạn trích nổi bật |
+| Google Business Profile | Nguồn chính cho câu hỏi địa phương | Thông tin nhất quán, đánh giá có nội dung |
+| PR, báo chí | Nguồn bên thứ ba uy tín xác nhận thực thể | Thông điệp thương hiệu nhất quán |
+| Mạng xã hội, YouTube | Nội dung đa định dạng, tín hiệu thương hiệu | Video có mô tả, bản ghi rõ ràng |
+| Quảng cáo | Tăng nhận diện, lượt tìm kiếm thương hiệu | Trang đích có nội dung tốt hơn |
+| CRM | Đo khách tự khai nguồn AI, chất lượng lead | Câu hỏi thật của khách để làm nội dung |
+
+Một doanh nghiệp chỉ "làm GEO" trên website mà không có hồ sơ doanh nghiệp tốt, không được nhắc ở đâu khác, thường khó được AI gợi ý tên.
+
+## Bài viết chuyên sâu theo từng hạng mục
+
+Mỗi hạng mục ở trên có bài hướng dẫn riêng trên website này:
+
+- Khái niệm và khác biệt với SEO: [GEO là gì, khác SEO thế nào](/bai-viet/geo-la-gi-khac-seo-the-nao/).
+- Tác động của AI Overviews, AI Mode: [ảnh hưởng đến doanh nghiệp Việt](/bai-viet/ai-overviews-ai-mode-anh-huong-doanh-nghiep-viet/).
+- Kỹ thuật, quyền truy cập: [quản lý bot AI bằng robots.txt](/bai-viet/quan-ly-bot-ai-robots-txt-search-console/), [llms.txt có cần thiết không](/bai-viet/llms-txt-co-can-thiet-khong/).
+- Nội dung: [viết nội dung để AI trích dẫn](/bai-viet/viet-noi-dung-de-ai-trich-dan/).
+- Thực thể: [thực thể thương hiệu cho AI Search](/bai-viet/thuc-the-thuong-hieu-cho-ai-search/).
+- Địa phương: [GEO cho doanh nghiệp địa phương](/bai-viet/geo-cho-doanh-nghiep-dia-phuong/).
+- Đo lường: [đo lường hiệu quả GEO](/bai-viet/do-luong-hieu-qua-geo/).
+- Tự đánh giá: [checklist GEO 2027](/bai-viet/checklist-geo-2027/).
+
+## Mẫu báo cáo GEO hằng tháng
+
+Một báo cáo tháng tốt ngắn gọn, dựa trên dữ liệu có thể kiểm chứng:
+
+1. **Tóm tắt:** ba thay đổi quan trọng nhất trong tháng và quyết định cho tháng sau.
+2. **Search Console:** lượt hiển thị trong tính năng AI của Search, các trang được dùng nhiều nhất, so với tháng trước và số liệu nền.
+3. **GA4:** lượt truy cập và chuyển đổi từ trợ lý AI.
+4. **Bộ câu hỏi theo dõi:** tỉ lệ câu hỏi có nhắc thương hiệu, có trích dẫn website, theo nền tảng; đối thủ được nhắc thay.
+5. **Lỗi mô tả thương hiệu:** đã phát hiện, đã sửa ở nguồn nào, còn tồn tại.
+6. **Việc đã làm:** nội dung mới, nội dung cập nhật, thay đổi kỹ thuật, hồ sơ, nguồn bên thứ ba.
+7. **Kế hoạch tháng tới.**
+
+Ảnh chụp câu trả lời AI chỉ nên là minh họa đi kèm, không phải bằng chứng chính.
+
 ## Lộ trình 90 ngày đầu tiên
 
 | Tuần | Trọng tâm | Kết quả cần đạt |
