@@ -127,6 +127,20 @@ Trọng tâm: cập nhật gói npm có lỗ hổng (`npm audit`), phiên bản 
 
 Thêm: kiểm tra thanh toán, phí vận chuyển, đồng bộ tồn kho với sàn, email giao dịch, sản phẩm hết hàng, nguồn cấp dữ liệu Merchant Center.
 
+## Trước mùa cao điểm và chiến dịch lớn
+
+Trước Tết, ngày khuyến mãi lớn, đợt mở bán hoặc chiến dịch quảng cáo lớn, làm thêm một vòng kiểm tra:
+
+- [ ] Không cập nhật lớn trong tuần trước chiến dịch, chỉ vá bảo mật khẩn cấp.
+- [ ] Sao lưu đầy đủ ngay trước ngày chạy.
+- [ ] Kiểm tra tài nguyên máy chủ, cache, CDN đủ chịu lượng truy cập tăng.
+- [ ] Gửi thử form, đặt thử đơn, thanh toán thử trên điện thoại.
+- [ ] Landing page chiến dịch tải nhanh trên di động.
+- [ ] Tracking và UTM của chiến dịch ghi nhận đúng.
+- [ ] Có người trực xử lý sự cố trong thời gian chiến dịch, có số liên lạc của hosting.
+
+Website sập đúng ngày chạy quảng cáo lớn là thiệt hại kép: mất chi phí quảng cáo và mất khách.
+
 ## Mẫu báo cáo bảo trì hằng tháng
 
 ```text
