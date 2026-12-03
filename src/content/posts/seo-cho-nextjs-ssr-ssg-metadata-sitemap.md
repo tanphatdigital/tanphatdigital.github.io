@@ -241,6 +241,22 @@ module.exports = {
 
 Dùng `next/link` cho liên kết nội bộ: tạo thẻ `<a href>` chuẩn mà bot đọc được. Không dùng `onClick` với `router.push` cho liên kết điều hướng chính, vì bot không đi theo được. Xem [internal link và cấu trúc silo](/bai-viet/internal-link-cau-truc-silo/).
 
+## Bước 13: Phân trang, tìm kiếm nội bộ, bộ lọc
+
+- **Phân trang danh sách bài viết, sản phẩm:** mỗi trang một URL riêng (`/blog/page/2/` hoặc `?page=2`), canonical về chính nó, liên kết `<a>` thường giữa các trang. Không dùng nút "Tải thêm" chỉ bằng JavaScript làm cách duy nhất để truy cập nội dung cũ.
+- **Trang kết quả tìm kiếm nội bộ:** `robots: { index: false }`.
+- **Bộ lọc tạo tham số URL:** canonical về danh mục gốc, chỉ tạo trang tĩnh riêng cho tổ hợp có nhu cầu tìm kiếm thật.
+
+## Bước 14: Theo dõi sau ra mắt
+
+- Gửi sitemap trong Search Console, theo dõi báo cáo Lập chỉ mục trang.
+- Kiểm tra vài URL quan trọng bằng công cụ Kiểm tra URL, so HTML kết xuất với nội dung mong muốn.
+- Theo dõi Core Web Vitals theo nhóm trang.
+- Thiết lập GA4 với sự kiện chuyển đổi (gửi form, bấm gọi). Với App Router, đảm bảo ghi nhận lượt xem trang khi điều hướng phía trình duyệt.
+- Ghi lại mỗi lần triển khai lớn để đối chiếu khi số liệu thay đổi.
+
+Nếu nhiều trang ở trạng thái chưa lập chỉ mục, xem [cách xử lý](/bai-viet/da-thu-thap-du-lieu-chua-lap-chi-muc/).
+
 ## Lỗi thường gặp trên website Next.js
 
 | Lỗi | Hậu quả | Cách sửa |

@@ -184,6 +184,31 @@ Một báo giá đáng tin thường có:
 
 Xem thêm tiêu chí chọn đơn vị: [cách chọn công ty thiết kế website uy tín](/bai-viet/chon-cong-ty-thiet-ke-website-uy-tin/).
 
+## Chi phí theo loại website
+
+Mỗi loại website có cấu trúc chi phí khác nhau. Bảng dưới không phải bảng giá, mà cho biết hạng mục nào thường chiếm phần lớn:
+
+| Loại website | Hạng mục chiếm nhiều chi phí | Lưu ý |
+|---|---|---|
+| Website giới thiệu doanh nghiệp | Thiết kế, nội dung | Phạm vi gọn, phù hợp bắt đầu |
+| Website dịch vụ thu lead | Nghiên cứu từ khóa, nội dung trang dịch vụ, SEO kỹ thuật, tracking | Đầu tư vào nội dung mang lại hiệu quả dài hạn |
+| Landing page quảng cáo | Thiết kế chuyển đổi, tốc độ, tracking, tích hợp CRM | Xem [landing page chuyển đổi cao](/bai-viet/thiet-ke-landing-page-chuyen-doi-cao/) |
+| Website thương mại điện tử | Lập trình giỏ hàng, thanh toán, vận chuyển, nhập sản phẩm, tốc độ | Xem [website thương mại điện tử chuẩn SEO](/bai-viet/thiet-ke-website-thuong-mai-dien-tu-chuan-seo/) |
+| Website đa ngôn ngữ | Dịch thuật, biên tập, kỹ thuật hreflang | Chi phí nội dung nhân theo số ngôn ngữ |
+| Website kèm cổng khách hàng, CRM | Phân tích nghiệp vụ, lập trình backend, tích hợp, bảo mật | Gần với dự án phần mềm hơn dự án website |
+
+## Lịch thanh toán thường gặp
+
+Một lịch thanh toán cân bằng quyền lợi hai bên:
+
+| Mốc | Tỉ lệ thường gặp | Điều kiện |
+|---|---|---|
+| Ký hợp đồng | Tạm ứng một phần | Bắt đầu khảo sát |
+| Duyệt thiết kế | Một phần | Doanh nghiệp duyệt bản thiết kế |
+| Nghiệm thu, bàn giao | Phần còn lại | Website đạt tiêu chí nghiệm thu, bàn giao tài khoản, mã nguồn |
+
+Tránh thanh toán toàn bộ trước, và tránh giữ lại khoản cuối quá lâu sau khi website đã đạt tiêu chí, để quan hệ hợp tác lâu dài.
+
 ## Tiết kiệm đúng chỗ
 
 Có những cách giảm chi phí mà không đánh đổi chất lượng:
