@@ -162,6 +162,22 @@ Các hệ thống AI khi chọn nguồn trích dẫn cũng có xu hướng ưu t
 
 Kết quả không phải thay đổi tức thì về thứ hạng, nhưng website trở thành nguồn khách hàng và cả hệ thống tìm kiếm có lý do để tin.
 
+## Mẫu trang tác giả
+
+Một trang tác giả hữu ích, ngắn gọn:
+
+```text
+[Ảnh thật]
+Nguyễn Văn A — Kỹ sư phần mềm, trưởng nhóm phát triển CRM tại [Công ty]
+• 8 năm kinh nghiệm xây dựng hệ thống quản lý cho doanh nghiệp vừa và nhỏ
+• Đã tham gia triển khai CRM cho các ngành phân phối, giáo dục, bất động sản
+• Chứng chỉ: [tên chứng chỉ có thật]
+• Liên kết: LinkedIn, GitHub
+Bài viết của tác giả: [danh sách]
+```
+
+Đánh dấu schema Person với `worksFor` trỏ về tổ chức, `sameAs` đến hồ sơ chuyên môn. Thông tin phải là thật; trang tác giả bịa đặt gây hại cho độ tin cậy nhiều hơn không có.
+
 ## Lỗi thường gặp
 
 1. Bài viết không tác giả, hoặc tác giả là "Admin".

@@ -145,6 +145,22 @@ Xem [thiết kế website thương mại điện tử chuẩn SEO](/bai-viet/thi
 - **Kế toán:** doanh thu theo kênh, phí sàn, đối soát tiền về từ sàn.
 - **Báo cáo:** doanh thu, lợi nhuận sau phí theo kênh để biết kênh nào thật sự có lãi.
 
+## Ví dụ: shop mỹ phẩm bán 3 sàn mở website riêng
+
+Một shop mỹ phẩm có khoảng 300 SKU, bán trên Shopee, Lazada và TikTok Shop, quản lý tồn kho bằng Excel. Ngày khuyến mãi lớn thường bán vượt vài chục đơn phải hủy.
+
+**Bước 1 – Chuẩn hóa:** thống nhất SKU giữa ba sàn (trước đó mỗi sàn đặt mã khác), gắn mã vạch cho từng biến thể.
+
+**Bước 2 – Nguồn chính:** chuyển sang một phần mềm quản lý bán hàng đa kênh làm nơi quản lý tồn kho, kết nối ba sàn; tồn đệm cho 20 sản phẩm bán chạy nhất trong ngày khuyến mãi.
+
+**Bước 3 – Website:** dựng website với danh mục theo nhu cầu da (dầu, khô, nhạy cảm) thay vì theo thương hiệu như trên sàn; kết nối với phần mềm đa kênh để đồng bộ sản phẩm, tồn kho, đơn hàng.
+
+**Bước 4 – Nội dung khác biệt:** viết lại mô tả 50 sản phẩm chủ lực với hướng dẫn dùng theo loại da, thứ tự các bước dưỡng; thêm bài "Cách chọn kem chống nắng cho da dầu" liên kết đến danh mục.
+
+**Bước 5 – Lý do mua trực tiếp:** tích điểm, mẫu thử theo đơn, tư vấn qua Zalo OA, giao nhanh nội thành.
+
+Sau vài tháng, đơn hủy do bán vượt gần như không còn; website bắt đầu có đơn từ Google và từ khách quen quay lại, với dữ liệu khách hàng thuộc về shop.
+
 ## Lộ trình gợi ý
 
 1. **Chuẩn hóa dữ liệu sản phẩm:** SKU thống nhất giữa các kênh, ảnh, thuộc tính.
