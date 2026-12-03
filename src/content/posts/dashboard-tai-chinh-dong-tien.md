@@ -185,6 +185,18 @@ Dữ liệu tài chính nhạy cảm:
 
 Dòng tiền bắt đầu từ bán hàng. Khi CRM có lịch thanh toán của từng hợp đồng, dự báo dòng tiền chính xác hơn nhiều. Khi nhân viên kinh doanh thấy công nợ của khách mình phụ trách ngay trong CRM, việc thu nợ nhanh hơn. Xem [dashboard bán hàng](/bai-viet/dashboard-ban-hang-thoi-gian-thuc/) và [tích hợp CRM với kế toán](/bai-viet/tich-hop-crm-zalo-oa-website-tong-dai/).
 
+## Ví dụ: công ty phân phối tránh được một đợt thiếu tiền
+
+Một công ty phân phối vật tư có lợi nhuận ổn định nhưng thường xuyên căng tiền vào cuối quý. Sau khi dựng dự báo dòng tiền 13 tuần:
+
+- Dashboard cho thấy tuần 7 số dư dự kiến xuống dưới ngưỡng an toàn, do ba khách lớn có lịch trả trùng nhau nhưng lịch sử cho thấy họ thường trả chậm khoảng hai tuần, trong khi cùng lúc phải thanh toán lô hàng nhập lớn.
+- Bảng tuổi nợ chỉ ra một khách chiếm phần lớn khoản quá hạn trên 60 ngày.
+- Biên lợi nhuận theo khách hàng cho thấy khách này được chiết khấu cao nhất nhưng trả chậm nhất.
+
+Hành động trong 6 tuần còn lại: đàm phán với nhà cung cấp chia lô hàng thành hai đợt thanh toán, giao nhân viên kinh doanh phụ trách thu nợ với lịch cụ thể, tạm dừng giao thêm hàng cho khách vượt hạn mức. Tuần 7 trôi qua mà không phải vay nóng. Chính sách chiết khấu và hạn mức công nợ được điều chỉnh từ quý sau.
+
+Không dashboard nào tạo ra tiền, nhưng biết trước sáu tuần cho doanh nghiệp đủ thời gian để xoay xở.
+
 ## Lộ trình triển khai
 
 1. **Tuần 1–2:** chọn chỉ số, thống nhất định nghĩa với kế toán; kiểm tra phần mềm kế toán có API hoặc xuất file được gì.

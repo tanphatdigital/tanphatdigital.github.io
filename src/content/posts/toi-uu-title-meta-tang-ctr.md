@@ -198,6 +198,28 @@ Các thành phần này đến từ dữ liệu có cấu trúc và nội dung t
 
 Khi trang xuất hiện làm nguồn trong AI Overviews hoặc trợ lý AI, tiêu đề trang thường hiển thị trong phần trích dẫn. Title rõ ràng, mô tả đúng nội dung giúp người dùng nhận ra và bấm vào nguồn. Nội dung trang vẫn là yếu tố quyết định có được trích dẫn hay không. Xem [viết nội dung để AI trích dẫn](/bai-viet/viet-noi-dung-de-ai-trich-dan/).
 
+## Ví dụ viết lại
+
+| Trang | Title cũ | Title mới | Lý do |
+|---|---|---|---|
+| Trang dịch vụ | Dịch vụ – Công ty ABC | Thiết kế website chuẩn SEO tại TP.HCM: bàn giao 4–6 tuần | Có từ khóa, khu vực, lợi ích cụ thể |
+| Bài hướng dẫn | Core Web Vitals | Core Web Vitals là gì? Cách đo và tối ưu LCP, INP, CLS | Rõ ý định học và làm |
+| Trang bảng giá | Bảng giá | Bảng giá thiết kế website 2027: các gói và chi phí duy trì | Khớp truy vấn giá, có năm khi nội dung được cập nhật |
+| Trang danh mục | Sản phẩm | Máy lọc nước RO gia đình: 40+ mẫu, lắp đặt miễn phí nội thành | Cụ thể số mẫu và lợi ích (nếu có thật) |
+| Trang liên hệ | Liên hệ | Liên hệ Công ty ABC: hotline, Zalo, địa chỉ văn phòng Quận 7 | Trả lời đúng điều người tìm tên thương hiệu cần |
+
+Meta description tương ứng cho trang dịch vụ:
+
+> *Thiết kế website chuẩn SEO cho doanh nghiệp vừa và nhỏ: nghiên cứu từ khóa, giao diện riêng, tốc độ tối ưu trên di động. Xem quy trình và nhận báo giá chi tiết.*
+
+## Title trong CMS: thiết lập một lần, dùng lâu dài
+
+- **Trường SEO title, meta description riêng** cho mỗi trang, bài viết, sản phẩm, có hiển thị số ký tự gợi ý.
+- **Mẫu mặc định hợp lý** khi để trống, ví dụ: tiêu đề bài viết, không thêm cả tên danh mục và tên công ty dài.
+- **Xem trước kết quả tìm kiếm** ngay trong trang soạn thảo.
+- **Cảnh báo trùng title** khi lưu.
+- **Hướng dẫn ngắn** cho người đăng bài.
+
 ## Quy trình cho website đang có
 
 1. Xuất danh sách title, description của mọi trang bằng công cụ crawl.
