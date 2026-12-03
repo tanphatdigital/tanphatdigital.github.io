@@ -57,7 +57,80 @@ git -c user.name="Tấn Phát Digital" -c user.email="info@tanphatdigital.com" c
 git push
 ```
 
-## 5. Chủ đề dự trữ (chọn những chủ đề chưa có, ưu tiên từ trên xuống)
+## 5. Bản đồ cụm từ khóa và các trường hợp cần phủ
+
+Mỗi nhóm từ khóa có một bài trụ (pillar) và các bài vệ tinh phủ đủ các "case" mà người tìm kiếm có thể gặp: định nghĩa, chi phí, quy trình, so sánh, chọn đơn vị, theo ngành, sai lầm, đo lường. Khi chọn chủ đề mới, **ưu tiên lấp ô còn trống (☐) trong bảng dưới**, rồi mới đến chủ đề dự trữ ở mục 6. Mỗi bài mới phải liên kết về bài trụ của cụm và ít nhất 2 bài cùng cụm. Không viết bài mới trùng ý định tìm kiếm với bài đã có (tránh ăn thịt từ khóa): kiểm tra `ls src/content/posts` trước.
+
+### Cụm 1 — Thiết kế website chuẩn SEO (trụ: dich-vu-thiet-ke-website-chuan-seo)
+
+| Case | Bài đã có | Còn trống |
+|---|---|---|
+| Định nghĩa, tiêu chí | tieu-chi-website-chuan-seo-checklist-nghiem-thu | |
+| Chi phí | chi-phi-thiet-ke-website-gom-nhung-gi | ☐ Bảng giá thiết kế website theo loại (giới thiệu, bán hàng, landing) |
+| Quy trình | quy-trinh-thiet-ke-website-chuan-seo | |
+| Chọn đơn vị | chon-cong-ty-thiet-ke-website-uy-tin | ☐ Hợp đồng thiết kế website: điều khoản cần có |
+| So sánh giải pháp | website-theo-mau-hay-theo-yeu-cau, nextjs-hay-wordpress-cho-website-doanh-nghiep, headless-cms-strapi-la-gi | ☐ Shopify, Haravan hay website riêng |
+| Theo loại website | thiet-ke-website-gioi-thieu-cong-ty, thiet-ke-landing-page-chuyen-doi-cao, thiet-ke-website-thuong-mai-dien-tu-chuan-seo, thiet-ke-website-da-ngon-ngu-chuan-seo, thiet-ke-website-wordpress-chuan-seo | ☐ Website tuyển dụng (career page) |
+| Theo ngành | bat-dong-san, nha-hang-quan-cafe, doanh-nghiep-dich-vu | ☐ Spa/thẩm mỹ viện ☐ Xây dựng/nhà thầu ☐ Khách sạn/homestay ☐ Du lịch/tour ☐ Sản xuất/xuất khẩu B2B ☐ Giáo dục/trường học ☐ Phòng khám ☐ Logistics |
+| Làm lại, chuyển đổi | thiet-ke-lai-website-redesign, chuyen-website-cu-sang-moi-khong-mat-seo | |
+| Sau ra mắt | bao-tri-va-cham-soc-website-khac-nhau, checklist-bao-tri-website-hang-thang, bao-mat-website-wordpress-12-viec-can-lam, dich-vu-toi-uu-toc-do-website, chon-hosting-vps | ☐ Tên miền .vn hay .com ☐ CDN có cần không |
+| Trải nghiệm, chuyển đổi | ui-ux-tang-ty-le-chuyen-doi, thiet-ke-website-mobile-first, chatbot-ai-cho-website | ☐ Accessibility cho website doanh nghiệp ☐ Form liên hệ tăng chuyển đổi |
+| Pháp lý | website-tuan-thu-luat-bao-ve-du-lieu-ca-nhan | ☐ Thông báo website với Bộ Công Thương |
+
+### Cụm 2 — SEO tổng thể (trụ: dich-vu-seo-tong-the-gom-nhung-gi)
+
+| Case | Bài đã có | Còn trống |
+|---|---|---|
+| Kỹ thuật | audit-seo-website, core-web-vitals, schema-markup, cau-truc-url-sitemap, da-thu-thap-du-lieu-chua-lap-chi-muc, seo-cho-nextjs | ☐ Canonical ☐ Redirect 301/302/410 ☐ SEO hình ảnh |
+| Nội dung | content-seo-pillar-cluster, viet-noi-dung-trang-dich-vu, toi-uu-title-meta, nghien-cuu-tu-khoa, internal-link-cau-truc-silo | ☐ Content refresh ☐ Keyword cannibalization |
+| Uy tín | backlink-an-toan, eeat | ☐ Digital PR cho doanh nghiệp nhỏ |
+| Địa phương | seo-google-maps-google-business-profile | ☐ SEO nhiều chi nhánh |
+| Đo lường | thiet-lap-ga4 | ☐ Đọc báo cáo Hiệu suất Search Console ☐ Báo cáo SEO hằng tháng gồm gì |
+| Chi phí, chọn đơn vị | | ☐ Chi phí dịch vụ SEO và cách đánh giá báo giá ☐ Tự làm SEO hay thuê ngoài |
+| Tình huống | seo-cho-website-moi-90-ngay-dau | ☐ Mất thứ hạng đột ngột: chẩn đoán ☐ Google cập nhật thuật toán |
+| Thương mại điện tử | | ☐ SEO trang danh mục, trang sản phẩm |
+
+### Cụm 3 — CRM doanh nghiệp (trụ: dich-vu-thiet-ke-crm-doanh-nghiep)
+
+| Case | Bài đã có | Còn trống |
+|---|---|---|
+| Định nghĩa | crm-la-gi-khi-nao-doanh-nghiep-can | |
+| Chức năng | cac-module-can-co-trong-crm, ai-agent-trong-crm | ☐ Quản lý hợp đồng và gia hạn trong CRM |
+| Chi phí | chi-phi-xay-dung-crm-rieng | |
+| Quy trình triển khai | quy-trinh-xay-dung-crm-doanh-nghiep, chuyen-du-lieu-khach-hang-tu-excel-sang-crm | ☐ Vì sao triển khai CRM thất bại và cách tránh |
+| So sánh | crm-may-do-hay-crm-co-san | ☐ CRM mã nguồn mở có phù hợp DN Việt |
+| Vận hành | quy-trinh-cham-soc-khach-hang-tren-crm, tich-hop-crm-zalo-oa-website-tong-dai, bao-mat-du-lieu-khach-hang-trong-crm, do-luong-hieu-qua-crm | ☐ Zalo ZNS tự động hóa chăm sóc ☐ Quản lý pipeline bán hàng B2B |
+| Theo ngành | bat-dong-san, phan-phoi-b2b, nha-khoa, trung-tam-dao-tao, spa-tham-my-vien | ☐ Agency/dịch vụ marketing ☐ Xây dựng/nhà thầu ☐ Bảo hiểm/tài chính ☐ Du lịch ☐ Showroom ô tô, nội thất |
+| Mở rộng | phan-mem-quan-ly-noi-bo-web-app | ☐ Cổng khách hàng (client portal) |
+
+### Cụm 4 — Dashboard doanh nghiệp (trụ: dich-vu-thiet-ke-dashboard-doanh-nghiep)
+
+| Case | Bài đã có | Còn trống |
+|---|---|---|
+| Định nghĩa, phân loại | dashboard-la-gi-cac-loai-dashboard | ☐ KPI là gì, cách chọn KPI cho từng phòng ban |
+| Chi phí | chi-phi-thiet-ke-dashboard | |
+| Công cụ | dashboard-may-do-hay-power-bi-looker-studio, huong-dan-looker-studio-cho-doanh-nghiep | ☐ Power BI cho doanh nghiệp nhỏ ☐ Dashboard bằng Google Sheets |
+| Dữ liệu | kien-truc-du-lieu-cho-dashboard, tu-bao-cao-excel-den-dashboard-tu-dong | ☐ Từ điển chỉ số (data dictionary) |
+| Thiết kế | nguyen-tac-thiet-ke-dashboard-de-doc | |
+| Theo phòng ban | dieu-hanh, ban-hang, marketing, tai-chinh, nhan-su, van-hanh-kho | ☐ Chăm sóc khách hàng ☐ Sản xuất ☐ Dự án |
+| Theo ngành | | ☐ Dashboard chuỗi bán lẻ, F&B ☐ Dashboard thương mại điện tử đa sàn |
+
+### Cụm 5 — GEO, AI Search (trụ: dich-vu-geo-tong-the-2027)
+
+| Case | Bài đã có | Còn trống |
+|---|---|---|
+| Định nghĩa | geo-la-gi-khac-seo-the-nao, aeo-geo-seo-khac-nhau-the-nao | |
+| Theo nền tảng | ai-overviews-ai-mode, toi-uu-hien-thi-tren-chatgpt-perplexity | ☐ Bing Webmaster Tools, IndexNow cho Copilot |
+| Kỹ thuật | quan-ly-bot-ai-robots-txt, llms-txt, thuc-the-thuong-hieu | ☐ Schema cho AI Search |
+| Nội dung | viet-noi-dung-de-ai-trich-dan, video-cho-seo-va-geo | ☐ Nội dung so sánh và AI ☐ FAQ tối ưu cho AI |
+| Uy tín | bao-ve-uy-tin-thuong-hieu-tren-ai | ☐ Đánh giá khách hàng và AI |
+| Đo lường | do-luong-hieu-qua-geo, checklist-geo-2027 | ☐ Thiết lập nhóm kênh AI trong GA4 (hướng dẫn từng bước) |
+| Chi phí, chọn đơn vị | | ☐ Chi phí dịch vụ GEO, cách đánh giá đơn vị GEO |
+| Theo ngành | geo-cho-thuong-mai-dien-tu, geo-cho-doanh-nghiep-dia-phuong | ☐ GEO cho B2B ☐ GEO cho y tế, giáo dục (YMYL) |
+
+Khi viết xong một bài lấp ô ☐, sửa bảng này: chuyển slug sang cột "Bài đã có" trong cùng commit.
+
+## 6. Chủ đề dự trữ (ngoài bản đồ cụm, dùng khi các ô ☐ đã hết)
 
 **Công nghệ web**
 - Thiết kế website cho spa, thẩm mỹ viện
@@ -85,18 +158,14 @@ git push
 
 **CRM & Dashboard**
 - CRM cho agency, công ty dịch vụ marketing
-- CRM cho spa, thẩm mỹ viện
 - CRM cho công ty xây dựng, nhà thầu
 - Cổng khách hàng (client portal) cho doanh nghiệp dịch vụ
 - Quản lý hợp đồng và gia hạn trong CRM
 - Tự động hóa tin nhắn Zalo ZNS cho chăm sóc khách hàng
 - Dashboard sản xuất
 - Dashboard chăm sóc khách hàng
-- Hướng dẫn Looker Studio cho doanh nghiệp nhỏ
 
 **GEO & AI Search**
-- Tối ưu nội dung cho ChatGPT Search, Perplexity
 - Nội dung so sánh và AI Search
 - GEO cho doanh nghiệp B2B
-- Theo dõi thương hiệu trên các trợ lý AI
 - Câu hỏi thường gặp (FAQ) tối ưu cho AI
