@@ -153,6 +153,26 @@ Với dữ liệu khách hàng, xem thêm [bảo mật dữ liệu khách hàng 
 
 Website bị hack nhiều lần, mã nguồn rối, không ai nắm rõ: cân nhắc dựng lại sạch và chuyển nội dung sang. Xem [chuyển website cũ sang mới không mất SEO](/bai-viet/chuyen-website-cu-sang-moi-khong-mat-seo/).
 
+## Bảo mật WooCommerce và website có thanh toán
+
+Website bán hàng có thêm rủi ro vì xử lý đơn hàng, thông tin khách và thanh toán:
+
+- **Không lưu thông tin thẻ** trên website; dùng cổng thanh toán chuyển hướng hoặc nhúng của nhà cung cấp đạt chuẩn bảo mật thanh toán.
+- **Cập nhật WooCommerce và tiện ích thanh toán** ưu tiên cao nhất, vì đây là mục tiêu tấn công hấp dẫn.
+- **Giám sát đơn hàng bất thường:** nhiều đơn thử thẻ giá trị nhỏ liên tiếp là dấu hiệu bot dò thẻ, cần giới hạn tốc độ, thêm xác minh.
+- **Hạn chế quyền xem đơn hàng** cho nhân viên theo nhu cầu.
+- **Xóa tài khoản khách hàng giả** tạo hàng loạt bởi bot.
+- **Kiểm tra mã lạ trên trang thanh toán:** một kiểu tấn công phổ biến là chèn JavaScript đánh cắp thông tin nhập ở trang thanh toán.
+
+## Bảo mật khi làm việc với đơn vị bên ngoài
+
+Nhiều sự cố đến từ quyền truy cập cấp cho freelancer, đơn vị cũ mà không thu hồi:
+
+- Cấp tài khoản riêng cho đơn vị bên ngoài, có thời hạn, đúng quyền cần thiết.
+- Không gửi mật khẩu quản trị, hosting qua tin nhắn; dùng tính năng chia sẻ của trình quản lý mật khẩu.
+- Thu hồi quyền và đổi mật khẩu khi kết thúc hợp đồng.
+- Tên miền, hosting, tài khoản quản trị cao nhất luôn thuộc doanh nghiệp.
+
 ## WordPress hay nền tảng khác về bảo mật
 
 Website tạo trang tĩnh (ví dụ Next.js xuất trang tĩnh qua CDN) có bề mặt tấn công nhỏ hơn vì không có trang quản trị và plugin chạy trên cùng website công khai. Tuy nhiên CMS headless, API vẫn cần bảo trì. Chọn nền tảng không nên chỉ dựa vào bảo mật; WordPress được bảo trì tốt vẫn an toàn cho phần lớn doanh nghiệp. Xem [Next.js hay WordPress](/bai-viet/nextjs-hay-wordpress-cho-website-doanh-nghiep/).

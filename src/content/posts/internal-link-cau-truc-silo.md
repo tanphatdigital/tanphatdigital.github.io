@@ -160,6 +160,29 @@ Bài "Core Web Vitals: cách đo và tối ưu" thuộc silo SEO kỹ thuật:
 
 Mỗi liên kết có lý do với người đọc, không chỉ vì SEO.
 
+## Liên kết nội bộ và trang có thứ hạng "gần top"
+
+Một cách tận dụng nhanh: tìm trang đang ở vị trí trung bình khoảng 5–20 cho truy vấn có giá trị, rồi tăng liên kết nội bộ đến trang đó.
+
+1. Trong Search Console, báo cáo Hiệu suất, lọc truy vấn có vị trí trung bình 5–20 và lượt hiển thị đáng kể.
+2. Xác định trang đích tương ứng.
+3. Tìm các bài liên quan đã có thứ hạng tốt, lượt truy cập cao trong website.
+4. Thêm liên kết theo ngữ cảnh từ các bài đó đến trang đích, anchor text mô tả rõ chủ đề.
+5. Đồng thời cải thiện nội dung trang đích nếu chưa trả lời đủ truy vấn.
+6. Theo dõi vị trí sau vài tuần.
+
+Đây không phải cách chắc chắn đẩy trang lên top, nhưng là việc ít tốn kém, ít rủi ro và thường cho tín hiệu tích cực.
+
+## Quy tắc cho đội nội dung
+
+Để liên kết nội bộ không phụ thuộc trí nhớ của một người, ghi thành quy tắc:
+
+- Mỗi bài mới: ít nhất 1 liên kết về pillar, 1 liên kết đến trang dịch vụ, 2–4 liên kết đến bài cùng chủ đề.
+- Sau khi đăng: thêm liên kết từ ít nhất 2 bài cũ liên quan đến bài mới.
+- Không dùng anchor text chung chung.
+- Khi đổi URL: cập nhật mọi liên kết nội bộ trỏ đến URL cũ, không chỉ dựa vào chuyển hướng.
+- Mỗi quý: crawl website kiểm tra liên kết hỏng, trang mồ côi.
+
 ## Lỗi thường gặp
 
 1. Bài viết không có liên kết nào đến trang dịch vụ.
