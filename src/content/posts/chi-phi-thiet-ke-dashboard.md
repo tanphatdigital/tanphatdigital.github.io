@@ -21,7 +21,7 @@ faq:
 
 Khi hỏi báo giá dashboard, doanh nghiệp thường nhận được những con số chênh nhau nhiều lần. Một nơi báo vài triệu cho "dashboard Looker Studio", nơi khác báo gấp nhiều lần cho "hệ thống báo cáo quản trị". Cả hai có thể đều hợp lý, vì phần lớn chi phí không nằm ở màn hình biểu đồ mà ở dữ liệu phía sau.
 
-Bài này giải thích **chi phí thiết kế dashboard** gồm những phần nào, các yếu tố làm chi phí tăng giảm, so sánh theo công cụ và cách lập ngân sách. Bài không đưa bảng giá cố định vì giá phụ thuộc đơn vị và phạm vi; mục tiêu là giúp doanh nghiệp đọc báo giá và chuẩn bị đúng.
+Bài này giải thích **chi phí thiết kế dashboard** gồm những phần nào, các yếu tố làm chi phí tăng giảm, so sánh theo công cụ và cách lập ngân sách. Giá phụ thuộc đơn vị và phạm vi (dashboard từ dữ liệu Excel tại Tấn Phát Digital khởi điểm từ 15 triệu đồng); mục tiêu là giúp doanh nghiệp đọc báo giá và chuẩn bị đúng.
 
 ## Dashboard gồm những phần nào
 

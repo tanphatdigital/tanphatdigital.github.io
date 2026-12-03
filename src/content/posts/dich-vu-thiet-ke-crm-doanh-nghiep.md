@@ -276,6 +276,21 @@ Một CRM tốt phải giúp nhân viên bán hàng **bán nhanh hơn**, không 
 7. Thời gian phản hồi khi hệ thống gặp sự cố?
 8. Dữ liệu lưu ở đâu, sao lưu thế nào?
 
+## Dự án CRM thực tế của Tấn Phát Digital
+
+Một số hệ thống CRM và phần mềm quản lý Tấn Phát Digital đã bàn giao (xem [dự án tiêu biểu](https://tanphatdigital.com/vi/projects/featured)):
+
+| Dự án | Ngành | Thời gian | Phạm vi chính |
+|---|---|---|---|
+| CRM SmartLink POS | Quản lý tiệm nail tại Mỹ | 12 tuần | Merchant, nhân viên, hóa đơn, công nợ; ma trận phân quyền 7 vai trò × 5 thao tác |
+| CRM Xuyên Việt Group | Xây dựng, nhà thầu | 16 tuần | 17 phân hệ: khách hàng và hợp đồng theo công trình, dòng tiền, chấm công; lãi lỗ theo thời gian thực |
+| PSY Việt Nam | Sức khỏe tinh thần | 12 tuần | Nền tảng cộng đồng: hồ sơ người dùng, bài viết, kết nối chuyên gia kiểm duyệt |
+| Mavis | Doanh nghiệp vừa | 8 tuần | Quản lý tài khoản |
+
+Công nghệ chủ đạo: Next.js, NestJS, PostgreSQL, Redis, Docker. Doanh nghiệp nhận mã nguồn kèm tài liệu.
+
+Bài học từ các dự án: phân quyền chi tiết (như 7 vai trò × 5 thao tác của SmartLink) và báo cáo lãi lỗ theo công trình (Xuyên Việt) là những phần phần mềm có sẵn khó đáp ứng, và cũng là lý do chính để làm CRM may đo. Thời gian 8–16 tuần phụ thuộc số phân hệ và tích hợp.
+
 ## Dịch vụ thiết kế CRM tại Tấn Phát Digital
 
 Tấn Phát Digital đã xây CRM và hệ thống quản lý nội bộ cho các doanh nghiệp trong lĩnh vực xây dựng, đào tạo, dịch vụ và khách hàng quốc tế, trên nền Next.js, NestJS và PostgreSQL.

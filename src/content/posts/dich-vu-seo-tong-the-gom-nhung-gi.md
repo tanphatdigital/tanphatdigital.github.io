@@ -295,6 +295,18 @@ SEO không phải việc đơn vị bên ngoài tự làm được hoàn toàn. 
 - Cần khách hàng ngay trong tháng này: quảng cáo kết hợp [landing page](/bai-viet/thiet-ke-landing-page-chuyen-doi-cao/) song song với SEO.
 - Doanh nghiệp địa phương nhỏ: ưu tiên [SEO Google Maps](/bai-viet/seo-google-maps-google-business-profile/) trước.
 
+## Kết quả từ một số dự án của Tấn Phát Digital
+
+Một số dự án kết hợp thiết kế website và SEO mà [Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-seo-tong-the) đã công bố:
+
+| Dự án | Thời gian | Hạng mục | Kết quả công bố |
+|---|---|---|---|
+| Amor Spa (spa tại TPHCM) | 2 tháng | Thiết kế website, SEO, Google Maps | Top 3 cho "spa quận 1 uy tín"; hơn 150 lượt đặt lịch mỗi tháng |
+| Vạn Phúc City (bất động sản, Thủ Đức) | 4 tháng | Thiết kế website, SEO bất động sản | Lượt truy cập tự nhiên tăng 350%; đăng ký tư vấn tăng 200% |
+| Yarraland Group (đầu tư, bất động sản) | 3 tháng | Thiết kế website, SEO, tối ưu chuyển đổi | Lượt truy cập tăng 120%; tỉ lệ gửi form tăng 40% |
+
+Điểm chung của các dự án này: SEO được tính từ lúc thiết kế website (sitemap theo từ khóa, trang dịch vụ riêng, tốc độ, schema), không làm sau khi website đã xong. Kết quả của mỗi doanh nghiệp phụ thuộc ngành, mức cạnh tranh và tình trạng website ban đầu.
+
 ## Dịch vụ SEO tổng thể tại Tấn Phát Digital
 
 [Dịch vụ SEO tổng thể của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-seo-tong-the) gồm Onpage, Offpage và Technical trong một kế hoạch thống nhất: audit toàn diện, SEO kỹ thuật chuyên sâu, content SEO theo cụm chủ đề, xây liên kết chất lượng, Local SEO cho doanh nghiệp địa phương, báo cáo theo dữ liệu Search Console và Analytics của chính website.

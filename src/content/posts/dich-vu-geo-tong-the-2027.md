@@ -304,6 +304,23 @@ Trả lời "có" hoặc "không":
 
 Dưới 3 câu "có": ưu tiên SEO nền tảng trước. Từ 4 câu trở lên: sẵn sàng cho GEO tổng thể. Danh sách đầy đủ 30 mục trong [checklist GEO 2027](/bai-viet/checklist-geo-2027/).
 
+## Số liệu thật: AI Search trên website Tấn Phát Digital
+
+Để thấy GEO đo được như thế nào, đây là số liệu Search Console của chính website tanphatdigital.com trong 28 ngày (03/11–30/11/2026, loại tìm kiếm Web), theo [trang dịch vụ GEO](https://tanphatdigital.com/vi/services/dich-vu-geo):
+
+| Chỉ số | Giá trị |
+|---|---|
+| Lượt nhấp từ AI Overviews và AI Mode | 7.790 |
+| Lượt hiển thị từ AI Overviews và AI Mode | 270.000 |
+| CTR trong tính năng AI | 2,9% |
+| CTR trung bình toàn bộ kết quả Google | 2,4% |
+| Tổng lượt nhấp tìm kiếm Google | 80.200 |
+| Tỉ lệ lượt nhấp đến từ tính năng AI | gần 10% |
+
+Phần lớn lượt truy cập này đến từ các công cụ miễn phí và bài hướng dẫn trên website, đúng dạng nội dung trả lời trực tiếp mà AI hay trích dẫn. Kết quả của doanh nghiệp khác phụ thuộc ngành, nội dung và tình trạng website.
+
+Bài học rút ra: AI Search không lấy mất toàn bộ lượt nhấp. Với nội dung hữu ích, tính năng AI có thể mang lượt nhấp với CTR không thấp hơn kết quả thông thường.
+
 ## Dịch vụ GEO tại Tấn Phát Digital
 
 [Dịch vụ GEO của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-geo) được xây theo đúng 6 hạng mục trên: audit khả năng hiển thị trên AI, kỹ thuật và quyền truy cập cho bot AI, nội dung trả lời có nguồn, thực thể thương hiệu và hồ sơ doanh nghiệp, ảnh, video và kênh xã hội, báo cáo theo số liệu thật từ Search Console và GA4.

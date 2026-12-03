@@ -334,6 +334,14 @@ Dashboard bán hàng và dashboard điều hành thường lấy dữ liệu ch�
 - Chỉ định người chịu trách nhiệm dữ liệu ở từng phòng ban.
 - Quyết định ai được xem gì.
 
+## Mốc tham khảo tại Tấn Phát Digital
+
+- **Dashboard từ dữ liệu Excel:** dịch vụ tối ưu dữ liệu Excel (gom file, hợp nhất dữ liệu, báo cáo quản trị, dashboard) từ 15 triệu đồng, xây theo quy trình riêng của doanh nghiệp.
+- **Dashboard trong hệ thống quản lý:** ví dụ CRM Xuyên Việt Group (doanh nghiệp xây dựng, 16 tuần, 17 phân hệ) có màn hình lãi lỗ theo công trình cập nhật thời gian thực, lấy dữ liệu trực tiếp từ hợp đồng, dòng tiền, chấm công.
+- **Quy trình:** khảo sát miễn phí, chốt phạm vi và báo giá cố định, duyệt mẫu giao diện trước khi lập trình, phát triển theo giai đoạn, nghiệm thu, bảo hành và bảo trì.
+
+Xem chi tiết tại [dịch vụ thiết kế Dashboard và CRM](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep).
+
 ## Dịch vụ thiết kế Dashboard tại Tấn Phát Digital
 
 [Dịch vụ thiết kế Dashboard & CRM của Tấn Phát Digital](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) xây dashboard điều hành cập nhật theo thời gian thực, dữ liệu tập trung, phân quyền theo phòng ban, bàn giao mã nguồn, đào tạo sử dụng và bảo trì sau bàn giao. Chúng tôi làm cả hai hướng: dựng Looker Studio cho nhu cầu phân tích nhanh, hoặc xây dashboard may đo trên Next.js, NestJS và PostgreSQL khi cần tích hợp, người dùng bên ngoài hay thao tác trên dashboard.

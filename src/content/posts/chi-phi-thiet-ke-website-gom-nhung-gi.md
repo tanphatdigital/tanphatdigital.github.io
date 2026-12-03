@@ -231,6 +231,21 @@ Website doanh nghiệp tạo giá trị khi mang lại khách hàng. Hãy ước
 
 Cách nhìn này giúp chọn mức đầu tư phù hợp: website chỉ để có mặt trên Internet khác với website là kênh bán hàng chính.
 
+## Bảng giá tham khảo tại Tấn Phát Digital
+
+Để có con số cụ thể, dưới đây là các gói khởi điểm Tấn Phát Digital đang công bố trên [bảng giá thiết kế website](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh). Giá cuối phụ thuộc phạm vi tính năng và được báo chi tiết sau khi trao đổi.
+
+| Gói | Giá từ | Quy mô | Điểm chính |
+|---|---|---|---|
+| Cơ bản | 5.000.000₫ | 1–5 trang | Chuẩn SEO cơ bản, form, Zalo, nút gọi; bảo trì miễn phí 3 tháng |
+| Chuyên nghiệp | 12.000.000₫ | 5–15 trang | Thiết kế theo nhận diện thương hiệu, SEO nâng cao, CMS, đa ngôn ngữ; bảo trì miễn phí 6 tháng |
+| Thương mại điện tử | 25.000.000₫ | Website bán hàng | Giỏ hàng, thanh toán Momo, VNPay, Stripe, PayPal; quản lý sản phẩm, đơn, kho; bảo trì miễn phí 12 tháng |
+| Giải pháp doanh nghiệp | 50.000.000₫ | Hệ thống theo yêu cầu | Web app, mobile app, CRM, ERP, tích hợp API; bảo trì theo hợp đồng riêng |
+
+Mọi gói đều gồm bảo hành 12 tháng sau bàn giao, miễn phí tên miền năm đầu, toàn quyền quản trị và mã nguồn.
+
+Thời gian thực tế từ các dự án đã làm: website doanh nghiệp thường 3–6 tuần (ví dụ website thiết bị đo lường công nghiệp Phó Võ Tech 6 tuần, website xưởng dệt Bo Dệt An Dương 5 tuần); website thương mại điện tử 6–10 tuần (RealFruits 6 tuần, CUP CUP Bakery 8 tuần). Xem thêm [các dự án tiêu biểu](https://tanphatdigital.com/vi/projects/featured).
+
 ## Làm cùng Tấn Phát Digital
 
 Báo giá của Tấn Phát Digital liệt kê từng hạng mục, những gì không bao gồm, mốc thanh toán theo nghiệm thu, chi phí duy trì dự kiến, và tên miền, hosting, mã nguồn luôn đứng tên khách hàng. Liên hệ qua [trang liên hệ](https://tanphatdigital.com/vi/contact) để nhận tư vấn phạm vi và báo giá chi tiết, hoặc xem [dịch vụ thiết kế website](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh) và [quy trình thiết kế website chuẩn SEO](/bai-viet/quy-trinh-thiet-ke-website-chuan-seo/).

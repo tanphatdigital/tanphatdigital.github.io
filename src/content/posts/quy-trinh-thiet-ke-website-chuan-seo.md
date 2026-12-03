@@ -245,6 +245,21 @@ Lưu bộ tài liệu này ở nơi doanh nghiệp kiểm soát được, không
 
 Trước khi ký biên bản bàn giao, đối chiếu với [15 tiêu chí website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/): nội dung có trong HTML, Core Web Vitals đạt trên di động, HTTPS và một phiên bản tên miền, mobile-first, sitemap và robots.txt đúng, URL sạch, mỗi dịch vụ một trang, độ sâu click hợp lý, liên kết nội bộ, title và meta riêng, H1 duy nhất, schema hợp lệ, ảnh tối ưu, Search Console và Analytics đã kết nối, doanh nghiệp tự cập nhật được nội dung.
 
+## Thời gian thực tế từ các dự án của Tấn Phát Digital
+
+Quy trình trên được áp dụng cho các dự án [Tấn Phát Digital](https://tanphatdigital.com/vi/projects/featured) đã bàn giao. Thời gian từ khởi động đến ra mắt tham khảo:
+
+| Dự án | Loại website | Thời gian |
+|---|---|---|
+| Vạn Phúc City (dự án bất động sản, Thủ Đức) | Website dự án | 2 tuần |
+| Duyên Homes (môi giới bất động sản) | Website tư vấn, form lưu vào Google Sheets | 3 tuần |
+| Kim Hải (sửa chữa thiết bị văn phòng) | Website dịch vụ, đặt lịch, bảng giá | 4 tuần |
+| Bo Dệt An Dương (xưởng dệt B2B) | Website song ngữ, 95 mẫu có bộ lọc, báo giá trong 24 giờ | 5 tuần |
+| Phó Võ Tech (thiết bị đo lường) | Danh mục sản phẩm theo hãng và ngành, yêu cầu báo giá | 6 tuần |
+| The56 Cellar (rượu vang nhập khẩu) | Thương mại điện tử song ngữ, SEO ngành rượu | 8 tuần |
+
+Dự án ngắn thường có nội dung sẵn và phạm vi gọn; dự án dài hơn có danh mục sản phẩm, đa ngôn ngữ hoặc thanh toán trực tuyến. Khâu chậm nhất trong thực tế thường là chuẩn bị nội dung và ảnh từ phía doanh nghiệp, nên bắt đầu song song ngay từ bước sitemap.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ thiết kế website của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh) đi đủ 8 bước trên, có đầu ra cụ thể ở từng mốc để khách hàng duyệt. Báo giá được trình bày theo Phạm vi công việc, Chi phí theo hạng mục và Tiến độ theo mốc tương ứng với quy trình này. Liên hệ Hotline/Zalo 0374 225 294 để được tư vấn, hoặc xem thêm [cách chọn công ty thiết kế website uy tín](/bai-viet/chon-cong-ty-thiet-ke-website-uy-tin/).

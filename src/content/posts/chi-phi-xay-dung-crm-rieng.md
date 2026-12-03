@@ -21,7 +21,7 @@ faq:
 
 "Làm một CRM riêng hết bao nhiêu tiền?" là câu hỏi đầu tiên của hầu hết doanh nghiệp khi cân nhắc CRM may đo. Câu trả lời trung thực là: phụ thuộc phạm vi. Nhưng "phụ thuộc" không có nghĩa là không ước tính được. Bài này giải thích **chi phí xây dựng CRM** gồm những phần nào, yếu tố nào làm chi phí tăng hay giảm, so sánh tổng chi phí với CRM thuê bao, các chi phí ẩn và cách lập ngân sách theo giai đoạn.
 
-Bài không đưa bảng giá cố định, vì giá phụ thuộc đơn vị thực hiện và thay đổi theo thời điểm. Mục tiêu là giúp doanh nghiệp đọc báo giá, so sánh đúng và chuẩn bị ngân sách sát thực tế.
+Giá trên thị trường phụ thuộc đơn vị thực hiện và thay đổi theo thời điểm; cuối bài có mốc tham khảo từ các dự án của Tấn Phát Digital. Mục tiêu là giúp doanh nghiệp đọc báo giá, so sánh đúng và chuẩn bị ngân sách sát thực tế.
 
 ## Chi phí xây dựng CRM gồm những phần nào
 
@@ -178,6 +178,18 @@ Ví dụ cách ước tính: nếu CRM giúp giảm tỉ lệ lead bị bỏ só
 - **Tận dụng công cụ có sẵn** cho phần không đặc thù (email marketing, kế toán) và tích hợp thay vì xây lại.
 
 Những cách không nên dùng để giảm chi phí: bỏ phân quyền, bỏ sao lưu, bỏ kiểm thử, không có tài liệu bàn giao.
+
+## Mốc tham khảo từ dự án của Tấn Phát Digital
+
+Tấn Phát Digital báo giá CRM cố định theo phạm vi đã chốt sau khảo sát; các hệ thống phần mềm theo yêu cầu thuộc gói [Giải pháp doanh nghiệp](https://tanphatdigital.com/vi/services/goi-giai-phap-doanh-nghiep) khởi điểm từ 50 triệu đồng. Thời gian từ các dự án đã bàn giao:
+
+| Dự án | Quy mô | Thời gian |
+|---|---|---|
+| Mavis (quản lý tài khoản) | Phạm vi gọn | 8 tuần |
+| CRM SmartLink POS | Nhiều vai trò, hóa đơn, công nợ | 12 tuần |
+| CRM Xuyên Việt Group | 17 phân hệ, dòng tiền, chấm công | 16 tuần |
+
+Với nhu cầu nhỏ hơn, như gom dữ liệu Excel rời rạc thành báo cáo quản trị và dashboard, Tấn Phát Digital có dịch vụ tối ưu dữ liệu Excel từ 15 triệu đồng, làm theo quy trình riêng của doanh nghiệp. Đây thường là bước đầu hợp lý trước khi đầu tư CRM đầy đủ.
 
 ## Tóm tắt những điểm chính
 

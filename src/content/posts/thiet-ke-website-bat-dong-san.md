@@ -191,6 +191,17 @@ Khách đã đăng ký có thể nhận cập nhật qua Zalo OA hoặc email th
 
 Pháp lý đến đâu? Khi nào bàn giao? Phí quản lý bao nhiêu? Thanh toán theo tiến độ thế nào? Ngân hàng nào hỗ trợ vay? Có được cho thuê lại không?
 
+## Dự án bất động sản thực tế của Tấn Phát Digital
+
+| Dự án | Loại | Thời gian | Tính năng |
+|---|---|---|---|
+| Vạn Phúc City (Thủ Đức) | Website dự án | 2 tuần | Giới thiệu dự án, mặt bằng, tiện ích, đăng ký tư vấn |
+| Vạn Phúc City cho thuê | Website cho thuê | 7 tuần | Tìm kiếm thông minh căn hộ, biệt thự, shophouse; tham quan 360°; đăng ký xem nhà |
+| Yarraland Group | Website tập đoàn đầu tư | 8 tuần | Đa ngôn ngữ, danh mục dự án, tư vấn đầu tư, thu lead |
+| Duyên Homes (Khải Hoàn Prime) | Website môi giới | 3 tuần | Hơn 25 tiện ích, form đăng ký lưu vào Google Sheets |
+
+Kết quả công bố sau khi kết hợp SEO: Vạn Phúc City tăng 350% lượt truy cập tự nhiên và 200% đăng ký tư vấn sau 4 tháng; Yarraland Group tăng 120% lượt truy cập và 40% tỉ lệ gửi form sau 3 tháng. Xem [dự án tiêu biểu](https://tanphatdigital.com/vi/projects/featured).
+
 ## Tóm tắt những điểm chính
 
 1. Dùng website thương hiệu làm trung tâm, mỗi dự án một trang trên cùng tên miền để tích lũy uy tín.

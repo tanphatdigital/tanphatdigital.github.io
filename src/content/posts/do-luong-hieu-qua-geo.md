@@ -189,6 +189,16 @@ Khi có [CRM tích hợp với website](/bai-viet/tich-hop-crm-zalo-oa-website-t
 | Hằng quý | Đánh giá xu hướng, điều chỉnh bộ câu hỏi và chiến lược nội dung |
 | Hằng năm | Rà soát toàn bộ phương pháp đo, cập nhật theo tính năng mới của các nền tảng |
 
+## Ví dụ đo thật: số liệu AI Search của Tấn Phát Digital
+
+Báo cáo Search Console của website tanphatdigital.com trong 28 ngày (03/11–30/11/2026) ghi nhận 7.790 lượt nhấp và 270.000 lượt hiển thị từ AI Overviews và AI Mode, CTR 2,9% so với 2,4% trung bình toàn bộ kết quả Google, chiếm gần 10% tổng lượt nhấp. Cách đọc số liệu này:
+
+- So CTR trong tính năng AI với CTR toàn site để biết AI đang lấy bớt hay mang thêm lượt nhấp.
+- Tách theo trang để biết loại nội dung nào được AI dùng (với website này là công cụ miễn phí và bài hướng dẫn).
+- Theo dõi theo tháng; một kỳ 28 ngày chỉ là điểm xuất phát.
+
+Chi tiết cách triển khai: [dịch vụ GEO của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-geo).
+
 ## Làm cùng Tấn Phát Digital
 
 Đo lường là hạng mục cuối nhưng chạy suốt quá trình trong [dịch vụ GEO tổng thể](/bai-viet/dich-vu-geo-tong-the-2027/). [Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-geo) báo cáo GEO hằng tháng theo đúng bộ chỉ số trên, dựa trên dữ liệu Search Console và GA4 của chính website khách hàng, kèm bộ câu hỏi theo dõi được xây riêng cho từng ngành. Xem thêm [checklist GEO 2027](/bai-viet/checklist-geo-2027/) để tự đánh giá mức sẵn sàng.

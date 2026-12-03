@@ -21,7 +21,7 @@ faq:
 
 "SEO giá bao nhiêu một tháng?" là câu hỏi mà mỗi đơn vị trả lời một kiểu: vài triệu, vài chục triệu, theo từ khóa, theo dự án, cam kết lên top hoặc hoàn tiền. Sự chênh lệch không chỉ do giá nhân công mà do mỗi báo giá hiểu chữ "SEO" theo phạm vi khác nhau.
 
-Bài này giải thích **chi phí dịch vụ SEO** gồm những phần nào, các mô hình tính giá phổ biến, phạm vi công việc theo từng mức, dấu hiệu báo giá rủi ro và các câu hỏi cần hỏi trước khi ký hợp đồng. Bài không đưa bảng giá cố định vì giá thay đổi theo đơn vị, thị trường và thời điểm.
+Bài này giải thích **chi phí dịch vụ SEO** gồm những phần nào, các mô hình tính giá phổ biến, phạm vi công việc theo từng mức, dấu hiệu báo giá rủi ro và các câu hỏi cần hỏi trước khi ký hợp đồng. Giá trên thị trường thay đổi theo đơn vị và thời điểm; cuối bài có bảng gói tham khảo của Tấn Phát Digital để doanh nghiệp có mốc cụ thể.
 
 ## Chi phí SEO trả cho những việc gì
 
@@ -165,6 +165,22 @@ Công ty kế toán dịch vụ ở TPHCM nhận hai báo giá:
 - **Báo giá B:** giá cao hơn, tháng 1 audit và sửa kỹ thuật, tách 6 trang dịch vụ riêng; từ tháng 2 mỗi tháng 6 nội dung (trang dịch vụ, hướng dẫn thủ tục), cập nhật 2 bài cũ, Google Business Profile, 3–5 liên kết từ website ngành; báo cáo lượt nhấp, lượt gọi, form theo trang.
 
 Báo giá A rẻ hơn nhưng không biết sẽ làm gì; 20 từ khóa có thể gồm nhiều từ ít người tìm. Báo giá B đắt hơn nhưng có thể đánh giá từng tháng. Doanh nghiệp nên hỏi A danh sách từ khóa, lượng tìm kiếm và kế hoạch việc cụ thể trước khi so sánh. Nếu A trả lời rõ và phạm vi hợp lý, đó có thể là lựa chọn tốt cho ngân sách hạn chế.
+
+## Gói SEO tham khảo tại Tấn Phát Digital
+
+Để có mốc cụ thể, đây là các gói [SEO tổng thể](https://tanphatdigital.com/vi/services/dich-vu-seo-tong-the) Tấn Phát Digital đang công bố (phí hằng tháng):
+
+| | Khởi đầu | Tăng trưởng | Doanh nghiệp |
+|---|---|---|---|
+| Phí/tháng | 12.000.000₫ | 25.000.000₫ | 50.000.000₫ |
+| Hạng mục | SEO website + SEO địa phương | SEO website, địa phương, nội dung, liên kết | Tăng trưởng + tối ưu chuyển đổi |
+| Từ khóa theo dõi | 30 | 50–100 | 200+ |
+| Bài nội dung/tháng | 5 | 10–15 | 30+ |
+| Báo cáo | Cuối tháng | Dashboard thời gian thực + báo cáo tuần | Báo cáo thời gian thực + họp tuần |
+
+Mỗi gói bắt đầu bằng audit tổng thể. Cam kết bằng văn bản là khối lượng việc mỗi tháng (số bài, số trang tối ưu, hạng mục kỹ thuật, liên kết, Google Business Profile), không cam kết thứ hạng. KPI (lượt nhấp, chuyển đổi, cuộc gọi, form) được thống nhất sau audit và đo bằng Search Console, GA4.
+
+Mốc thời gian thường thấy: tháng 1–2 audit và sửa kỹ thuật; tháng 3–4 từ khóa dài bắt đầu có hiển thị; từ tháng 6 từ khóa chính và Google Maps cải thiện rõ hơn.
 
 ## Tóm tắt những điểm chính
 
