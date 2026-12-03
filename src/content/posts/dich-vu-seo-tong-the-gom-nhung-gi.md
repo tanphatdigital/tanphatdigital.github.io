@@ -184,6 +184,33 @@ Một công ty dịch vụ kỹ thuật B2B tại TP.HCM có website 3 năm tu�
 
 Từ năm 2026, phần lớn việc SEO tổng thể cũng phục vụ khả năng hiển thị trong AI Search: website được thu thập tốt, nội dung trả lời trực tiếp, thực thể rõ ràng, nguồn bên thứ ba uy tín. GEO bổ sung phần đo lường trên các nền tảng AI và trọng tâm vào thực thể, nguồn trích dẫn. Một kế hoạch SEO năm 2027 nên tính đến cả hai. Xem [dịch vụ GEO tổng thể 2027](/bai-viet/dich-vu-geo-tong-the-2027/).
 
+## Offpage an toàn cho doanh nghiệp
+
+Liên kết từ website khác vẫn là tín hiệu quan trọng, nhưng cũng là nơi nhiều dịch vụ SEO dùng cách rủi ro. Những nguồn liên kết bền vững cho doanh nghiệp:
+
+- **Đối tác, nhà cung cấp, khách hàng** giới thiệu doanh nghiệp trên website của họ.
+- **Hiệp hội ngành, phòng thương mại**, danh bạ ngành uy tín.
+- **Báo chí, trang tin ngành** viết về dự án, sự kiện, nhận định chuyên môn.
+- **Nội dung đáng được trích dẫn:** số liệu khảo sát, hướng dẫn chuyên sâu, công cụ miễn phí.
+- **Hoạt động cộng đồng, tài trợ, hội thảo** có trang thông tin.
+- **Hồ sơ trên các nền tảng chuyên môn** phù hợp ngành.
+
+Cần tránh: mua liên kết hàng loạt, mạng lưới blog vệ tinh kém chất lượng, trao đổi liên kết quy mô lớn, bình luận spam. Các cách này có thể bị hệ thống chống spam của Google vô hiệu hóa hoặc dẫn đến xử lý thủ công. Hãy yêu cầu đơn vị SEO liệt kê nguồn liên kết cụ thể trong báo cáo.
+
+## Doanh nghiệp tự làm SEO được đến đâu
+
+Không phải mọi việc đều cần thuê ngoài. Nhiều doanh nghiệp tự làm tốt:
+
+| Tự làm được | Nên có chuyên gia |
+|---|---|
+| Cập nhật Google Business Profile, xin đánh giá | Audit kỹ thuật, xử lý lập chỉ mục quy mô lớn |
+| Viết bài từ kinh nghiệm thực tế, theo dàn ý SEO | Nghiên cứu từ khóa, lập bản đồ cụm nội dung |
+| Thêm liên kết nội bộ theo hướng dẫn | Chuyển website, cấu trúc lại URL |
+| Theo dõi Search Console cơ bản | Tối ưu tốc độ chuyên sâu, kết xuất JavaScript |
+| Xây quan hệ với đối tác, hiệp hội | Phân tích đối thủ, chiến lược dài hạn, đo lường đa kênh |
+
+Mô hình hiệu quả với doanh nghiệp vừa và nhỏ thường là: đơn vị SEO lo chiến lược, kỹ thuật, dàn ý và biên tập; đội nội bộ cung cấp kiến thức chuyên môn, ảnh thật, dự án thật. Nội dung có trải nghiệm thật của doanh nghiệp luôn tốt hơn nội dung viết bởi người không hiểu ngành.
+
 ## Hợp đồng SEO nên có
 
 - Phạm vi hạng mục và đầu ra từng tháng, không chỉ "tối ưu SEO".
