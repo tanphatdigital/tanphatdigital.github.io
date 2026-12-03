@@ -1,7 +1,7 @@
 ---
 title: "Bảo vệ uy tín thương hiệu trên AI: khi ChatGPT, Gemini mô tả sai doanh nghiệp"
 description: "Vì sao AI có thể mô tả sai doanh nghiệp, cách kiểm tra thương hiệu trên các trợ lý AI, quy trình sửa thông tin sai tại nguồn, xử lý nhầm lẫn trùng tên, đánh giá tiêu cực và cách theo dõi định kỳ."
-pubDate: 2027-01-12
+pubDate: 2027-01-07
 category: geo
 tags: ["Uy tín thương hiệu", "AI Search", "GEO"]
 mainKeyword: "bảo vệ uy tín thương hiệu trên AI"

@@ -1,7 +1,7 @@
 ---
 title: "Chuyển website cũ sang website mới không mất SEO: quy trình và checklist chi tiết"
 description: "Quy trình migration website giữ thứ hạng: lấy số liệu nền, lập bảng ánh xạ URL, chuyển hướng 301, giữ nội dung và metadata, kiểm tra staging, ngày ra mắt và theo dõi 90 ngày sau."
-pubDate: 2026-12-17
+pubDate: 2026-12-12
 category: seo
 tags: ["Migration", "Redirect 301", "SEO kỹ thuật"]
 mainKeyword: "chuyển website không mất SEO"

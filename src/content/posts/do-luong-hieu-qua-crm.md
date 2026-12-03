@@ -1,7 +1,7 @@
 ---
 title: "Đo lường hiệu quả CRM: chỉ số, mức độ sử dụng và cách tính ROI sau triển khai"
 description: "Cách đánh giá CRM có đang mang lại giá trị: chỉ số sử dụng, chất lượng dữ liệu, tốc độ phản hồi, chuyển đổi, giữ chân khách, thời gian tiết kiệm, cách tính ROI và xử lý khi nhân viên không dùng."
-pubDate: 2026-12-24
+pubDate: 2026-12-19
 category: crm-dashboard
 tags: ["Đo lường CRM", "ROI", "Hiệu quả bán hàng"]
 mainKeyword: "đo lường hiệu quả CRM"

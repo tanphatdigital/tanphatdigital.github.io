@@ -1,7 +1,7 @@
 ---
 title: "Website chuẩn SEO là gì? 40 tiêu chí nghiệm thu khi nhận bàn giao website"
 description: "Định nghĩa website chuẩn SEO theo cách kiểm chứng được, kèm checklist 40 tiêu chí nghiệm thu chia theo kỹ thuật, cấu trúc, nội dung, tốc độ, di động, đo lường và quyền sở hữu, có công cụ kiểm tra."
-pubDate: 2027-01-07
+pubDate: 2027-01-02
 category: cong-nghe-web
 tags: ["Website chuẩn SEO", "Nghiệm thu website", "Checklist"]
 mainKeyword: "website chuẩn SEO là gì"

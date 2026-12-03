@@ -1,7 +1,7 @@
 ---
 title: "Quy trình thiết kế website chuẩn SEO 8 bước: từ nghiên cứu đến bàn giao"
 description: "Quy trình thiết kế website chuẩn SEO 8 bước một agency làm thật cần đi qua: khảo sát, nghiên cứu từ khóa, sitemap, wireframe, thiết kế, lập trình, kiểm thử và bàn giao, kèm đầu ra từng bước."
-pubDate: 2026-12-05
+pubDate: 2026-12-03
 category: cong-nghe-web
 tags: ["Thiết kế website chuẩn SEO", "Quy trình", "Thiết kế website"]
 mainKeyword: "quy trình thiết kế website chuẩn SEO"

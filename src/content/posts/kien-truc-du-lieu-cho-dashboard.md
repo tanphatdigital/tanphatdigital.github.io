@@ -1,7 +1,7 @@
 ---
 title: "Kiến trúc dữ liệu cho dashboard doanh nghiệp: từ nguồn rời rạc đến số liệu đáng tin"
 description: "Kiến trúc dữ liệu đằng sau một dashboard đáng tin: nguồn dữ liệu, ETL/ELT, kho dữ liệu, mô hình dữ liệu, từ điển chỉ số, chất lượng dữ liệu, phân quyền và lựa chọn công nghệ theo quy mô."
-pubDate: 2026-12-20
+pubDate: 2026-12-15
 category: crm-dashboard
 tags: ["Kiến trúc dữ liệu", "Data warehouse", "ETL"]
 mainKeyword: "kiến trúc dữ liệu cho dashboard"

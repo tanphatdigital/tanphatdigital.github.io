@@ -1,7 +1,7 @@
 ---
 title: "Chi phí thiết kế dashboard doanh nghiệp: gồm những gì và cách ước tính"
 description: "Chi phí thiết kế dashboard phụ thuộc nguồn dữ liệu, chất lượng dữ liệu, số chỉ số, phân quyền và công cụ. So sánh Looker Studio, Power BI, dashboard may đo và cách lập ngân sách."
-pubDate: 2027-01-10
+pubDate: 2027-01-05
 category: crm-dashboard
 tags: ["Chi phí dashboard", "Dashboard doanh nghiệp", "BI"]
 mainKeyword: "chi phí thiết kế dashboard"

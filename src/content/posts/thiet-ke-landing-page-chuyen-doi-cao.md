@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế landing page chuyển đổi cao: cấu trúc, nội dung, tốc độ và tracking"
 description: "Hướng dẫn thiết kế landing page cho quảng cáo: một mục tiêu, thông điệp khớp quảng cáo, cấu trúc từng khối, form ngắn, bằng chứng, tốc độ, tracking chuyển đổi về CRM và cách thử nghiệm A/B."
-pubDate: 2026-12-19
+pubDate: 2026-12-14
 category: cong-nghe-web
 tags: ["Landing page", "Chuyển đổi", "Quảng cáo"]
 mainKeyword: "thiết kế landing page"

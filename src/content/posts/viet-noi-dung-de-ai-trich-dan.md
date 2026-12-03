@@ -1,7 +1,7 @@
 ---
 title: "Viết nội dung để được AI trích dẫn: 9 nguyên tắc từ hướng dẫn chính thức và thực tế"
 description: "Cách viết nội dung để AI Overviews, AI Mode, ChatGPT chọn làm nguồn: thông tin nguyên bản, trả lời trực tiếp, số liệu có nguồn, tác giả rõ ràng, kèm ví dụ trước và sau khi viết lại."
-pubDate: 2026-12-09
+pubDate: 2026-12-04
 category: geo
 tags: ["Content GEO", "Content SEO", "E-E-A-T"]
 mainKeyword: "viết nội dung để AI trích dẫn"

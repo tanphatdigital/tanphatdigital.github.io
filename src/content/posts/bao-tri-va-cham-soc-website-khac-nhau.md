@@ -1,7 +1,7 @@
 ---
 title: "Bảo trì website và chăm sóc website khác nhau thế nào? Doanh nghiệp cần gói nào"
 description: "Phân biệt bảo trì website (kỹ thuật, an toàn, ổn định) và chăm sóc website (nội dung, SEO, tăng trưởng): hạng mục, tần suất, chi phí, dấu hiệu cần mỗi loại và cách chọn gói phù hợp."
-pubDate: 2026-12-26
+pubDate: 2026-12-21
 category: cong-nghe-web
 tags: ["Bảo trì website", "Chăm sóc website", "Vận hành website"]
 mainKeyword: "bảo trì website"

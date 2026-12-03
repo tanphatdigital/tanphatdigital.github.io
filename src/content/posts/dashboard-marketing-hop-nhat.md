@@ -1,7 +1,7 @@
 ---
 title: "Dashboard marketing hợp nhất: gom Google Ads, Meta, SEO, CRM vào một màn hình"
 description: "Cách xây dashboard marketing hợp nhất cho doanh nghiệp: nguồn dữ liệu, UTM, chỉ số từ chi phí đến doanh thu, phân bổ kênh, bố cục theo vai trò, tần suất cập nhật và các bẫy khi đọc số liệu."
-pubDate: 2026-12-18
+pubDate: 2026-12-13
 category: crm-dashboard
 tags: ["Dashboard marketing", "Đo lường", "UTM"]
 mainKeyword: "dashboard marketing"

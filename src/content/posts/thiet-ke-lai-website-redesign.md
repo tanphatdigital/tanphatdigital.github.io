@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế lại website: khi nào nên làm, quy trình và cách giữ thứ hạng SEO"
 description: "Dấu hiệu website cần thiết kế lại, khi nào chỉ cần nâng cấp, quy trình redesign 8 bước, cách giữ thứ hạng SEO khi đổi giao diện, nền tảng, cấu trúc URL và checklist trước, trong, sau khi ra mắt."
-pubDate: 2027-01-09
+pubDate: 2027-01-04
 category: cong-nghe-web
 tags: ["Thiết kế lại website", "Redesign", "SEO"]
 mainKeyword: "thiết kế lại website"

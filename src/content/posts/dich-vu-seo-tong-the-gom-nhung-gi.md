@@ -2,7 +2,7 @@
 title: "Dịch vụ SEO tổng thể gồm những gì? Phạm vi, lộ trình 6 tháng và cách đánh giá"
 seoTitle: "Dịch vụ SEO tổng thể: phạm vi, lộ trình 6 tháng, cách đánh giá"
 description: "Hướng dẫn đầy đủ về dịch vụ SEO tổng thể: khác SEO từ khóa thế nào, các hạng mục technical, onpage, content, offpage, local, lộ trình 6 tháng, báo cáo, chi phí và dấu hiệu dịch vụ kém."
-pubDate: 2026-12-07
+pubDate: 2026-12-03
 category: seo
 tags: ["SEO tổng thể", "Dịch vụ SEO", "Lộ trình SEO"]
 mainKeyword: "dịch vụ SEO tổng thể"

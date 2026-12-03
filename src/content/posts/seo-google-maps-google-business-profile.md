@@ -1,7 +1,7 @@
 ---
 title: "SEO Google Maps: tối ưu Google Business Profile để khách quanh khu vực tìm thấy bạn"
 description: "Các yếu tố xếp hạng trên Google Maps và cách tối ưu Google Business Profile từng bước: loại hồ sơ, danh mục, thông tin, ảnh, đánh giá, bài đăng, website hỗ trợ, đo lường và vi phạm cần tránh."
-pubDate: 2026-12-12
+pubDate: 2026-12-07
 category: seo
 tags: ["SEO Google Maps", "Google Business Profile", "Local SEO"]
 mainKeyword: "SEO Google Maps"

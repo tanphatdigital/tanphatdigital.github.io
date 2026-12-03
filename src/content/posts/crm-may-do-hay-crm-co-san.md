@@ -1,7 +1,7 @@
 ---
 title: "CRM may đo hay CRM có sẵn: so sánh chi phí 3 năm và cách quyết định"
 description: "So sánh CRM thuê bao (SaaS) và CRM thiết kế riêng theo chi phí 3 năm, thời gian triển khai, tích hợp, dữ liệu, rủi ro, kèm ví dụ tính điểm hòa vốn và khung quyết định cho doanh nghiệp."
-pubDate: 2026-12-06
+pubDate: 2026-12-03
 category: crm-dashboard
 tags: ["Thiết kế CRM", "So sánh CRM", "Chi phí phần mềm"]
 mainKeyword: "CRM may đo hay CRM có sẵn"

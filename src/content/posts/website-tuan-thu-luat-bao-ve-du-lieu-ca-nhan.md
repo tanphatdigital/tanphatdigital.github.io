@@ -1,7 +1,7 @@
 ---
 title: "Website doanh nghiệp và Luật Bảo vệ dữ liệu cá nhân: những việc cần rà soát"
 description: "Những điểm website doanh nghiệp cần rà soát theo Luật Bảo vệ dữ liệu cá nhân hiệu lực từ 01/01/2026: form, chính sách bảo mật, cookie, công cụ theo dõi, dữ liệu nhạy cảm, bên thứ ba, bảo mật."
-pubDate: 2027-01-05
+pubDate: 2026-12-31
 category: cong-nghe-web
 tags: ["Bảo vệ dữ liệu cá nhân", "Chính sách bảo mật", "Tuân thủ"]
 mainKeyword: "Luật Bảo vệ dữ liệu cá nhân website"

@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website bất động sản: website sàn, website dự án và landing page thu lead hiệu quả"
 description: "Hướng dẫn thiết kế website bất động sản cho sàn, chủ đầu tư, môi giới: cấu trúc, trang dự án, bảng giá, mặt bằng, tiến độ, form thu lead vào CRM, tốc độ, SEO, quy định quảng cáo và lỗi thường gặp."
-pubDate: 2027-01-02
+pubDate: 2026-12-28
 category: cong-nghe-web
 tags: ["Website bất động sản", "Landing page dự án", "Thu lead"]
 mainKeyword: "thiết kế website bất động sản"

@@ -1,7 +1,7 @@
 ---
 title: "Dịch vụ tối ưu tốc độ website: quy trình, hạng mục và cách đánh giá kết quả"
 description: "Dịch vụ tối ưu tốc độ website gồm gì: đo Core Web Vitals bằng dữ liệu thật, tìm nguyên nhân, tối ưu máy chủ, ảnh, CSS, JavaScript, font, script bên thứ ba, cách nghiệm thu và duy trì."
-pubDate: 2026-12-25
+pubDate: 2026-12-20
 category: cong-nghe-web
 tags: ["Tối ưu tốc độ", "Core Web Vitals", "Hiệu năng web"]
 mainKeyword: "dịch vụ tối ưu tốc độ website"

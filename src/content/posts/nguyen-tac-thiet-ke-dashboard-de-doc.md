@@ -1,7 +1,7 @@
 ---
 title: "Nguyên tắc thiết kế dashboard dễ đọc: bố cục, biểu đồ, màu sắc và con số"
 description: "Các nguyên tắc giúp dashboard doanh nghiệp đọc được trong 5 giây: một câu hỏi mỗi màn hình, bố cục theo mức ưu tiên, chọn đúng biểu đồ, dùng màu có chủ đích, so sánh có ngữ cảnh và lỗi thường gặp."
-pubDate: 2026-12-16
+pubDate: 2026-12-11
 category: crm-dashboard
 tags: ["Thiết kế Dashboard", "Trực quan hóa dữ liệu", "UX"]
 mainKeyword: "thiết kế dashboard"

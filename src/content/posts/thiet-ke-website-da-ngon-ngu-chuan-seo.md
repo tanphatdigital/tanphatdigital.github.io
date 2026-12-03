@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website đa ngôn ngữ chuẩn SEO: cấu trúc URL, hreflang, dịch nội dung và vận hành"
 description: "Hướng dẫn website đa ngôn ngữ chuẩn SEO: chọn cấu trúc URL, cài hreflang đúng, dịch và bản địa hóa nội dung, chuyển ngôn ngữ, sitemap, schema, đo lường từng thị trường và lỗi thường gặp."
-pubDate: 2026-12-23
+pubDate: 2026-12-18
 category: cong-nghe-web
 tags: ["Website đa ngôn ngữ", "Hreflang", "SEO quốc tế"]
 mainKeyword: "thiết kế website đa ngôn ngữ chuẩn SEO"

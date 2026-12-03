@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế app mobile bằng React Native cho doanh nghiệp: khi nào cần app, chi phí và quy trình"
 description: "Hướng dẫn làm ứng dụng di động cho doanh nghiệp: khi nào cần app thay vì web, React Native khác native ra sao, kiến trúc backend, phát hành App Store, Google Play, bảo trì và chi phí."
-pubDate: 2027-01-06
+pubDate: 2027-01-01
 category: cong-nghe-web
 tags: ["App mobile", "React Native", "Ứng dụng doanh nghiệp"]
 mainKeyword: "thiết kế app mobile"

@@ -1,7 +1,7 @@
 ---
 title: "Quy trình chăm sóc khách hàng trên CRM: từ lead mới đến khách mua lại"
 description: "Thiết kế quy trình chăm sóc khách hàng trên CRM theo 6 giai đoạn: tiếp nhận lead, tư vấn, chốt, onboarding, chăm sóc định kỳ, giữ chân. Kèm mẫu SLA, kịch bản tự động, phân khúc và chỉ số theo dõi."
-pubDate: 2027-01-11
+pubDate: 2027-01-06
 category: crm-dashboard
 tags: ["Chăm sóc khách hàng", "CRM", "Quy trình"]
 mainKeyword: "quy trình chăm sóc khách hàng"

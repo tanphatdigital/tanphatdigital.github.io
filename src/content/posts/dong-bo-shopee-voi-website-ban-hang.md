@@ -1,7 +1,7 @@
 ---
 title: "Đồng bộ Shopee với website bán hàng: sản phẩm, tồn kho, đơn hàng và khách hàng"
 description: "Cách đồng bộ shop Shopee, Lazada, TikTok Shop với website riêng: các mức đồng bộ, API của sàn, quản lý tồn kho tập trung, giá theo kênh, gom đơn, khách hàng, SEO và lưu ý chính sách sàn."
-pubDate: 2026-12-31
+pubDate: 2026-12-26
 category: cong-nghe-web
 tags: ["Đồng bộ Shopee", "Bán hàng đa kênh", "Website bán hàng"]
 mainKeyword: "đồng bộ Shopee với website"

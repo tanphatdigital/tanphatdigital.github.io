@@ -1,7 +1,7 @@
 ---
 title: "CRM cho doanh nghiệp phân phối B2B: quản lý đại lý, đơn hàng, công nợ và đội sale thị trường"
 description: "Thiết kế CRM cho doanh nghiệp phân phối, bán sỉ: quản lý đại lý theo tuyến, bảng giá theo cấp, đặt hàng, hạn mức công nợ, chương trình khuyến mãi, viếng thăm thị trường và báo cáo sell-in."
-pubDate: 2027-01-05
+pubDate: 2026-12-31
 category: crm-dashboard
 tags: ["CRM phân phối", "B2B", "Quản lý đại lý"]
 mainKeyword: "CRM cho doanh nghiệp phân phối"

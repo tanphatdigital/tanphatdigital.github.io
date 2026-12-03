@@ -1,7 +1,7 @@
 ---
 title: "Các module cần có trong CRM doanh nghiệp: cốt lõi, mở rộng và nâng cao"
 description: "Các module CRM chia theo mức ưu tiên: khách hàng, pipeline, công việc, báo cáo, báo giá, chăm sóc sau bán, tự động hóa, cổng khách hàng, AI, phân quyền và cách chọn cho bản đầu."
-pubDate: 2026-12-10
+pubDate: 2026-12-05
 category: crm-dashboard
 tags: ["Thiết kế CRM", "Tính năng CRM", "Quản lý bán hàng"]
 mainKeyword: "các module CRM"

@@ -1,7 +1,7 @@
 ---
 title: "Chi phí dịch vụ SEO: gồm những gì, các cách tính giá và cách đọc báo giá"
 description: "Chi phí dịch vụ SEO phụ thuộc gì, các mô hình tính giá (theo tháng, theo từ khóa, theo dự án, theo kết quả), phạm vi công việc từng mức, dấu hiệu báo giá rủi ro và câu hỏi cần hỏi trước khi ký."
-pubDate: 2027-01-14
+pubDate: 2027-01-09
 category: seo
 tags: ["Chi phí SEO", "Dịch vụ SEO", "Báo giá SEO"]
 mainKeyword: "chi phí dịch vụ SEO"

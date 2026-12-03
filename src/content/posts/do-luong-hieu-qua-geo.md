@@ -1,7 +1,7 @@
 ---
 title: "Đo lường hiệu quả GEO: Search Console, GA4 và bộ câu hỏi theo dõi"
 description: "Cách đo kết quả GEO bằng dữ liệu thật: báo cáo hiệu suất AI tạo sinh trong Search Console, lượt truy cập từ trợ lý AI trong GA4, bộ câu hỏi theo dõi, tín hiệu gián tiếp và mẫu báo cáo hằng tháng."
-pubDate: 2026-12-14
+pubDate: 2026-12-09
 category: geo
 tags: ["Đo lường GEO", "Search Console", "GA4"]
 mainKeyword: "đo lường hiệu quả GEO"

@@ -1,7 +1,7 @@
 ---
 title: "Cách chọn công ty thiết kế website uy tín: 12 tiêu chí và câu hỏi nên hỏi trước khi ký"
 description: "Tiêu chí chọn đơn vị thiết kế website: năng lực thật, quy trình, SEO kỹ thuật, quyền sở hữu mã nguồn và tài khoản, hợp đồng, bảo hành, hỗ trợ sau bàn giao, dấu hiệu cảnh báo và câu hỏi nên hỏi."
-pubDate: 2026-12-27
+pubDate: 2026-12-22
 category: cong-nghe-web
 tags: ["Chọn công ty thiết kế website", "Hợp đồng website", "Kinh nghiệm"]
 mainKeyword: "chọn công ty thiết kế website uy tín"

@@ -1,7 +1,7 @@
 ---
 title: "Website mất thứ hạng đột ngột: quy trình chẩn đoán 7 bước và cách khôi phục"
 description: "Khi lượt truy cập từ Google giảm đột ngột: kiểm tra đo lường, kỹ thuật, thay đổi website, hành động thủ công, cập nhật thuật toán, đối thủ. Quy trình chẩn đoán 7 bước và cách khôi phục."
-pubDate: 2027-01-18
+pubDate: 2027-01-13
 category: seo
 tags: ["Mất thứ hạng", "Chẩn đoán SEO", "Khôi phục traffic"]
 mainKeyword: "website mất thứ hạng"

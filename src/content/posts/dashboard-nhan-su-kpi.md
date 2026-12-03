@@ -1,7 +1,7 @@
 ---
 title: "Dashboard nhân sự và KPI: theo dõi tuyển dụng, chấm công, hiệu suất và nghỉ việc"
 description: "Thiết kế dashboard nhân sự cho doanh nghiệp vừa và nhỏ: chỉ số tuyển dụng, nghỉ việc, chấm công, chi phí nhân sự, KPI theo phòng ban, đánh giá hiệu suất, phân quyền dữ liệu nhạy cảm và lỗi cần tránh."
-pubDate: 2027-01-03
+pubDate: 2026-12-29
 category: crm-dashboard
 tags: ["Dashboard nhân sự", "KPI", "HR analytics"]
 mainKeyword: "dashboard nhân sự"

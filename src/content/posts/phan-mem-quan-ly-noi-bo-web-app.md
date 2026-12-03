@@ -1,7 +1,7 @@
 ---
 title: "Phần mềm quản lý nội bộ dạng web app: khi nào nên làm riêng và triển khai thế nào"
 description: "Hướng dẫn xây phần mềm quản lý nội bộ dạng web app: dấu hiệu cần làm, các loại phổ biến, so với phần mềm đóng gói, công nghệ, phân quyền, tích hợp, quy trình triển khai và chi phí."
-pubDate: 2026-12-27
+pubDate: 2026-12-22
 category: crm-dashboard
 tags: ["Phần mềm nội bộ", "Web app", "Chuyển đổi số"]
 mainKeyword: "phần mềm quản lý nội bộ"

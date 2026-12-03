@@ -1,7 +1,7 @@
 ---
 title: "Quy trình xây dựng CRM doanh nghiệp 6 giai đoạn: từ khảo sát đến vận hành"
 description: "6 giai đoạn triển khai CRM may đo: khảo sát, thiết kế dữ liệu và phân quyền, prototype, phát triển theo vòng lặp, chuyển dữ liệu và kiểm thử, đào tạo, kèm đầu ra và rủi ro từng giai đoạn."
-pubDate: 2026-12-08
+pubDate: 2026-12-03
 category: crm-dashboard
 tags: ["Thiết kế CRM", "Quy trình triển khai", "Quản lý dự án phần mềm"]
 mainKeyword: "quy trình xây dựng CRM"

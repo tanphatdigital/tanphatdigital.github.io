@@ -1,7 +1,7 @@
 ---
 title: "Video cho SEO và GEO: dùng YouTube, TikTok và video trên website để được tìm thấy"
 description: "Vai trò của video trong tìm kiếm và AI Search: chọn chủ đề, tối ưu tiêu đề, mô tả, phụ đề, chương, nhúng video vào website, schema VideoObject, đo lường và quy trình sản xuất."
-pubDate: 2027-01-02
+pubDate: 2026-12-28
 category: geo
 tags: ["Video SEO", "YouTube", "GEO"]
 mainKeyword: "video cho SEO"

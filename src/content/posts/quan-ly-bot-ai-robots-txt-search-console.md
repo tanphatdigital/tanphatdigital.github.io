@@ -1,7 +1,7 @@
 ---
 title: "Quản lý bot AI: robots.txt, Google-Extended và cài đặt AI trong Search Console"
 description: "Các bot AI phổ biến, phân biệt bot huấn luyện và bot tìm kiếm, cấu hình robots.txt theo mục tiêu, cài đặt tính năng AI tạo sinh trong Search Console, kiểm tra log và lỗi CDN chặn nhầm bot."
-pubDate: 2026-12-11
+pubDate: 2026-12-06
 category: geo
 tags: ["Bot AI", "robots.txt", "GEO"]
 mainKeyword: "chặn bot AI robots.txt"

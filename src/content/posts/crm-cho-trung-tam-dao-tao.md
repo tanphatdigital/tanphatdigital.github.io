@@ -1,7 +1,7 @@
 ---
 title: "CRM cho trung tâm đào tạo: từ lead tư vấn đến học viên, lớp học và tái đăng ký"
 description: "Thiết kế CRM cho trung tâm đào tạo, ngoại ngữ, kỹ năng: quản lý lead tư vấn, học thử, xếp lớp, điểm danh, học phí, công nợ, nhắc lịch qua Zalo, chăm sóc phụ huynh và tái đăng ký."
-pubDate: 2026-12-20
+pubDate: 2026-12-15
 category: crm-dashboard
 tags: ["CRM giáo dục", "Trung tâm đào tạo", "Quản lý học viên"]
 mainKeyword: "CRM cho trung tâm đào tạo"

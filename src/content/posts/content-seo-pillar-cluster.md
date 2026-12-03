@@ -1,7 +1,7 @@
 ---
 title: "Mô hình nội dung pillar – cluster: cách xây cụm chủ đề để lên top bền vững"
 description: "Hướng dẫn xây mô hình pillar – cluster cho website doanh nghiệp: chọn chủ đề trụ cột, lập bản đồ cụm bài, viết trang pillar, liên kết nội bộ, lịch xuất bản, đo lường và lỗi thường gặp."
-pubDate: 2026-12-19
+pubDate: 2026-12-14
 category: seo
 tags: ["Content SEO", "Topic cluster", "Liên kết nội bộ"]
 mainKeyword: "pillar cluster"

@@ -1,7 +1,7 @@
 ---
 title: "AI Agent trong CRM: tự động hóa được gì, rủi ro ở đâu và triển khai thế nào cho doanh nghiệp vừa và nhỏ"
 description: "AI Agent trong CRM là gì, khác chatbot và tự động hóa quy tắc ra sao; các tác vụ phù hợp, kiến trúc, quyền hạn, con người duyệt, bảo mật dữ liệu, đo lường và lộ trình triển khai từng bước."
-pubDate: 2027-01-01
+pubDate: 2026-12-27
 category: crm-dashboard
 tags: ["AI Agent", "CRM", "Tự động hóa"]
 mainKeyword: "AI Agent trong CRM"

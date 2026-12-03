@@ -1,7 +1,7 @@
 ---
 title: "SEO hình ảnh: tối ưu ảnh để tăng tốc độ, xếp hạng Google Hình ảnh và Discover"
 description: "Hướng dẫn SEO hình ảnh cho website doanh nghiệp: định dạng, nén, kích thước, lazy load, alt, tên file, ảnh trong sitemap, schema, ảnh thật và ảnh AI, Google Lens, ảnh chia sẻ mạng xã hội."
-pubDate: 2027-01-19
+pubDate: 2027-01-14
 category: seo
 tags: ["SEO hình ảnh", "Tối ưu ảnh", "Tốc độ website"]
 mainKeyword: "SEO hình ảnh"

@@ -1,7 +1,7 @@
 ---
 title: "Backlink an toàn cho website doanh nghiệp: nguồn liên kết bền vững và những cách nên tránh"
 description: "Backlink còn quan trọng thế nào, liên kết tốt và xấu khác nhau ra sao, 10 nguồn backlink bền vững cho doanh nghiệp Việt, cách tránh vi phạm chính sách spam và kiểm tra hồ sơ liên kết."
-pubDate: 2027-01-04
+pubDate: 2026-12-30
 category: seo
 tags: ["Backlink", "Offpage SEO", "Liên kết"]
 mainKeyword: "backlink"

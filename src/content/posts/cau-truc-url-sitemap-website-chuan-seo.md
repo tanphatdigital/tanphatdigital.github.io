@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc URL và sitemap khi thiết kế website chuẩn SEO"
 description: "Cách đặt URL, phân cấp thư mục, xây sơ đồ trang và sitemap XML ngay từ khâu thiết kế website, kèm ví dụ cho website dịch vụ, bán hàng, tin tức, đa ngôn ngữ và các lỗi URL hay gặp khi audit."
-pubDate: 2026-12-10
+pubDate: 2026-12-05
 category: seo
 tags: ["Cấu trúc URL", "Sitemap", "Thiết kế website chuẩn SEO"]
 mainKeyword: "cấu trúc URL chuẩn SEO"

@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế UI/UX tăng tỉ lệ chuyển đổi cho website doanh nghiệp: nguyên tắc và quy trình"
 description: "UI/UX ảnh hưởng chuyển đổi thế nào: hiểu người dùng, cấu trúc thông tin, điều hướng, hệ thống thiết kế, lời kêu gọi, form, tín hiệu tin cậy, khả năng tiếp cận, kiểm thử người dùng và đo lường."
-pubDate: 2026-12-26
+pubDate: 2026-12-21
 category: cong-nghe-web
 tags: ["UI/UX", "Chuyển đổi", "Thiết kế giao diện"]
 mainKeyword: "thiết kế UI/UX"

@@ -1,7 +1,7 @@
 ---
 title: "Xây dựng thực thể thương hiệu cho AI Search: để Google và AI hiểu đúng bạn là ai"
 description: "Thực thể thương hiệu là gì, vì sao quyết định việc AI nhắc đến doanh nghiệp, cách xây: thông tin nhất quán, schema Organization, sameAs, hồ sơ, nguồn bên thứ ba và cách sửa khi AI mô tả sai."
-pubDate: 2026-12-18
+pubDate: 2026-12-13
 category: geo
 tags: ["Thực thể thương hiệu", "Entity SEO", "GEO"]
 mainKeyword: "thực thể thương hiệu"

@@ -1,7 +1,7 @@
 ---
 title: "Từ báo cáo Excel thủ công đến dashboard tự động: lộ trình 4 bước cho doanh nghiệp"
 description: "Lộ trình chuyển báo cáo Excel làm tay sang dashboard tự cập nhật: ước tính chi phí báo cáo thủ công, chuẩn hóa file, tập trung dữ liệu, tự động hóa, xây dashboard, và dấu hiệu Excel không còn đủ."
-pubDate: 2026-12-11
+pubDate: 2026-12-06
 category: crm-dashboard
 tags: ["Excel", "Tự động hóa báo cáo", "Thiết kế Dashboard"]
 mainKeyword: "tự động hóa báo cáo Excel"

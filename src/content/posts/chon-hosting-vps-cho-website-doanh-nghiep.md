@@ -1,7 +1,7 @@
 ---
 title: "Chọn hosting, VPS hay cloud cho website doanh nghiệp: tiêu chí, so sánh và cấu hình gợi ý"
 description: "So sánh shared hosting, hosting WordPress, VPS, cloud và nền tảng serverless; tiêu chí chọn theo tốc độ, vị trí máy chủ, sao lưu, bảo mật, hỗ trợ, chi phí; cấu hình gợi ý theo loại website."
-pubDate: 2026-12-25
+pubDate: 2026-12-20
 category: cong-nghe-web
 tags: ["Hosting", "VPS", "Hạ tầng"]
 mainKeyword: "chọn hosting cho website doanh nghiệp"

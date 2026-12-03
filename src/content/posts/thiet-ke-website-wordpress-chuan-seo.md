@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website WordPress chuẩn SEO: theme, plugin, tốc độ, bảo mật và những điều cần tránh"
 description: "Hướng dẫn làm website WordPress chuẩn SEO: chọn theme nhẹ, hạn chế plugin, cấu hình SEO, permalink, schema, tối ưu tốc độ, bảo mật, hosting và khi nào nên chọn nền tảng khác."
-pubDate: 2026-12-24
+pubDate: 2026-12-19
 category: cong-nghe-web
 tags: ["WordPress", "SEO WordPress", "Thiết kế website"]
 mainKeyword: "thiết kế website WordPress chuẩn SEO"

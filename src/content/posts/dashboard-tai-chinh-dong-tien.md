@@ -1,7 +1,7 @@
 ---
 title: "Dashboard tài chính và dòng tiền cho doanh nghiệp vừa và nhỏ: chỉ số, nguồn dữ liệu và cách triển khai"
 description: "Thiết kế dashboard tài chính cho chủ doanh nghiệp: dòng tiền, doanh thu thực thu, công nợ phải thu, phải trả, biên lợi nhuận, chi phí so kế hoạch, dự báo tiền mặt 13 tuần và cảnh báo."
-pubDate: 2026-12-30
+pubDate: 2026-12-25
 category: crm-dashboard
 tags: ["Dashboard tài chính", "Dòng tiền", "Báo cáo quản trị"]
 mainKeyword: "dashboard tài chính"

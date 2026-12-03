@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website mobile-first: vì sao bắt buộc và làm thế nào cho đúng"
 description: "Google lập chỉ mục bằng phiên bản di động, phần lớn khách Việt truy cập từ điện thoại. Hướng dẫn thiết kế mobile-first: bố cục, điều hướng, form, tốc độ, nội dung và cách kiểm tra."
-pubDate: 2026-12-15
+pubDate: 2026-12-10
 category: cong-nghe-web
 tags: ["Mobile-first", "Responsive", "UX"]
 mainKeyword: "thiết kế website mobile-first"

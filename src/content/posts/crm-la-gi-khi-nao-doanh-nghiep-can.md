@@ -1,7 +1,7 @@
 ---
 title: "CRM là gì? Khi nào doanh nghiệp vừa và nhỏ thật sự cần CRM"
 description: "CRM là gì, gồm những thành phần nào, khác Excel và phần mềm bán hàng ra sao, 8 dấu hiệu doanh nghiệp cần CRM, các loại CRM, lợi ích thực tế, rủi ro khi triển khai và cách bắt đầu."
-pubDate: 2027-01-07
+pubDate: 2027-01-02
 category: crm-dashboard
 tags: ["CRM là gì", "Quản lý khách hàng", "Chuyển đổi số"]
 mainKeyword: "CRM là gì"

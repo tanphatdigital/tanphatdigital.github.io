@@ -1,7 +1,7 @@
 ---
 title: "Báo cáo SEO hằng tháng gồm những gì? Mẫu báo cáo và cách đọc cho chủ doanh nghiệp"
 description: "Một báo cáo SEO hằng tháng tốt cần gì: chỉ số kinh doanh, lượt nhấp không thương hiệu, trang mục tiêu, việc đã làm, vấn đề, kế hoạch tháng sau. Mẫu báo cáo, chỉ số nên và không nên dùng."
-pubDate: 2027-01-17
+pubDate: 2027-01-12
 category: seo
 tags: ["Báo cáo SEO", "KPI SEO", "Quản lý dịch vụ SEO"]
 mainKeyword: "báo cáo SEO hàng tháng"

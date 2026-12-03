@@ -1,7 +1,7 @@
 ---
 title: "Thiết lập GA4 cho website doanh nghiệp: sự kiện chuyển đổi, nhóm kênh, báo cáo cần xem"
 description: "Hướng dẫn thiết lập Google Analytics 4 đúng cách: cài đặt, sự kiện gửi form, gọi điện, Zalo, sự kiện chính, nhóm kênh trợ lý AI, liên kết Search Console, Google Ads, đồng ý cookie và báo cáo nên xem."
-pubDate: 2027-01-03
+pubDate: 2026-12-29
 category: seo
 tags: ["GA4", "Google Analytics", "Đo lường"]
 mainKeyword: "thiết lập GA4"

@@ -1,7 +1,7 @@
 ---
 title: "SEO trang danh mục và trang sản phẩm cho website thương mại điện tử"
 description: "SEO website bán hàng: cấu trúc danh mục theo nhu cầu tìm kiếm, nội dung trang danh mục, bộ lọc và URL tham số, phân trang, trang sản phẩm, hết hàng, schema Product, Merchant Center."
-pubDate: 2027-01-19
+pubDate: 2027-01-14
 category: seo
 tags: ["SEO thương mại điện tử", "Trang danh mục", "Trang sản phẩm"]
 mainKeyword: "SEO trang danh mục"

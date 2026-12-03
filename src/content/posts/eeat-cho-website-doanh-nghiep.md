@@ -1,7 +1,7 @@
 ---
 title: "E-E-A-T cho website doanh nghiệp: thể hiện kinh nghiệm, chuyên môn và độ tin cậy thế nào"
 description: "Giải thích E-E-A-T trong hướng dẫn của Google, vì sao quan trọng với website doanh nghiệp và lĩnh vực YMYL, cách thể hiện kinh nghiệm thật, tác giả, nguồn, minh bạch doanh nghiệp và lỗi thường gặp."
-pubDate: 2026-12-31
+pubDate: 2026-12-26
 category: seo
 tags: ["E-E-A-T", "Content SEO", "Độ tin cậy"]
 mainKeyword: "E-E-A-T"

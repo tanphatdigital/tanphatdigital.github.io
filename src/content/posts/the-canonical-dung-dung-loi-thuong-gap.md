@@ -1,7 +1,7 @@
 ---
 title: "Thẻ canonical là gì? Cách dùng đúng và 10 lỗi canonical thường gặp"
 description: "Thẻ canonical là gì, Google dùng canonical thế nào, cách khai báo đúng cho trang tham số, phân trang, đa ngôn ngữ, thương mại điện tử, và 10 lỗi canonical thường gặp kèm cách kiểm tra."
-pubDate: 2027-01-15
+pubDate: 2027-01-10
 category: seo
 tags: ["Canonical", "SEO kỹ thuật", "Nội dung trùng lặp"]
 mainKeyword: "thẻ canonical"

@@ -1,7 +1,7 @@
 ---
 title: "Cách đọc báo cáo Hiệu suất trong Google Search Console cho doanh nghiệp"
 description: "Hướng dẫn đọc báo cáo Hiệu suất Search Console: lượt nhấp, hiển thị, CTR, vị trí; bộ lọc, so sánh kỳ, regex; 8 phân tích hữu ích cho doanh nghiệp, cách đọc sai thường gặp và kế hoạch hành động."
-pubDate: 2027-01-17
+pubDate: 2027-01-12
 category: seo
 tags: ["Search Console", "Báo cáo SEO", "Phân tích dữ liệu"]
 mainKeyword: "báo cáo hiệu suất Search Console"

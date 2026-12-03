@@ -1,7 +1,7 @@
 ---
 title: "Tích hợp CRM với website, Zalo OA, tổng đài và kế toán: luồng dữ liệu nên có"
 description: "Những tích hợp giúp CRM thật sự hữu ích cho doanh nghiệp Việt: lead từ website và quảng cáo, Zalo OA, tổng đài, email, kế toán, quảng cáo, dashboard, kèm lưu ý kỹ thuật, bảo mật và thứ tự ưu tiên."
-pubDate: 2026-12-13
+pubDate: 2026-12-08
 category: crm-dashboard
 tags: ["Tích hợp CRM", "Zalo OA", "API"]
 mainKeyword: "tích hợp CRM"

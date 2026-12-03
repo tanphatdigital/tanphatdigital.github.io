@@ -1,7 +1,7 @@
 ---
 title: "Google cập nhật thuật toán: doanh nghiệp nên làm gì trước, trong và sau"
 description: "Các loại cập nhật thuật toán Google (core update, spam update…), cách biết website bị ảnh hưởng, nên làm gì trong và sau cập nhật, khi nào chờ, khi nào sửa và cách xây website bền vững."
-pubDate: 2027-01-18
+pubDate: 2027-01-13
 category: seo
 tags: ["Cập nhật thuật toán", "Core update", "Chiến lược SEO"]
 mainKeyword: "Google cập nhật thuật toán"

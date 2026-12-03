@@ -1,7 +1,7 @@
 ---
 title: "Cập nhật nội dung cũ (content refresh): chọn bài nào, sửa gì để lấy lại thứ hạng"
 description: "Quy trình cập nhật nội dung cũ để lấy lại và tăng thứ hạng: chọn bài bằng Search Console, chẩn đoán nguyên nhân giảm, danh sách việc cần sửa, khi nào gộp hoặc xóa, ngày cập nhật và cách đo kết quả."
-pubDate: 2027-01-16
+pubDate: 2027-01-11
 category: seo
 tags: ["Content refresh", "Cập nhật nội dung", "Content SEO"]
 mainKeyword: "cập nhật nội dung cũ"

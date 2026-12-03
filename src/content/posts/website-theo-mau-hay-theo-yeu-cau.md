@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website theo mẫu hay theo yêu cầu: so sánh chi phí, SEO và rủi ro"
 description: "So sánh website theo mẫu và website thiết kế theo yêu cầu: chi phí, thời gian, SEO, tốc độ, bảo mật, mở rộng, quyền sở hữu. Khi nào chọn loại nào, câu hỏi cần hỏi đơn vị thiết kế."
-pubDate: 2027-01-11
+pubDate: 2027-01-06
 category: cong-nghe-web
 tags: ["Website theo mẫu", "Website theo yêu cầu", "Chọn giải pháp"]
 mainKeyword: "thiết kế website theo mẫu hay theo yêu cầu"

@@ -1,7 +1,7 @@
 ---
 title: "SEO cho doanh nghiệp nhiều chi nhánh: trang địa điểm, Google Business Profile và cấu trúc website"
 description: "SEO cho chuỗi cửa hàng, phòng khám, trung tâm nhiều chi nhánh: trang địa điểm, nội dung riêng từng chi nhánh, Google Business Profile, đánh giá, schema LocalBusiness, đo lường."
-pubDate: 2027-01-20
+pubDate: 2027-01-15
 category: seo
 tags: ["SEO địa phương", "Nhiều chi nhánh", "Google Business Profile"]
 mainKeyword: "SEO nhiều chi nhánh"

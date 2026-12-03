@@ -1,7 +1,7 @@
 ---
 title: "Chi phí xây dựng CRM riêng: các yếu tố quyết định và cách lập ngân sách"
 description: "Chi phí xây dựng CRM may đo gồm những gì, yếu tố nào làm giá tăng giảm, so sánh tổng chi phí 3 năm với CRM thuê bao, chi phí ẩn cần tính và cách lập ngân sách theo giai đoạn để giảm rủi ro."
-pubDate: 2027-01-09
+pubDate: 2027-01-04
 category: crm-dashboard
 tags: ["Chi phí CRM", "CRM may đo", "Ngân sách"]
 mainKeyword: "chi phí xây dựng CRM"

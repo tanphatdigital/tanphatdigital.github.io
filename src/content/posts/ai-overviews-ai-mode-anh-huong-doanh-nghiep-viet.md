@@ -1,7 +1,7 @@
 ---
 title: "AI Overviews và AI Mode ảnh hưởng thế nào đến website doanh nghiệp Việt"
 description: "AI Overviews, AI Mode là gì, khi nào xuất hiện, tác động đến lượt nhấp theo loại truy vấn, cách đo bằng Search Console, có nên chặn không và doanh nghiệp Việt nên điều chỉnh chiến lược ra sao."
-pubDate: 2026-12-07
+pubDate: 2026-12-03
 category: geo
 tags: ["AI Overviews", "AI Mode", "GEO"]
 mainKeyword: "AI Overviews"

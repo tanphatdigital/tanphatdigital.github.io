@@ -1,7 +1,7 @@
 ---
 title: "GEO cho doanh nghiệp địa phương: để AI gợi ý cửa hàng, phòng khám, dịch vụ của bạn"
 description: "Cách doanh nghiệp địa phương xuất hiện khi khách hỏi AI 'gần đây', 'ở quận X': Google Business Profile, đánh giá, thông tin nhất quán, trang khu vực, nội dung trả lời câu hỏi thật và cách đo lường."
-pubDate: 2026-12-21
+pubDate: 2026-12-16
 category: geo
 tags: ["GEO địa phương", "Local SEO", "Google Business Profile"]
 mainKeyword: "GEO cho doanh nghiệp địa phương"

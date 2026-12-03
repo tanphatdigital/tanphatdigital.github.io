@@ -1,7 +1,7 @@
 ---
 title: "Dashboard may đo hay Power BI, Looker Studio: chọn thế nào cho đúng"
 description: "So sánh dashboard xây riêng với Power BI và Looker Studio theo chi phí, tốc độ triển khai, người dùng, tích hợp, bảo trì và bảo mật, kèm tình huống mẫu, phương án kết hợp và câu hỏi giúp quyết định."
-pubDate: 2026-12-09
+pubDate: 2026-12-04
 category: crm-dashboard
 tags: ["Power BI", "Looker Studio", "Thiết kế Dashboard"]
 mainKeyword: "dashboard may đo hay Power BI"

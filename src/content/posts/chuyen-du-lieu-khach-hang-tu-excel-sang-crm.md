@@ -1,7 +1,7 @@
 ---
 title: "Chuyển dữ liệu khách hàng từ Excel sang CRM: làm sạch, chuẩn hóa và nhập không mất dữ liệu"
 description: "Quy trình chuyển dữ liệu khách hàng từ nhiều file Excel, Zalo, sổ tay sang CRM: kiểm kê, làm sạch, chuẩn hóa số điện thoại, gộp trùng, ánh xạ trường, nhập thử, đối chiếu và lưu ý pháp lý."
-pubDate: 2026-12-17
+pubDate: 2026-12-12
 category: crm-dashboard
 tags: ["Chuyển dữ liệu", "CRM", "Làm sạch dữ liệu"]
 mainKeyword: "chuyển dữ liệu từ Excel sang CRM"

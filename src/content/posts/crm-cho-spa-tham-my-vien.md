@@ -1,7 +1,7 @@
 ---
 title: "CRM cho spa, thẩm mỹ viện: quản lý lịch hẹn, liệu trình và khách quay lại"
 description: "CRM cho spa, thẩm mỹ viện cần gì: đặt lịch, liệu trình, thẻ dịch vụ, hoa hồng kỹ thuật viên, nhắc lịch Zalo, chăm sóc sau dịch vụ, báo cáo khách quay lại; phần mềm có sẵn hay may đo."
-pubDate: 2027-01-13
+pubDate: 2027-01-08
 category: crm-dashboard
 tags: ["CRM spa", "Thẩm mỹ viện", "Quản lý lịch hẹn"]
 mainKeyword: "CRM cho spa"

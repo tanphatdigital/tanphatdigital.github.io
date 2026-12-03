@@ -1,7 +1,7 @@
 ---
 title: "llms.txt là gì, có cần thiết cho website doanh nghiệp không?"
 description: "Giải thích llms.txt: nguồn gốc, cấu trúc, khác gì robots.txt và sitemap, các nền tảng AI có dùng không, khi nào nên làm, cách viết, và những việc GEO quan trọng hơn cần ưu tiên trước."
-pubDate: 2026-12-16
+pubDate: 2026-12-11
 category: geo
 tags: ["llms.txt", "GEO", "AI Search"]
 mainKeyword: "llms.txt"

@@ -1,7 +1,7 @@
 ---
 title: "Checklist GEO 2027: 60 điểm kiểm tra để website sẵn sàng cho AI Search"
 description: "Checklist GEO 2027 chia 7 nhóm: truy cập và lập chỉ mục, thực thể thương hiệu, nội dung, dữ liệu có cấu trúc, địa phương, nguồn bên thứ ba và đo lường, kèm cách chấm điểm và thứ tự ưu tiên."
-pubDate: 2026-12-23
+pubDate: 2026-12-18
 category: geo
 tags: ["Checklist GEO", "AI Search", "GEO 2027"]
 mainKeyword: "checklist GEO 2027"

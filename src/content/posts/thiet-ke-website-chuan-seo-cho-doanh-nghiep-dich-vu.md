@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website chuẩn SEO cho doanh nghiệp dịch vụ: cấu trúc để ra khách"
 description: "Website cho doanh nghiệp dịch vụ (tư vấn, sửa chữa, phòng khám, luật, đào tạo) cần cấu trúc trang, nội dung, điểm chuyển đổi, yếu tố địa phương và đo lường thế nào để có lead đều đặn."
-pubDate: 2026-12-12
+pubDate: 2026-12-07
 category: cong-nghe-web
 tags: ["Thiết kế website chuẩn SEO", "Doanh nghiệp dịch vụ", "Chuyển đổi"]
 mainKeyword: "thiết kế website cho doanh nghiệp dịch vụ"

@@ -1,7 +1,7 @@
 ---
 title: "SEO cho website mới: kế hoạch 90 ngày đầu sau khi ra mắt"
 description: "Kế hoạch SEO 90 ngày cho website mới: thiết lập đo lường, lập chỉ mục, trang dịch vụ, Google Business Profile, nội dung đầu tiên, liên kết nội bộ, uy tín ban đầu, kỳ vọng thực tế và cách đọc số liệu."
-pubDate: 2027-01-01
+pubDate: 2026-12-27
 category: seo
 tags: ["Website mới", "SEO", "Kế hoạch SEO"]
 mainKeyword: "SEO cho website mới"

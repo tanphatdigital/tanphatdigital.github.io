@@ -1,7 +1,7 @@
 ---
 title: "Keyword cannibalization (ăn thịt từ khóa): nhận biết, kiểm tra và xử lý"
 description: "Ăn thịt từ khóa là gì, khi nào thật sự là vấn đề, cách phát hiện bằng Search Console, các cách xử lý (gộp, phân hóa, đổi trọng tâm, canonical, liên kết nội bộ) và cách lập kế hoạch nội dung để tránh."
-pubDate: 2027-01-16
+pubDate: 2027-01-11
 category: seo
 tags: ["Keyword cannibalization", "Content SEO", "Cấu trúc nội dung"]
 mainKeyword: "keyword cannibalization"

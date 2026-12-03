@@ -1,7 +1,7 @@
 ---
 title: "Quảng cáo Google Ads cho doanh nghiệp: cấu trúc chiến dịch, đo lường đúng và tối ưu theo khách hàng thật"
 description: "Hướng dẫn Google Ads cho doanh nghiệp vừa và nhỏ: chọn loại chiến dịch, từ khóa, cấu trúc, trang đích, đo chuyển đổi, nhập chuyển đổi từ CRM, ngân sách và cách đánh giá đơn vị chạy quảng cáo."
-pubDate: 2027-01-06
+pubDate: 2027-01-01
 category: seo
 tags: ["Google Ads", "Quảng cáo tìm kiếm", "Marketing"]
 mainKeyword: "quảng cáo Google Ads"

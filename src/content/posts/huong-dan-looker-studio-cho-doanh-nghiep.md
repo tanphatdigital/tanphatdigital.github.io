@@ -1,7 +1,7 @@
 ---
 title: "Hướng dẫn Looker Studio cho doanh nghiệp: tạo dashboard marketing và bán hàng"
 description: "Hướng dẫn Looker Studio từ đầu: kết nối GA4, Search Console, Google Ads, Sheets; dựng dashboard marketing, bán hàng; trường tính toán, chia sẻ, giới hạn và khi nào chuyển giải pháp khác."
-pubDate: 2027-01-12
+pubDate: 2027-01-07
 category: crm-dashboard
 tags: ["Looker Studio", "Dashboard", "Báo cáo marketing"]
 mainKeyword: "hướng dẫn Looker Studio"

@@ -1,7 +1,7 @@
 ---
 title: "Tối ưu title và meta description để tăng tỉ lệ nhấp (CTR) từ Google"
 description: "Cách viết title và meta description hấp dẫn, đúng ý định tìm kiếm: độ dài, cấu trúc, công thức theo loại trang, vì sao Google viết lại title, tìm trang CTR thấp trong Search Console và thử nghiệm."
-pubDate: 2026-12-30
+pubDate: 2026-12-25
 category: seo
 tags: ["Title", "Meta description", "CTR"]
 mainKeyword: "tối ưu title và meta description"

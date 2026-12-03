@@ -1,7 +1,7 @@
 ---
 title: "Audit SEO website: quy trình kiểm tra toàn diện và cách đọc kết quả để ra kế hoạch"
 description: "Hướng dẫn audit SEO website theo 8 phần: đo lường, lập chỉ mục, kỹ thuật, tốc độ, cấu trúc, nội dung, liên kết, địa phương và AI Search, kèm công cụ, mẫu báo cáo và cách xếp ưu tiên."
-pubDate: 2026-12-28
+pubDate: 2026-12-23
 category: seo
 tags: ["Audit SEO", "Technical SEO", "Kiểm tra website"]
 mainKeyword: "audit SEO website"

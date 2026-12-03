@@ -1,7 +1,7 @@
 ---
 title: "CRM cho doanh nghiệp bất động sản: quản lý giỏ hàng, lead và đội sale"
 description: "Thiết kế CRM cho sàn và chủ đầu tư bất động sản: giỏ hàng căn theo trạng thái thời gian thực, giữ chỗ, lead từ quảng cáo, chống tranh khách, hoa hồng nhiều tầng, cổng đại lý và báo cáo."
-pubDate: 2026-12-15
+pubDate: 2026-12-10
 category: crm-dashboard
 tags: ["CRM bất động sản", "Giỏ hàng", "Quản lý sale"]
 mainKeyword: "CRM bất động sản"

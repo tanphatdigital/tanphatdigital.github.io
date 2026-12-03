@@ -1,7 +1,7 @@
 ---
 title: "SEO, AEO, GEO khác nhau thế nào? Doanh nghiệp cần làm gì năm 2027"
 description: "Phân biệt SEO, AEO (tối ưu cho công cụ trả lời) và GEO (tối ưu cho AI tạo sinh): mục tiêu, nền tảng, cách đo, điểm chung, điểm khác, và doanh nghiệp nên phân bổ nguồn lực thế nào."
-pubDate: 2027-01-08
+pubDate: 2027-01-03
 category: geo
 tags: ["AEO", "GEO", "SEO"]
 mainKeyword: "AEO là gì"

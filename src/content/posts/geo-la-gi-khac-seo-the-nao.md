@@ -1,7 +1,7 @@
 ---
 title: "GEO là gì? Khác SEO ở đâu và doanh nghiệp có cần làm riêng không"
 description: "Giải thích GEO (Generative Engine Optimization), AEO, LLMO: AI tìm và chọn nguồn thế nào, giống và khác SEO ra sao, những hiểu lầm phổ biến và doanh nghiệp nên ưu tiên gì năm 2027."
-pubDate: 2026-12-05
+pubDate: 2026-12-03
 category: geo
 tags: ["GEO", "AEO", "SEO"]
 mainKeyword: "GEO là gì"

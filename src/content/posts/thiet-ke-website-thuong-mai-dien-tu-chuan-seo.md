@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website thương mại điện tử chuẩn SEO: cấu trúc danh mục, trang sản phẩm và kỹ thuật"
 description: "Hướng dẫn thiết kế website bán hàng chuẩn SEO: cấu trúc danh mục, bộ lọc không tạo trang rác, trang sản phẩm, schema Product, tốc độ, thanh toán, đồng bộ sàn TMĐT và đo lường doanh thu."
-pubDate: 2026-12-21
+pubDate: 2026-12-16
 category: cong-nghe-web
 tags: ["Thương mại điện tử", "SEO e-commerce", "Website bán hàng"]
 mainKeyword: "thiết kế website thương mại điện tử chuẩn SEO"

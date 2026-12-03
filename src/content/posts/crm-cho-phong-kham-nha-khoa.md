@@ -1,7 +1,7 @@
 ---
 title: "CRM cho phòng khám nha khoa: đặt lịch, nhắc tái khám, kế hoạch điều trị và chăm sóc khách hàng"
 description: "Thiết kế CRM cho phòng khám nha khoa, thẩm mỹ: lead từ quảng cáo, đặt lịch, nhắc hẹn qua Zalo, kế hoạch điều trị nhiều buổi, thanh toán theo đợt, nhắc tái khám và bảo mật dữ liệu sức khỏe."
-pubDate: 2026-12-28
+pubDate: 2026-12-23
 category: crm-dashboard
 tags: ["CRM nha khoa", "Phòng khám", "Quản lý khách hàng"]
 mainKeyword: "CRM cho phòng khám nha khoa"

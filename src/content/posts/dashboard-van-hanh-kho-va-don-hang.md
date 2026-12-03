@@ -1,7 +1,7 @@
 ---
 title: "Dashboard vận hành kho và đơn hàng: theo dõi xử lý đơn, tồn kho và giao hàng theo thời gian thực"
 description: "Thiết kế dashboard vận hành cho kho và bộ phận xử lý đơn: chỉ số đơn hàng, SLA, đơn trễ, tồn kho, hàng sắp hết, hiệu suất đóng gói, giao vận, hoàn hàng và màn hình cho từng vai trò."
-pubDate: 2026-12-22
+pubDate: 2026-12-17
 category: crm-dashboard
 tags: ["Dashboard vận hành", "Quản lý kho", "Đơn hàng"]
 mainKeyword: "dashboard vận hành kho"

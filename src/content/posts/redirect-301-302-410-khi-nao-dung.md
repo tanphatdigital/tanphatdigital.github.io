@@ -1,7 +1,7 @@
 ---
 title: "Redirect 301, 302, 307, 308, 410: khi nào dùng loại nào cho SEO"
 description: "Phân biệt chuyển hướng 301, 302, 307, 308 và mã 404, 410; khi nào dùng loại nào, cách cấu hình trên WordPress, Nginx, Apache, Next.js, lỗi chuỗi và vòng lặp chuyển hướng, cách kiểm tra."
-pubDate: 2027-01-15
+pubDate: 2027-01-10
 category: seo
 tags: ["Redirect", "301", "SEO kỹ thuật"]
 mainKeyword: "redirect 301"

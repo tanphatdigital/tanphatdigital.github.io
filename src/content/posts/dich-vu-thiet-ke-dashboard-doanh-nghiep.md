@@ -2,7 +2,7 @@
 title: "Dịch vụ thiết kế Dashboard doanh nghiệp: từ dữ liệu rời rạc đến màn hình điều hành"
 seoTitle: "Dịch vụ thiết kế Dashboard doanh nghiệp: phạm vi, quy trình, chi phí"
 description: "Hướng dẫn đầy đủ về dịch vụ thiết kế dashboard doanh nghiệp: các loại dashboard, KPI, kiến trúc dữ liệu, công cụ BI hay may đo, quy trình, chi phí và cách tránh dashboard không ai xem."
-pubDate: 2026-12-04
+pubDate: 2026-12-03
 category: crm-dashboard
 tags: ["Thiết kế Dashboard", "Dashboard doanh nghiệp", "Báo cáo quản trị"]
 mainKeyword: "dịch vụ thiết kế dashboard doanh nghiệp"

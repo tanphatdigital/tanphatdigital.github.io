@@ -1,7 +1,7 @@
 ---
 title: "Digital PR cho doanh nghiệp nhỏ: xây uy tín, được báo chí và AI nhắc đến"
 description: "Digital PR là gì, khác mua backlink thế nào; 8 cách doanh nghiệp vừa và nhỏ được báo chí, website ngành nhắc đến: dữ liệu nguyên bản, chuyên gia, câu chuyện, hiệp hội, sự kiện; cách đo và lưu ý."
-pubDate: 2027-01-20
+pubDate: 2027-01-15
 category: seo
 tags: ["Digital PR", "Xây dựng uy tín", "Backlink"]
 mainKeyword: "digital PR"

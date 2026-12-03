@@ -1,7 +1,7 @@
 ---
 title: "GEO cho thương mại điện tử: để AI gợi ý sản phẩm và cửa hàng của bạn"
 description: "Cách website bán hàng xuất hiện khi khách hỏi AI 'nên mua loại nào': dữ liệu sản phẩm đầy đủ, Merchant Center, schema Product, hướng dẫn mua hàng, so sánh, đánh giá thật và cách đo lường."
-pubDate: 2026-12-29
+pubDate: 2026-12-24
 category: geo
 tags: ["GEO thương mại điện tử", "AI Search", "Website bán hàng"]
 mainKeyword: "GEO cho thương mại điện tử"

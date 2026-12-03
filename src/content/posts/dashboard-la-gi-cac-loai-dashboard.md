@@ -1,7 +1,7 @@
 ---
 title: "Dashboard là gì? Các loại dashboard doanh nghiệp và cách chọn đúng loại"
 description: "Dashboard là gì, khác báo cáo thế nào, 4 loại dashboard theo mục đích và 8 loại theo phòng ban, công cụ, ví dụ chỉ số, cách bắt đầu và sai lầm khi doanh nghiệp làm dashboard đầu tiên."
-pubDate: 2027-01-08
+pubDate: 2027-01-03
 category: crm-dashboard
 tags: ["Dashboard là gì", "Báo cáo quản trị", "KPI"]
 mainKeyword: "dashboard là gì"

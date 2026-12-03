@@ -1,7 +1,7 @@
 ---
 title: "Dashboard điều hành cho giám đốc: 12 chỉ số nên có và cách đọc trong 5 phút"
 description: "Thiết kế dashboard điều hành cho chủ doanh nghiệp SME: chỉ số dẫn dắt và kết quả, 12 KPI gợi ý theo nhóm, chỉ số theo ngành, bố cục một màn hình, cảnh báo và thói quen đọc dashboard hằng tuần."
-pubDate: 2026-12-06
+pubDate: 2026-12-03
 category: crm-dashboard
 tags: ["Dashboard điều hành", "KPI", "Thiết kế Dashboard"]
 mainKeyword: "dashboard điều hành"

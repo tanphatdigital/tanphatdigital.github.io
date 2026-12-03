@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website nhà hàng, quán cà phê: thực đơn, đặt bàn, Google Maps và những điều thật sự cần"
 description: "Hướng dẫn thiết kế website nhà hàng, quán cà phê: trang cần có, thực đơn dạng HTML, đặt bàn, đặt món, ảnh, đa ngôn ngữ cho khách du lịch, Google Maps, schema Restaurant, tốc độ và chi phí."
-pubDate: 2026-12-29
+pubDate: 2026-12-24
 category: cong-nghe-web
 tags: ["Website nhà hàng", "F&B", "Đặt bàn online"]
 mainKeyword: "thiết kế website nhà hàng"

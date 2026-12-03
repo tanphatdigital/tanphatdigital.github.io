@@ -1,7 +1,7 @@
 ---
 title: "Tự làm SEO hay thuê ngoài: so sánh chi phí, năng lực và mô hình kết hợp"
 description: "Doanh nghiệp nên tự làm SEO, tuyển nhân sự SEO nội bộ, thuê agency hay kết hợp? So sánh chi phí, năng lực cần có, rủi ro từng mô hình, cách chia việc và tiêu chí quyết định theo quy mô."
-pubDate: 2027-01-14
+pubDate: 2027-01-09
 category: seo
 tags: ["SEO in-house", "Thuê SEO", "Quản trị SEO"]
 mainKeyword: "tự làm SEO hay thuê ngoài"

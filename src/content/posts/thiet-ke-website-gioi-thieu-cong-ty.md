@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế website giới thiệu công ty: cấu trúc trang, nội dung và chuẩn SEO"
 description: "Website giới thiệu công ty cần những trang nào, nội dung từng trang, cách làm trang dịch vụ, dự án, giới thiệu để vừa tạo niềm tin vừa được Google và AI hiểu đúng; kèm sitemap mẫu và lỗi thường gặp."
-pubDate: 2027-01-13
+pubDate: 2027-01-08
 category: cong-nghe-web
 tags: ["Website giới thiệu công ty", "Website doanh nghiệp", "Sitemap"]
 mainKeyword: "thiết kế website giới thiệu công ty"

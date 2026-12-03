@@ -1,7 +1,7 @@
 ---
 title: "Tối ưu để doanh nghiệp xuất hiện trên ChatGPT, Perplexity, Gemini, Copilot"
 description: "Mỗi trợ lý AI tìm nguồn khác nhau. Cách để doanh nghiệp được ChatGPT, Perplexity, Gemini, Copilot nhắc đến: quyền truy cập bot, chỉ mục nguồn, nội dung, nguồn bên thứ ba và cách đo."
-pubDate: 2027-01-10
+pubDate: 2027-01-05
 category: geo
 tags: ["ChatGPT", "Perplexity", "GEO"]
 mainKeyword: "tối ưu hiển thị trên ChatGPT"

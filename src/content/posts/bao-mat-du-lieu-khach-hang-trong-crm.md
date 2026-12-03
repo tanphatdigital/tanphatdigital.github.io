@@ -1,7 +1,7 @@
 ---
 title: "Bảo mật dữ liệu khách hàng trong CRM: phân quyền, nhật ký, mã hóa và tuân thủ Luật BVDLCN"
 description: "Các lớp bảo mật cần có trong CRM: phân quyền theo vai trò và phạm vi, xác thực hai lớp, nhật ký, hạn chế xuất dữ liệu, mã hóa, sao lưu, nhân viên nghỉ việc và yêu cầu của Luật BVDLCN."
-pubDate: 2026-12-22
+pubDate: 2026-12-17
 category: crm-dashboard
 tags: ["Bảo mật CRM", "Dữ liệu cá nhân", "Luật BVDLCN"]
 mainKeyword: "bảo mật dữ liệu khách hàng"

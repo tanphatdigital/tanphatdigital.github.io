@@ -1,7 +1,7 @@
 ---
 title: "Chatbot AI cho website doanh nghiệp: trả lời khách 24/7 mà không nói sai"
 description: "Hướng dẫn triển khai chatbot AI trên website, Zalo OA: chatbot theo kịch bản và AI, cơ sở tri thức RAG, giới hạn phạm vi, chuyển người thật, thu lead vào CRM, bảo mật, đo lường và chi phí."
-pubDate: 2027-01-04
+pubDate: 2026-12-30
 category: cong-nghe-web
 tags: ["Chatbot AI", "RAG", "Chăm sóc khách hàng"]
 mainKeyword: "chatbot AI cho website"

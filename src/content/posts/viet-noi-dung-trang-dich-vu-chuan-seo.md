@@ -1,7 +1,7 @@
 ---
 title: "Cách viết nội dung trang dịch vụ chuẩn SEO để vừa lên top vừa ra khách"
 description: "Hướng dẫn viết từng khối nội dung trang dịch vụ: thu thập nguyên liệu, title, H1, mở đầu, vấn đề, hạng mục, quy trình, bảng giá, bằng chứng, FAQ, lời kêu gọi, kèm mẫu dàn ý và ví dụ viết lại."
-pubDate: 2026-12-14
+pubDate: 2026-12-09
 category: seo
 tags: ["Content SEO", "Trang dịch vụ", "Copywriting"]
 mainKeyword: "viết nội dung trang dịch vụ"
