@@ -190,6 +190,29 @@ Với lượng truy cập đủ lớn, thử nghiệm A/B các thay đổi quan 
 | Đánh giá chung chung không tên | Đánh giá thật có tên, công ty, liên kết Google |
 | Chữ xám nhạt trên nền trắng | Tăng tương phản |
 
+## UX writing: chữ trên giao diện cũng là thiết kế
+
+Nhiều vấn đề chuyển đổi nằm ở câu chữ chứ không ở bố cục:
+
+- **Tiêu đề nói lợi ích**, không nói khẩu hiệu. "Website nhận lead về điện thoại trong 1 phút" rõ hơn "Giải pháp số toàn diện".
+- **Nhãn nút mô tả kết quả.**
+- **Thông báo lỗi hướng dẫn cách sửa:** "Số điện thoại cần 10 chữ số" thay vì "Dữ liệu không hợp lệ".
+- **Trạng thái trống có hướng dẫn:** trang tìm kiếm không có kết quả gợi ý từ khóa khác hoặc liên hệ tư vấn.
+- **Ngôn ngữ của khách hàng**, tránh thuật ngữ nội bộ.
+- **Nhất quán:** cùng một khái niệm dùng cùng một từ trên toàn website.
+
+## UI/UX cho phần mềm nội bộ
+
+Với CRM, dashboard, phần mềm quản lý, "chuyển đổi" là nhân viên hoàn thành công việc nhanh và đúng. Nguyên tắc tương tự nhưng trọng tâm khác:
+
+- Giảm số lần bấm cho thao tác lặp lại hằng ngày.
+- Phím tắt, thao tác hàng loạt cho người dùng thường xuyên.
+- Tìm kiếm nhanh mọi nơi.
+- Giá trị mặc định thông minh, tự điền.
+- Hiển thị thông tin cần cho quyết định ngay trên màn hình, không bắt mở nhiều tab.
+
+Phần mềm nội bộ khó dùng là lý do hàng đầu khiến nhân viên quay lại Excel. Xem [phần mềm quản lý nội bộ dạng web app](/bai-viet/phan-mem-quan-ly-noi-bo-web-app/).
+
 ## Lỗi thường gặp
 
 1. Thiết kế theo sở thích của lãnh đạo thay vì nhu cầu người dùng.

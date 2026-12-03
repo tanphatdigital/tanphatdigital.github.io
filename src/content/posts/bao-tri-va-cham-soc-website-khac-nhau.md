@@ -135,6 +135,41 @@ Danh sách chi tiết: [checklist bảo trì website hằng tháng](/bai-viet/ch
 - Website gần như không mang lại lead.
 - Đối thủ liên tục có nội dung mới, bạn thì không.
 
+## Bảo trì cho từng nền tảng
+
+### WordPress
+
+Rủi ro lớn nhất đến từ plugin và theme. Bảo trì tập trung vào cập nhật đều đặn (thử trên bản staging với website quan trọng), gỡ plugin không còn được phát triển, quét mã độc, kiểm tra tài khoản quản trị. Website WordPress bị bỏ không cập nhật vài tháng là mục tiêu phổ biến của các đợt tấn công tự động.
+
+### Next.js, Astro và website tự xây
+
+Ít bề mặt tấn công hơn ở phía giao diện, nhưng vẫn cần cập nhật thư viện (gói npm có lỗ hổng được công bố thường xuyên), framework, phiên bản Node.js. Nếu có CMS headless như Strapi đi kèm, CMS cũng cần bảo trì như một ứng dụng riêng. Xem [headless CMS Strapi là gì](/bai-viet/headless-cms-strapi-la-gi/).
+
+### Website kèm ứng dụng (CRM, cổng khách hàng)
+
+Ngoài website, cần bảo trì cơ sở dữ liệu, API, tích hợp với bên thứ ba (Zalo OA, tổng đài, kế toán) vì các bên này thay đổi API theo thời gian. Giám sát lỗi đồng bộ và hiệu năng truy vấn khi dữ liệu tăng.
+
+## Báo cáo hằng tháng nên có gì
+
+Một báo cáo bảo trì và chăm sóc tốt giúp doanh nghiệp biết tiền đang trả cho việc gì:
+
+**Phần bảo trì:**
+
+- Danh sách cập nhật đã thực hiện (lõi, plugin, thư viện).
+- Uptime trong tháng, các lần gián đoạn và nguyên nhân.
+- Trạng thái sao lưu, lần thử khôi phục gần nhất.
+- Kết quả quét bảo mật.
+- Core Web Vitals và thay đổi so với tháng trước.
+- Sự cố đã xử lý.
+
+**Phần chăm sóc:**
+
+- Bài viết, nội dung đã đăng, cập nhật.
+- Lượt truy cập tự nhiên, trang hiệu quả nhất.
+- Lead từ website.
+- Truy vấn mới xuất hiện trong Search Console.
+- Kế hoạch tháng sau.
+
 ## Doanh nghiệp cần gói nào
 
 | Tình huống | Gợi ý |
