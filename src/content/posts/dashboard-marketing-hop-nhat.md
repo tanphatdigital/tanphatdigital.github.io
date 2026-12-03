@@ -207,6 +207,14 @@ Dữ liệu từ mọi nguồn được kéo về kho dữ liệu theo lịch, c
 5. Đối chiếu với số liệu của từng nền tảng và kế toán trong 1–2 tháng.
 6. Đưa vào cuộc họp marketing hằng tuần.
 
+## Tóm tắt những điểm chính
+
+1. CRM là nơi nối chi phí quảng cáo với khách hàng thật; không có CRM, dashboard chỉ dừng ở số liệu của nền tảng.
+2. Quy ước UTM thống nhất là nền móng, viết thành tài liệu và dùng chữ thường.
+3. So sánh kênh bằng chi phí trên mỗi khách hàng, không phải chi phí trên mỗi lead.
+4. Không cộng chuyển đổi từ các nền tảng quảng cáo; mỗi nền tảng tự ghi nhận về mình.
+5. Gửi dữ liệu khách hàng thật ngược về nền tảng quảng cáo để tối ưu theo chất lượng.
+
 ## Làm cùng Tấn Phát Digital
 
 [Tấn Phát Digital](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) xây dashboard marketing nối chi phí quảng cáo với lead và doanh thu thật trong CRM, bắt đầu từ quy ước UTM và từ điển chỉ số. Xem tổng quan [dịch vụ thiết kế Dashboard doanh nghiệp](/bai-viet/dich-vu-thiet-ke-dashboard-doanh-nghiep/) và [dashboard bán hàng theo thời gian thực](/bai-viet/dashboard-ban-hang-thoi-gian-thuc/).

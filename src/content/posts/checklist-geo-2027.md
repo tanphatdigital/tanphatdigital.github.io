@@ -171,6 +171,14 @@ Kế hoạch 30 ngày đầu: mở bot đúng chính sách, thống nhất thôn
 - Không đảm bảo vị trí trong câu trả lời AI. Không ai đảm bảo được điều đó.
 - Không cố định. Các nền tảng AI thay đổi nhanh, checklist cần cập nhật theo tài liệu chính thức mới.
 
+## Tóm tắt những điểm chính
+
+1. Sửa nhóm truy cập và lập chỉ mục trước tiên, vì một lỗi chặn bot có thể vô hiệu mọi công sức khác.
+2. Thực thể thương hiệu nhất quán là việc chi phí thấp nhưng tác động rộng.
+3. Thiết lập đo lường và số liệu nền sớm, trước khi thay đổi nội dung.
+4. Nội dung có thông tin nguyên bản và trả lời trực tiếp là thứ AI trích dẫn.
+5. Không checklist nào đảm bảo vị trí trong câu trả lời AI; hãy đánh giá lại mỗi 6 tháng.
+
 ## Làm cùng Tấn Phát Digital
 
 Checklist này là phần đánh giá ban đầu trong [dịch vụ GEO tổng thể](/bai-viet/dich-vu-geo-tong-the-2027/) của Tấn Phát Digital. Nếu bạn muốn chúng tôi kiểm tra và lập kế hoạch ưu tiên cho website của mình, xem [dịch vụ GEO](https://tanphatdigital.com/vi/services/dich-vu-geo) hoặc liên hệ qua [trang liên hệ](https://tanphatdigital.com/vi/contact). Xem thêm [llms.txt có cần thiết không](/bai-viet/llms-txt-co-can-thiet-khong/) trước khi đầu tư vào các hạng mục phụ.

@@ -183,6 +183,14 @@ Vì vậy những việc trong bài này, đặc biệt là **thuộc tính đ�
 | Hằng tuần | Bài đăng, phản hồi đánh giá, ảnh mới |
 | Hằng tháng | Xem hiệu suất, điều chỉnh dịch vụ, mô tả |
 
+## Tóm tắt những điểm chính
+
+1. Danh mục chính đúng là yếu tố quan trọng hàng đầu của hồ sơ doanh nghiệp.
+2. Điền đầy đủ giờ mở cửa, thuộc tính, dịch vụ, sản phẩm, ảnh thật và cập nhật định kỳ.
+3. Xin đánh giá thật, đều đặn và trả lời mọi đánh giá.
+4. Không nhồi từ khóa vào tên doanh nghiệp, vi phạm hướng dẫn và có thể bị đình chỉ hồ sơ.
+5. Website, schema và hồ sơ doanh nghiệp phải khớp thông tin với nhau.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ SEO Google Maps của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-google-maps) tối ưu toàn bộ Google Business Profile, xây chiến lược đánh giá tự nhiên, đồng bộ NAP trên các nền tảng, kết hợp Local SEO cho website và báo cáo hằng tháng. Với doanh nghiệp cần cả website, xem [thiết kế website cho doanh nghiệp dịch vụ](/bai-viet/thiet-ke-website-chuan-seo-cho-doanh-nghiep-dich-vu/). Liên hệ Hotline/Zalo 0374 225 294 để trao đổi.

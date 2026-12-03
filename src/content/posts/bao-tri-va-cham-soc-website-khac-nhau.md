@@ -228,6 +228,14 @@ Phân biệt rõ **sửa lỗi** (thuộc bảo trì) và **yêu cầu thay đ�
 5. Tài khoản quản trị, tên miền nằm trong tay đơn vị bảo trì, doanh nghiệp không có.
 6. Không có báo cáo, không biết đơn vị đã làm gì.
 
+## Tóm tắt những điểm chính
+
+1. Bảo trì giữ website an toàn, ổn định; chăm sóc giúp website có nội dung mới và tăng trưởng. Hai việc khác nhau, cần người làm khác nhau.
+2. Bảo trì là mức tối thiểu cho mọi website, kể cả website mới làm hoặc ít người truy cập.
+3. Chăm sóc chỉ đáng đầu tư khi website đóng vai trò thu hút khách hàng, và cần đo bằng lead, không chỉ số bài đăng.
+4. Hợp đồng cần ghi rõ phạm vi, thời gian phản hồi theo mức sự cố, chính sách sao lưu và việc ngoài phạm vi.
+5. Tên miền, hosting, tài khoản quản trị và bản sao lưu luôn phải nằm trong tay doanh nghiệp.
+
 ## Làm cùng Tấn Phát Digital
 
 Tấn Phát Digital tách rõ hai dịch vụ: [bảo trì website](https://tanphatdigital.com/vi/services/dich-vu-bao-tri-website-tai-ho-chi-minh) cho phần kỹ thuật (cập nhật, sao lưu, giám sát, xử lý sự cố) và [chăm sóc website](https://tanphatdigital.com/vi/services/dich-vu-cham-soc-website) cho phần nội dung và tăng trưởng, kèm báo cáo hằng tháng. Doanh nghiệp có thể chọn một hoặc kết hợp. Với mục tiêu tăng khách từ Google, xem thêm [dịch vụ SEO tổng thể](/bai-viet/dich-vu-seo-tong-the-gom-nhung-gi/) và [chọn hosting, VPS cho website](/bai-viet/chon-hosting-vps-cho-website-doanh-nghiep/).

@@ -217,6 +217,14 @@ Không có file Excel nào phải gửi qua lại trong ngày, và không có c�
 5. Báo giá theo mẫu nào, ai duyệt chiết khấu?
 6. Dữ liệu hiện tại nằm ở đâu, chất lượng thế nào?
 
+## Tóm tắt những điểm chính
+
+1. Giỏ hàng với trạng thái căn theo thời gian thực và chặn bán trùng là lý do chính để làm CRM riêng cho bất động sản.
+2. Quy tắc sở hữu khách phải được ban giám đốc chốt trước khi lập trình.
+3. Đo chi phí trên mỗi giao dịch theo chiến dịch, không dừng ở chi phí trên mỗi lead.
+4. Hoa hồng nhiều tầng nên tính tự động, hiển thị tạm tính cho sale theo thời gian thực.
+5. Triển khai theo giai đoạn, chạy thử với dự án nhỏ trước đợt mở bán lớn.
+
 ## Làm cùng Tấn Phát Digital
 
 [Tấn Phát Digital xây CRM may đo](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) theo đúng quy trình bán hàng của doanh nghiệp, bắt đầu từ buổi khảo sát để chốt các quy tắc nghiệp vụ ở trên. Với dự án bất động sản, chúng tôi cũng làm [landing page dự án chuyển đổi cao](/bai-viet/thiet-ke-landing-page-chuyen-doi-cao/) có tracking kết nối thẳng vào CRM. Xem tổng quan [dịch vụ thiết kế CRM doanh nghiệp](/bai-viet/dich-vu-thiet-ke-crm-doanh-nghiep/) và [các module cần có trong CRM](/bai-viet/cac-module-can-co-trong-crm/).

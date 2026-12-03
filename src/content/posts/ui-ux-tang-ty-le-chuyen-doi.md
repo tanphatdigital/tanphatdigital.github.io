@@ -222,6 +222,14 @@ Phần mềm nội bộ khó dùng là lý do hàng đầu khiến nhân viên q
 5. Không có dữ liệu trước và sau, không biết thay đổi có hiệu quả.
 6. Thiết kế lại toàn bộ mỗi vài năm thay vì cải tiến liên tục.
 
+## Tóm tắt những điểm chính
+
+1. Hiểu khách cần biết gì để quyết định trước khi vẽ giao diện.
+2. Một nút hành động chính nổi bật trên mỗi màn hình, ghi rõ kết quả.
+3. Tín hiệu tin cậy đặt gần điểm quyết định.
+4. Kiểm thử với năm người dùng thật phát hiện phần lớn vấn đề lớn.
+5. Cải tiến liên tục dựa trên dữ liệu thay vì thiết kế lại toàn bộ mỗi vài năm.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ UI/UX Design của Tấn Phát Digital](https://tanphatdigital.com/vi/services/ui-ux-design) bắt đầu từ nghiên cứu người dùng và dữ liệu hiện có, thiết kế wireframe và giao diện duyệt bản di động trước, kiểm thử với người dùng thật và bàn giao hệ thống thiết kế cho đội phát triển. UI/UX là một phần trong mọi dự án [thiết kế website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/) và [CRM, dashboard](/bai-viet/nguyen-tac-thiet-ke-dashboard-de-doc/) của chúng tôi. Xem thêm [cách viết nội dung trang dịch vụ](/bai-viet/viet-noi-dung-trang-dich-vu-chuan-seo/).

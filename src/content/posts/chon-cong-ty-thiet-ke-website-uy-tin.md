@@ -214,6 +214,14 @@ Hỏi đơn vị đã làm dự án nào trong ngành của bạn và họ xử 
 - Kiểm tra trên điện thoại thật trước khi nghiệm thu.
 - Nhận đủ tài khoản và tài liệu bàn giao.
 
+## Tóm tắt những điểm chính
+
+1. Chuẩn bị bản tóm tắt nhu cầu để các đơn vị báo giá trên cùng một cơ sở.
+2. Xem dự án đang chạy trên điện thoại và đo tốc độ, đừng chỉ xem ảnh chụp.
+3. Yêu cầu liệt kê cụ thể hạng mục "chuẩn SEO", không chấp nhận câu trả lời chung chung.
+4. Quyền sở hữu tên miền, hosting, mã nguồn, tài khoản là tiêu chí không thể thương lượng.
+5. So sánh tổng chi phí năm đầu và chi phí duy trì, không chỉ giá xây dựng.
+
 ## Về Tấn Phát Digital
 
 Tấn Phát Digital là agency thiết kế website, SEO và phát triển phần mềm tại TP.HCM. Chúng tôi khuyến khích khách hàng dùng chính danh sách câu hỏi trên khi làm việc với chúng tôi: xem dự án đang chạy, hỏi rõ hạng mục SEO, kiểm tra quyền sở hữu. Tên miền, hosting, mã nguồn và tài khoản luôn đứng tên khách hàng. Xem [dịch vụ thiết kế website](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh), hoặc liên hệ qua [trang liên hệ](https://tanphatdigital.com/vi/contact) để nhận tư vấn và báo giá chi tiết.

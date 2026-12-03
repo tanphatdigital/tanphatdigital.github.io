@@ -212,6 +212,14 @@ Mỗi quý:
 
 Website kiến thức này được tổ chức theo đúng mô hình pillar – cluster: bốn chuyên mục (Công nghệ web, SEO, CRM & Dashboard, GEO & AI Search), mỗi chuyên mục có một hoặc hai bài pillar gắn với dịch vụ của Tấn Phát Digital, và các bài cluster liên kết qua lại, dẫn về pillar và về trang dịch vụ tương ứng. Ví dụ cụm GEO có pillar [dịch vụ GEO tổng thể](/bai-viet/dich-vu-geo-tong-the-2027/) cùng các cluster về [thực thể thương hiệu](/bai-viet/thuc-the-thuong-hieu-cho-ai-search/), [llms.txt](/bai-viet/llms-txt-co-can-thiet-khong/), [đo lường](/bai-viet/do-luong-hieu-qua-geo/).
 
+## Tóm tắt những điểm chính
+
+1. Chọn chủ đề pillar gắn với dịch vụ mang doanh thu, không chọn chủ đề chỉ có traffic.
+2. Bản đồ cụm đảm bảo mỗi bài có một ý định riêng, tránh các bài cạnh tranh lẫn nhau.
+3. Liên kết nội bộ theo ngữ cảnh giữa pillar, cluster và trang dịch vụ là xương sống của mô hình.
+4. Xuất bản đều đặn, chất lượng từng bài quan trọng hơn số lượng.
+5. Đo hiệu quả theo cụm và bảo trì cụm mỗi quý.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ viết content SEO của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-viet-content-seo) bắt đầu bằng bản đồ cụm chủ đề gắn với dịch vụ của doanh nghiệp, rồi viết pillar và cluster từ thông tin thật do đội ngũ của bạn cung cấp. Với chiến lược SEO dài hạn, xem [dịch vụ SEO tổng thể](/bai-viet/dich-vu-seo-tong-the-gom-nhung-gi/) và [cách viết nội dung trang dịch vụ chuẩn SEO](/bai-viet/viet-noi-dung-trang-dich-vu-chuan-seo/).

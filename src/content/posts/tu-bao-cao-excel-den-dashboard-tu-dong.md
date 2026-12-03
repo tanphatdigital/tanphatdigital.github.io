@@ -185,6 +185,14 @@ Khi đó, xem [CRM may đo hay CRM có sẵn](/bai-viet/crm-may-do-hay-crm-co-sa
 4. **Không định nghĩa chỉ số.** "Doanh thu" mỗi phòng ban hiểu một kiểu.
 5. **Bỏ qua bảo mật:** file dữ liệu khách hàng chia sẻ link công khai.
 
+## Tóm tắt những điểm chính
+
+1. Chuẩn hóa mẫu dữ liệu trước khi nghĩ đến công cụ hiển thị.
+2. Thống nhất định nghĩa chỉ số với kế toán và các phòng ban.
+3. Tự động hóa dần từng nguồn, bắt đầu với báo cáo tốn thời gian nhất.
+4. Đối chiếu số liệu dashboard với báo cáo cũ vài kỳ trước khi ngừng làm thủ công.
+5. Excel vẫn có chỗ đứng cho phân tích linh hoạt; dashboard thay thế phần báo cáo lặp lại.
+
 ## Làm cùng Tấn Phát Digital
 
 Tấn Phát Digital có dịch vụ tối ưu và quản lý dữ liệu Excel (tinh gọn file, hợp nhất dữ liệu, báo cáo quản trị, dashboard) làm theo đúng quy trình riêng của từng doanh nghiệp, và có thể nâng cấp lên [dashboard may đo hoặc CRM](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) khi cần. Lộ trình 4 bước trong bài có thể triển khai từng phần, theo ngân sách và mức độ sẵn sàng của doanh nghiệp. Xem thêm tổng quan [dịch vụ thiết kế dashboard doanh nghiệp](/bai-viet/dich-vu-thiet-ke-dashboard-doanh-nghiep/), hoặc liên hệ Hotline/Zalo 0374 225 294.

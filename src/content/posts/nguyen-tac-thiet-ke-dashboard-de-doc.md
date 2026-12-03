@@ -211,6 +211,14 @@ Dashboard đẹp với dữ liệu mẫu thường gặp sự cố khi chạy th
 
 Thiết kế đẹp không cứu được dữ liệu sai. Trước khi thiết kế, cần [kiến trúc dữ liệu cho dashboard](/bai-viet/kien-truc-du-lieu-cho-dashboard/) rõ ràng và từ điển chỉ số thống nhất. Nếu dữ liệu đang nằm trong nhiều file Excel, xem [từ báo cáo Excel đến dashboard tự động](/bai-viet/tu-bao-cao-excel-den-dashboard-tu-dong/).
 
+## Tóm tắt những điểm chính
+
+1. Mỗi màn hình trả lời một câu hỏi rõ ràng của một vai trò cụ thể.
+2. Con số chính luôn đi kèm so sánh: mục tiêu, kỳ trước hoặc cùng kỳ.
+3. Biểu đồ cột và đường giải quyết phần lớn nhu cầu; tránh 3D, tròn nhiều phần.
+4. Màu trung tính làm mặc định, màu nhấn chỉ cho điều cần chú ý.
+5. Kiểm tra 5 giây với người dùng thật và kiểm tra bằng dữ liệu thật trước khi bàn giao.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ thiết kế Dashboard của Tấn Phát Digital](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) bắt đầu từ câu hỏi của từng vai trò, thiết kế bằng dữ liệu thật của doanh nghiệp và kiểm tra 5 giây với người dùng thật trước khi lập trình. Xem tổng quan [dịch vụ thiết kế Dashboard doanh nghiệp](/bai-viet/dich-vu-thiet-ke-dashboard-doanh-nghiep/) và [dashboard may đo hay công cụ BI](/bai-viet/dashboard-may-do-hay-power-bi-looker-studio/).

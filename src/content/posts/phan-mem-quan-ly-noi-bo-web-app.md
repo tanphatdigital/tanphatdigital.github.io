@@ -191,6 +191,14 @@ Phiên bản đầu của web app tập trung vào **luồng đơn hàng**:
 
 Sau khi luồng đơn hàng ổn định, giai đoạn tiếp theo thêm định mức vật tư, báo giá tự động và cổng khách hàng tra cứu tiến độ.
 
+## Tóm tắt những điểm chính
+
+1. Nếu phần mềm có sẵn đáp ứng phần lớn nhu cầu mà không buộc đổi quy trình cốt lõi, hãy dùng nó.
+2. Làm riêng khi quy trình đặc thù là lợi thế cạnh tranh hoặc chi phí làm song song bằng Excel đã quá lớn.
+3. Bắt đầu với một quy trình đau nhất, đưa vào dùng sớm rồi mở rộng.
+4. Phân quyền, nhật ký, sao lưu là phần nền tảng không thể thiếu.
+5. Chọn công nghệ phổ biến và nhận đủ mã nguồn, tài liệu để không bị phụ thuộc một đơn vị.
+
 ## Làm cùng Tấn Phát Digital
 
 [Gói giải pháp doanh nghiệp của Tấn Phát Digital](https://tanphatdigital.com/vi/services/goi-giai-phap-doanh-nghiep) xây phần mềm quản lý nội bộ dạng web app theo quy trình thực tế, với Next.js, NestJS hoặc Strapi, PostgreSQL, triển khai theo giai đoạn và bàn giao đầy đủ mã nguồn. Với nhu cầu tập trung vào bán hàng và chăm sóc khách hàng, xem [dịch vụ thiết kế CRM & Dashboard](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) và [các module cần có trong CRM](/bai-viet/cac-module-can-co-trong-crm/). Với dữ liệu đang nằm trong Excel, có thể bắt đầu bằng [dashboard tự động từ báo cáo Excel](/bai-viet/tu-bao-cao-excel-den-dashboard-tu-dong/).

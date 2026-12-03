@@ -186,6 +186,14 @@ Kết hợp với nguồn truy cập (tìm kiếm tự nhiên, quảng cáo, m�
 - [ ] Theo dõi sự kiện chuyển đổi.
 - [ ] Đạt [15 tiêu chí website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/).
 
+## Tóm tắt những điểm chính
+
+1. Mỗi dịch vụ chính cần một trang riêng có nội dung đầy đủ, không gom chung một trang.
+2. Trang dịch vụ trả lời được dịch vụ gì, cho ai, quy trình, chi phí, bằng chứng.
+3. Bài viết kiến thức liên kết về trang dịch vụ để nội dung tạo ra doanh thu.
+4. Tín hiệu tin cậy và thông tin liên hệ rõ ràng quyết định khách có gọi hay không.
+5. Đo bằng lead từ tìm kiếm tự nhiên, không chỉ lượt truy cập.
+
 ## Làm cùng Tấn Phát Digital
 
 Tấn Phát Digital đã thiết kế website cho nhiều doanh nghiệp dịch vụ: sửa chữa, y tế, giáo dục, tư vấn, xây dựng. Nếu bạn đang chuẩn bị làm website, [dịch vụ thiết kế website của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh) xây theo đúng cấu trúc trên, bắt đầu từ [nghiên cứu từ khóa](/bai-viet/nghien-cuu-tu-khoa-truoc-khi-thiet-ke-website/) để xác định trang nào cần có. Liên hệ Hotline/Zalo 0374 225 294 để trao đổi.

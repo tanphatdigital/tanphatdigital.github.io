@@ -215,6 +215,14 @@ Nên đặt **noindex** cho các landing page này để tránh cạnh tranh v�
 6. Không tracking được lead đến từ quảng cáo nào.
 7. Kết luận thử nghiệm A/B khi mới có vài chục chuyển đổi.
 
+## Tóm tắt những điểm chính
+
+1. Một trang, một mục tiêu, thông điệp khớp với quảng cáo.
+2. Form ngắn nhất có thể; chỉ thêm trường sàng lọc khi lead rác là vấn đề lớn.
+3. Tốc độ trên di động và trong trình duyệt nhúng của ứng dụng là bắt buộc.
+4. Gửi lead vào CRM kèm nguồn chiến dịch và đóng vòng phản hồi về nền tảng quảng cáo.
+5. Thử nghiệm A/B một thay đổi lớn mỗi lần, đo đến lead đạt chuẩn.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ thiết kế landing page của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-landing-page) làm landing page nhanh trên di động, có tracking đầy đủ và gửi lead thẳng vào CRM hoặc Google Sheets kèm nguồn chiến dịch. Với doanh nghiệp đang chạy quảng cáo, chúng tôi có thể kết hợp [dashboard marketing](/bai-viet/dashboard-marketing-hop-nhat/) để đo chi phí trên mỗi khách hàng thật. Xem thêm [UI/UX tăng tỉ lệ chuyển đổi](/bai-viet/ui-ux-tang-ty-le-chuyen-doi/).

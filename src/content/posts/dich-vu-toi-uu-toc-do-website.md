@@ -216,6 +216,14 @@ Nguyên nhân tìm được:
 
 Xử lý: nén và ưu tiên tải ảnh banner, chỉ tải thư viện slider ở trang chủ, gộp nút liên hệ thành một thành phần nhẹ tự viết, gỡ popup, bật cache trang và CDN, chuyển sang hosting tốt hơn. Sau khoảng một tháng, dữ liệu thật trong Search Console chuyển nhóm trang dịch vụ sang trạng thái Tốt.
 
+## Tóm tắt những điểm chính
+
+1. Nghiệm thu bằng Core Web Vitals của người dùng thật, không chỉ điểm PageSpeed.
+2. Script bên thứ ba thường là nguyên nhân lớn mà doanh nghiệp không ngờ đến.
+3. Ảnh LCP cần được ưu tiên tải, không lazy load.
+4. Làm trên staging trước với website quan trọng, có sao lưu.
+5. Đặt ngân sách hiệu năng và quy trình thêm script để giữ kết quả lâu dài.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ tối ưu tốc độ website của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-toi-uu-toc-do-website) đo bằng dữ liệu người dùng thật, báo cáo nguyên nhân kèm kế hoạch để doanh nghiệp duyệt, làm trên bản thử nghiệm trước và nghiệm thu bằng Core Web Vitals trong Search Console. Áp dụng cho WordPress, WooCommerce, Next.js và website tự xây. Sau tối ưu, [dịch vụ bảo trì website](https://tanphatdigital.com/vi/services/dich-vu-bao-tri-website-tai-ho-chi-minh) giúp giữ tốc độ ổn định. Xem thêm [thiết kế website mobile-first](/bai-viet/thiet-ke-website-mobile-first/).

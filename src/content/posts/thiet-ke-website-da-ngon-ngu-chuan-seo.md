@@ -198,6 +198,14 @@ Mục tiêu: nhận dự án từ doanh nghiệp nước ngoài cần đối tá
 - [ ] Sitemap chứa mọi phiên bản.
 - [ ] Đo lường tách theo ngôn ngữ, quốc gia.
 
+## Tóm tắt những điểm chính
+
+1. Mỗi ngôn ngữ có URL riêng, thư mục con là lựa chọn cân bằng cho đa số doanh nghiệp Việt.
+2. Hreflang hai chiều, mã đúng chuẩn, canonical mỗi phiên bản trỏ về chính nó.
+3. Bản địa hóa, nghiên cứu từ khóa theo thị trường, không chỉ dịch từng chữ.
+4. Không chuyển hướng tự động bắt buộc theo IP hay ngôn ngữ trình duyệt.
+5. Phải có người tiếp nhận khách bằng ngôn ngữ đó, và quy trình cập nhật bản dịch.
+
 ## Làm cùng Tấn Phát Digital
 
 [Tấn Phát Digital thiết kế website](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh) đa ngôn ngữ với cấu trúc URL, hreflang và canonical đúng chuẩn ngay từ đầu, hỗ trợ quy trình dịch và biên tập nội dung. Website chính của chúng tôi cũng vận hành song ngữ Việt – Anh. Với website đã có và muốn thêm ngôn ngữ, xem [chuyển website cũ sang mới không mất SEO](/bai-viet/chuyen-website-cu-sang-moi-khong-mat-seo/) và [dịch vụ thiết kế website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/).

@@ -206,6 +206,14 @@ Một doanh nghiệp phân phối thiết bị có 12 nhân viên kinh doanh (s�
 
 Bên cạnh số liệu, doanh nghiệp ghi nhận khi hai nhân viên nghỉ việc, toàn bộ khách hàng và lịch sử trao đổi vẫn nằm trong hệ thống, người thay thế tiếp nhận ngay.
 
+## Tóm tắt những điểm chính
+
+1. Ghi số liệu nền trước khi triển khai, nếu không sẽ không chứng minh được hiệu quả.
+2. Đo mức độ sử dụng trước tiên; CRM không được dùng thì không có giá trị nào khác.
+3. Thời gian phản hồi lead thường là chỉ số cải thiện nhanh và rõ nhất.
+4. Tính ROI với ba kịch bản và giả định ghi rõ.
+5. Quản lý dùng CRM làm nguồn duy nhất cho họp và đánh giá là yếu tố quyết định tỉ lệ sử dụng.
+
 ## Làm cùng Tấn Phát Digital
 
 Trong các dự án [CRM may đo của Tấn Phát Digital](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep), chúng tôi ghi số liệu nền ngay ở buổi khảo sát và xây sẵn dashboard sức khỏe CRM để theo dõi mức độ sử dụng từ tuần đầu tiên. Xem [quy trình xây dựng CRM](/bai-viet/quy-trinh-xay-dung-crm-doanh-nghiep/), [CRM may đo hay CRM có sẵn](/bai-viet/crm-may-do-hay-crm-co-san/) và tổng quan [dịch vụ thiết kế CRM doanh nghiệp](/bai-viet/dich-vu-thiet-ke-crm-doanh-nghiep/).

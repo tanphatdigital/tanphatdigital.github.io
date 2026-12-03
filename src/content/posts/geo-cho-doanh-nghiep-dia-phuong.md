@@ -210,6 +210,14 @@ Truy vấn điển hình: "cửa hàng cây kiểng Tân Phú có giao hàng". T
 5. Trang khu vực nhân bản chỉ đổi tên quận.
 6. Nhồi từ khóa vào tên doanh nghiệp trên hồ sơ, vi phạm hướng dẫn của Google.
 
+## Tóm tắt những điểm chính
+
+1. Google Business Profile đầy đủ, chính xác là việc có tác động lớn nhất.
+2. AI chỉ gợi ý khi có bằng chứng cụ thể cho từng điều kiện trong câu hỏi: giờ mở cửa, dịch vụ, thuộc tính.
+3. Đánh giá thật, đều đặn, có nội dung cụ thể; không mua đánh giá.
+4. Thông tin tên, địa chỉ, điện thoại nhất quán ở mọi nơi.
+5. Chỉ tạo trang khu vực khi có nội dung riêng thật cho khu vực đó.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ Google Maps của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-google-maps) tối ưu hồ sơ doanh nghiệp, đồng bộ thông tin và xây quy trình đánh giá cho doanh nghiệp địa phương. Với doanh nghiệp muốn được gợi ý trên cả Google và các trợ lý AI, chúng tôi kết hợp với [dịch vụ GEO tổng thể](/bai-viet/dich-vu-geo-tong-the-2027/). Xem thêm [checklist GEO 2027](/bai-viet/checklist-geo-2027/).

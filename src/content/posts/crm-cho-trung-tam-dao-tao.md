@@ -206,6 +206,14 @@ Nhiều trung tâm bắt đầu với giai đoạn 1 vì tác động nhanh nh�
 
 Xem phân tích chi tiết tại [CRM may đo hay CRM có sẵn](/bai-viet/crm-may-do-hay-crm-co-san/).
 
+## Tóm tắt những điểm chính
+
+1. Bắt đầu với module tuyển sinh vì tác động nhanh nhất đến doanh thu.
+2. Học phí theo đợt và nhắc phí tự động giảm mạnh công đối soát.
+3. Điểm danh trên điện thoại giúp phát hiện sớm học viên có nguy cơ nghỉ.
+4. Tỉ lệ tái đăng ký là chỉ số sức khỏe quan trọng nhất của trung tâm.
+5. Dữ liệu học viên nhỏ tuổi cần sự đồng ý của phụ huynh và phân quyền chặt.
+
 ## Làm cùng Tấn Phát Digital
 
 [Tấn Phát Digital xây CRM may đo](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) theo đúng quy trình tuyển sinh, học vụ và học phí của từng trung tâm, triển khai theo giai đoạn để đưa vào dùng sớm. Chúng tôi cũng làm [landing page tuyển sinh](/bai-viet/thiet-ke-landing-page-chuyen-doi-cao/) gửi lead thẳng vào CRM kèm nguồn chiến dịch. Xem tổng quan [dịch vụ thiết kế CRM doanh nghiệp](/bai-viet/dich-vu-thiet-ke-crm-doanh-nghiep/).

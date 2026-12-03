@@ -210,6 +210,14 @@ Không nên vì lo tải máy chủ mà chặn toàn bộ bot tìm kiếm AI, v�
 | Nhà xuất bản, báo chí | Cân nhắc kỹ | Thường chặn | Phân tích dữ liệu trước khi quyết định |
 | Nội dung trả phí | Cho phép phần công khai | Chặn | Cân nhắc |
 
+## Tóm tắt những điểm chính
+
+1. Phân biệt bot tìm kiếm AI và bot thu thập để huấn luyện trước khi quyết định chặn hay cho phép.
+2. robots.txt là cách kiểm soát thu thập; llms.txt không chặn được gì.
+3. Kiểm tra tường lửa, CDN không chặn nhầm bot bạn muốn cho phép.
+4. Cài đặt trong Search Console liên quan đến tính năng AI có ảnh hưởng đến cách nội dung xuất hiện; đọc kỹ tác động trước khi bật.
+5. Ghi lại chính sách bot thành tài liệu và rà soát khi các nền tảng thay đổi.
+
 ## Làm cùng Tấn Phát Digital
 
 Cấu hình quyền truy cập cho bot AI là hạng mục kỹ thuật trong [dịch vụ GEO tổng thể](/bai-viet/dich-vu-geo-tong-the-2027/). [Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-geo) rà soát robots.txt, CDN, log máy chủ và Search Console trong buổi audit đầu tiên. Đọc thêm vì sao [llms.txt không phải điều bắt buộc](/bai-viet/llms-txt-co-can-thiet-khong/), hoặc tự đánh giá với [checklist GEO 2027](/bai-viet/checklist-geo-2027/).

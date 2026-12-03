@@ -209,6 +209,14 @@ Các việc này nằm trong [checklist bảo trì website hằng tháng](/bai-v
 5. Không giám sát uptime, khách báo mới biết website sập.
 6. Không tính giá gia hạn và phí phát sinh.
 
+## Tóm tắt những điểm chính
+
+1. Chọn hạ tầng theo loại website và năng lực vận hành, không theo giá rẻ nhất.
+2. VPS chỉ rẻ hơn khi đã có người quản trị; không ai quản trị thì VPS rủi ro hơn hosting.
+3. Đo thời gian phản hồi máy chủ thực tế từ vị trí khách hàng của bạn.
+4. Luôn có bản sao lưu riêng ngoài nhà cung cấp, và đã thử khôi phục.
+5. Tài khoản hosting, tên miền đứng tên doanh nghiệp, kiểm tra giá gia hạn trước khi mua.
+
 ## Làm cùng Tấn Phát Digital
 
 Tấn Phát Digital thường triển khai website Next.js, Strapi và PostgreSQL trên VPS được quản trị, và website WordPress trên hosting tối ưu, với tên miền và hạ tầng đứng tên khách hàng. [Dịch vụ bảo trì website](https://tanphatdigital.com/vi/services/dich-vu-bao-tri-website-tai-ho-chi-minh) bao gồm giám sát uptime, cập nhật, sao lưu và xử lý sự cố. Nếu website đang chậm, xem [dịch vụ tối ưu tốc độ website](/bai-viet/dich-vu-toi-uu-toc-do-website/) và [bảo trì và chăm sóc website khác nhau thế nào](/bai-viet/bao-tri-va-cham-soc-website-khac-nhau/).

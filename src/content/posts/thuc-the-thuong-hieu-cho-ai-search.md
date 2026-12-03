@@ -212,6 +212,14 @@ Xem cách thiết lập tại [đo lường hiệu quả GEO](/bai-viet/do-luong
 | Tháng 2–3 | Sửa thông tin cũ trên trang bên thứ ba, hồ sơ tác giả |
 | Liên tục | Xây dựng nhắc tên trên nguồn uy tín, theo dõi mô tả trên AI hằng tháng |
 
+## Tóm tắt những điểm chính
+
+1. Chuẩn hóa bộ thông tin cốt lõi và dùng nhất quán ở mọi nơi.
+2. Trang Giới thiệu là nguồn thực thể chính trên website, viết bằng câu khẳng định rõ ràng.
+3. Schema Organization có @id cố định và sameAs đến hồ sơ chính thức.
+4. Nguồn bên thứ ba uy tín nhắc đến doanh nghiệp là phần chậm nhất nhưng quan trọng.
+5. Khi AI mô tả sai, sửa tại nguồn thông tin cũ thay vì chỉ gửi phản hồi.
+
 ## Làm cùng Tấn Phát Digital
 
 Xây dựng thực thể là hạng mục đầu tiên trong [dịch vụ GEO tổng thể](/bai-viet/dich-vu-geo-tong-the-2027/) của chúng tôi, vì mọi việc khác phụ thuộc vào nó. [Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-geo) rà soát thông tin thương hiệu trên website, hồ sơ và các nguồn bên thứ ba, thiết lập schema, và theo dõi cách các trợ lý AI mô tả doanh nghiệp hằng tháng. Xem thêm [viết nội dung để AI trích dẫn](/bai-viet/viet-noi-dung-de-ai-trich-dan/) và [checklist GEO 2027](/bai-viet/checklist-geo-2027/).

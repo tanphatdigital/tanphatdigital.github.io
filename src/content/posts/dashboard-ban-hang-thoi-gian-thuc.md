@@ -194,6 +194,14 @@ Nếu câu trả lời chưa tốt, hãy hỏi người dùng thiếu gì, thừ
 - Quá nhiều biểu đồ, không có danh sách hành động.
 - Dữ liệu pipeline không được cập nhật nên dự báo vô nghĩa.
 
+## Tóm tắt những điểm chính
+
+1. Thiết kế riêng cho trưởng phòng và nhân viên, dùng chung dữ liệu.
+2. Hoa hồng tạm tính theo thời gian thực là động lực mạnh nhất để sale cập nhật CRM.
+3. Danh sách ngoại lệ (cơ hội treo, lead chưa liên hệ) có giá trị hơn mọi biểu đồ.
+4. Thống nhất từ điển chỉ số trước khi dựng dashboard.
+5. Gắn dashboard vào cuộc họp kinh doanh hằng tuần để nó thực sự được dùng.
+
 ## Làm cùng Tấn Phát Digital
 
 Tấn Phát Digital đã xây cổng hiệu suất và thưởng theo thời gian thực cho đội ngũ kinh doanh, trong phạm vi [dịch vụ thiết kế Dashboard & CRM](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep). Chúng tôi bắt đầu bằng buổi thống nhất từ điển chỉ số, rồi thiết kế màn hình riêng cho trưởng phòng và nhân viên. Xem thêm [các module cần có trong CRM](/bai-viet/cac-module-can-co-trong-crm/) và [dashboard điều hành cho giám đốc](/bai-viet/dashboard-dieu-hanh-cho-giam-doc/).

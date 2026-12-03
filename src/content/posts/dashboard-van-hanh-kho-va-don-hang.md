@@ -215,6 +215,14 @@ Xem [tích hợp CRM với website, Zalo OA, tổng đài](/bai-viet/tich-hop-cr
 5. Cảnh báo quá nhiều, mọi người bỏ qua.
 6. Không đối soát tiền thu hộ, phát hiện chênh lệch quá muộn.
 
+## Tóm tắt những điểm chính
+
+1. Ghi nhận mốc thời gian từng bước xử lý đơn là điều kiện để đo tốc độ và trễ hạn.
+2. Áp SLA riêng cho từng kênh bán, đặc biệt với sàn thương mại điện tử.
+3. Tồn kho trên dashboard phải là tồn khả dụng, đã trừ hàng giữ cho đơn chưa xuất.
+4. Màn hình treo tường ở kho cần ít thông tin, chữ lớn, tự làm mới.
+5. Phân tích hoàn hàng theo lý do, khu vực, đơn vị vận chuyển để giảm chi phí ẩn.
+
 ## Làm cùng Tấn Phát Digital
 
 [Tấn Phát Digital thiết kế dashboard vận hành](https://tanphatdigital.com/vi/services/thiet-ke-dashboard-crm-doanh-nghiep) gắn với hệ thống quản lý đơn và kho của doanh nghiệp, kèm màn hình treo tường và cảnh báo qua Zalo. Với doanh nghiệp chưa có hệ thống quản lý đơn tập trung, chúng tôi có thể xây [phần mềm quản lý nội bộ dạng web app](/bai-viet/phan-mem-quan-ly-noi-bo-web-app/) trước. Xem tổng quan [dịch vụ thiết kế Dashboard doanh nghiệp](/bai-viet/dich-vu-thiet-ke-dashboard-doanh-nghiep/) và [nguyên tắc thiết kế dashboard dễ đọc](/bai-viet/nguyen-tac-thiet-ke-dashboard-de-doc/).

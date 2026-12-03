@@ -217,6 +217,14 @@ Nguyên tắc chung: URL đã xuất bản là một cam kết. Hãy thiết k�
 - [ ] Đã có bản đồ redirect nếu thay website cũ.
 - [ ] Đã quyết định loại trang nào noindex, loại nào vào sitemap.
 
+## Tóm tắt những điểm chính
+
+1. Quyết định cấu trúc URL trước khi xây website, vì đổi URL sau này luôn tốn công chuyển hướng và có rủi ro mất thứ hạng.
+2. URL ngắn, không dấu, chữ thường, phản ánh nội dung; dấu gạch chéo cuối dùng nhất quán.
+3. Sitemap chỉ chứa URL chuẩn, trả về 200, cho phép lập chỉ mục, với ngày cập nhật thật.
+4. Sitemap hỗ trợ khám phá URL, nhưng không thay thế liên kết nội bộ.
+5. Theo dõi tỉ lệ URL được lập chỉ mục theo từng sitemap để phát hiện sớm nhóm trang có vấn đề.
+
 ## Làm cùng Tấn Phát Digital
 
 Khi [Tấn Phát Digital thiết kế website](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh), sơ đồ trang và danh sách URL được khách hàng duyệt trước bước thiết kế giao diện. Đây là bước 3 trong [quy trình 8 bước](/bai-viet/quy-trinh-thiet-ke-website-chuan-seo/) của chúng tôi. Với website đang chạy gặp vấn đề cấu trúc URL hoặc lập chỉ mục, [dịch vụ SEO website](https://tanphatdigital.com/vi/services/seo-website) có thể audit và đề xuất phương án sửa an toàn.
