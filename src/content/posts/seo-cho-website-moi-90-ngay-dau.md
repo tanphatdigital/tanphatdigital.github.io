@@ -145,6 +145,38 @@ Duy trì nhịp đăng bài đều đặn (ví dụ 1–3 bài mỗi tuần tùy
 
 Đừng đánh giá SEO website mới bằng vị trí từ khóa chính trong 90 ngày đầu.
 
+## Ví dụ: 90 ngày đầu của website một công ty dịch vụ vệ sinh công nghiệp
+
+**Bối cảnh:** công ty có 6 năm hoạt động, khách chủ yếu qua giới thiệu, chưa từng có website. Website mới gồm trang chủ, 5 trang dịch vụ, trang dự án, giới thiệu, liên hệ.
+
+**Tuần 1–2:**
+- Xác minh Search Console, gửi sitemap, yêu cầu lập chỉ mục trang chủ và 5 trang dịch vụ.
+- Thiết lập GA4 với sự kiện gửi form, bấm gọi, bấm Zalo.
+- Tạo Google Business Profile với danh mục chính đúng ngành, khu vực phục vụ, 30 ảnh thật đội ngũ và công trình.
+- Cập nhật website vào fanpage, Zalo OA, chữ ký email của nhân viên kinh doanh.
+
+**Tuần 3–6:**
+- Phỏng vấn trưởng kỹ thuật, viết lại 5 trang dịch vụ với quy trình, thiết bị, thời gian, yếu tố chi phí, ảnh công trình thật.
+- Viết 8 bài trả lời câu hỏi khách hay hỏi: "Vệ sinh nhà xưởng sau xây dựng gồm những gì", "Tần suất vệ sinh kính tòa nhà hợp lý", "Chi phí vệ sinh văn phòng định kỳ tính theo gì".
+- Mỗi bài liên kết về trang dịch vụ tương ứng.
+
+**Tuần 7–13:**
+- Gửi lời mời đánh giá Google đến 40 khách hàng doanh nghiệp đang ký hợp đồng định kỳ; nhận được đánh giá thật, chi tiết từ một phần trong số đó.
+- Ba đối tác (công ty xây dựng, quản lý tòa nhà) thêm trang giới thiệu nhà thầu vệ sinh có liên kết.
+- Search Console cho thấy truy vấn "vệ sinh nhà xưởng sau xây dựng Bình Dương" có lượt hiển thị nhưng chưa có nội dung riêng cho khu vực; bổ sung mục khu vực phục vụ và dự án tại Bình Dương vào trang dịch vụ.
+
+**Sau 90 ngày:** các trang dịch vụ đã được lập chỉ mục, lượt hiển thị tăng đều theo tuần, xuất hiện những yêu cầu báo giá đầu tiên từ tìm kiếm tự nhiên và Google Maps. Từ khóa cạnh tranh nhất chưa vào top, đúng với kỳ vọng; kế hoạch quý tiếp theo tập trung mở rộng cụm nội dung và nguồn liên kết từ ngành xây dựng.
+
+## Website mới thay thế website cũ: khác gì
+
+Nếu website mới thay cho website đã có lịch sử, 90 ngày đầu tập trung khác:
+
+- **Ngày 1–7:** kiểm tra chuyển hướng toàn bộ URL cũ quan trọng, theo dõi lỗi 404 trong nhật ký máy chủ.
+- **Tuần 1–4:** so sánh lượt nhấp theo trang với số liệu nền của website cũ, sửa ngay nhóm trang giảm bất thường.
+- **Tháng 2–3:** khôi phục và vượt mức cũ bằng nội dung tốt hơn.
+
+Dao động trong vài tuần đầu là bình thường; giảm kéo dài ở một nhóm trang thường do chuyển hướng hoặc nội dung bị cắt.
+
 ## Song song: quảng cáo và kênh khác
 
 SEO cần thời gian. Trong 90 ngày đầu, nếu cần khách hàng sớm:

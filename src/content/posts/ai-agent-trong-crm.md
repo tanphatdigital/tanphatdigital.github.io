@@ -169,6 +169,15 @@ Xem [bảo mật dữ liệu khách hàng trong CRM](/bai-viet/bao-mat-du-lieu-k
 
 Không có bước nào AI tự gửi gì cho khách hàng, nhưng mỗi sale tiết kiệm đáng kể thời gian nhập liệu mỗi ngày và dữ liệu CRM đầy đủ hơn.
 
+## Chi phí cần tính
+
+- **Phí gọi mô hình AI** theo lượng sử dụng (số yêu cầu, độ dài văn bản). Tác vụ tóm tắt lịch sử dài tốn hơn trả lời câu ngắn.
+- **Chi phí phát triển:** thiết kế công cụ, phân quyền, hàng đợi duyệt, nhật ký, giao diện.
+- **Cơ sở tri thức:** soạn và cập nhật bảng giá, chính sách, câu trả lời chuẩn.
+- **Giám sát và cải tiến:** xem lại mẫu câu trả lời sai, điều chỉnh hướng dẫn cho AI.
+
+Đặt giới hạn sử dụng theo người dùng và cảnh báo khi chi phí vượt dự kiến. Với nhiều doanh nghiệp, bước chỉ đọc và soạn nháp đã mang lại phần lớn giá trị với chi phí vừa phải.
+
 ## Câu hỏi khi đánh giá giải pháp AI cho CRM
 
 1. AI đọc được dữ liệu nào, theo quyền của ai?
