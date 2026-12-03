@@ -159,6 +159,17 @@ Khách được nhắc gia hạn, chăm sóc định kỳ.
 
 Yếu tố quan trọng nhất thường là **quản lý dùng CRM làm nguồn duy nhất** cho cuộc họp và đánh giá. Khi trưởng phòng chỉ nhìn số trong CRM, nhân viên sẽ cập nhật đầy đủ. Xem [dashboard bán hàng theo thời gian thực](/bai-viet/dashboard-ban-hang-thoi-gian-thuc/).
 
+## Thu thập phản hồi định tính
+
+Số liệu cho biết điều gì đang xảy ra, phản hồi của người dùng cho biết vì sao. Kết hợp cả hai:
+
+- **Khảo sát ngắn** sau tháng đầu và mỗi quý: CRM giúp gì cho công việc, thao tác nào mất thời gian nhất, còn dùng công cụ nào khác song song.
+- **Phỏng vấn nhanh** 2–3 người dùng tích cực nhất và 2–3 người dùng ít nhất. Nhóm thứ hai thường cho thông tin giá trị hơn.
+- **Ngồi cạnh nhân viên** quan sát họ làm việc 30 phút. Rất nhiều vướng mắc không bao giờ được báo cáo vì người dùng nghĩ "nó vốn vậy".
+- **Kênh góp ý** trong CRM để người dùng gửi đề xuất ngay khi gặp vấn đề.
+
+Danh sách cải tiến từ phản hồi nên được xếp ưu tiên theo số người bị ảnh hưởng và tác động đến dữ liệu, rồi đưa vào kế hoạch phát triển tiếp theo.
+
 ## Lịch đánh giá gợi ý
 
 | Thời điểm | Trọng tâm |

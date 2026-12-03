@@ -166,6 +166,27 @@ Tiêu chí: tốc độ phản hồi máy chủ, phiên bản PHP, sao lưu, h�
 7. Ra mắt, gửi sitemap, theo dõi lập chỉ mục.
 8. Bảo trì hằng tháng.
 
+## Hướng dẫn đội nội bộ đăng bài chuẩn SEO
+
+Website WordPress thường do nhân viên doanh nghiệp tự đăng bài sau bàn giao. Một quy trình ngắn giúp mọi bài viết đều đạt chuẩn:
+
+1. **Chọn từ khóa chính** trước khi viết, kiểm tra website chưa có bài nào cùng chủ đề.
+2. **Tiêu đề bài (H1)** rõ ràng, chứa từ khóa chính tự nhiên.
+3. **Đường dẫn** ngắn, không dấu, bỏ từ thừa. Không sửa đường dẫn sau khi đã đăng.
+4. **Title SEO và meta description** viết riêng trong ô của plugin SEO, không để tự sinh.
+5. **Heading H2, H3** theo cấu trúc nội dung, dùng khối Heading, không dùng chữ đậm cỡ lớn thay heading.
+6. **Ảnh:** nén trước khi tải lên, đặt tên file có nghĩa, viết alt mô tả nội dung ảnh.
+7. **Liên kết nội bộ:** 2–5 liên kết đến bài liên quan và trang dịch vụ phù hợp.
+8. **Chọn một danh mục chính**, hạn chế tạo tag mới tràn lan.
+9. **Ảnh đại diện** đúng kích thước theme yêu cầu.
+10. **Xem trước trên điện thoại** trước khi đăng.
+
+Có thể in quy trình này thành một trang và dán cạnh máy người đăng bài.
+
+### Vai trò người dùng
+
+WordPress có sẵn các vai trò: Quản trị viên, Biên tập viên, Tác giả, Cộng tác viên. Người đăng bài chỉ cần quyền Biên tập viên hoặc Tác giả, không cấp quyền Quản trị viên. Ít tài khoản quản trị là ít rủi ro bị cài plugin lạ, sửa cấu hình nhầm.
+
 ## Bàn giao và vận hành
 
 - **Tài khoản quản trị** thuộc doanh nghiệp, tên miền và hosting đứng tên doanh nghiệp.
