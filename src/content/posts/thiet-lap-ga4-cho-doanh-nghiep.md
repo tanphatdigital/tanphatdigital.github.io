@@ -149,6 +149,18 @@ Xem [tích hợp CRM với website](/bai-viet/tich-hop-crm-zalo-oa-website-tong-
 
 Thêm các sự kiện thương mại điện tử theo chuẩn GA4: `view_item`, `add_to_cart`, `begin_checkout`, `add_payment_info`, `purchase` (kèm giá trị, tiền tệ, mã đơn, danh sách sản phẩm). Kiểm tra doanh thu GA4 so với hệ thống đơn hàng; chênh lệch nhỏ là bình thường do chặn theo dõi, chênh lớn cần kiểm tra.
 
+## Ví dụ: đọc GA4 sau khi thiết lập đúng
+
+Một công ty dịch vụ sửa chữa điện lạnh trước đây chỉ biết "website có khoảng vài nghìn lượt truy cập mỗi tháng". Sau khi đo đúng sự kiện:
+
+- **Bấm gọi** chiếm phần lớn chuyển đổi, gửi form chỉ một phần nhỏ. Doanh nghiệp đưa số điện thoại lên thanh cố định trên di động và rút ngắn form.
+- **Trang đích** mang nhiều cuộc gọi nhất là các trang dịch vụ theo loại máy (máy lạnh âm trần, máy giặt cửa ngang), không phải trang chủ. Đội nội dung ưu tiên bổ sung các trang tương tự.
+- **Thiết bị:** gần như toàn bộ chuyển đổi đến từ điện thoại; trang trên máy tính được thiết kế tốt hơn trên điện thoại, cần đảo ưu tiên.
+- **Kênh trợ lý AI** xuất hiện với số lượng nhỏ nhưng tỉ lệ bấm gọi cao.
+- **Liên kết Search Console** cho thấy truy vấn "sửa máy lạnh chảy nước" đưa người dùng đến bài hướng dẫn nhưng hầu như không ai gọi; thêm khối "Cần thợ đến tận nơi?" với nút gọi vào bài.
+
+Kết hợp số cuộc gọi với ghi nhận cuộc gọi trong tổng đài hoặc CRM, doanh nghiệp tính được kênh nào mang khách thật.
+
 ## Checklist kiểm tra
 
 - [ ] Tài khoản, thuộc tính thuộc doanh nghiệp.
