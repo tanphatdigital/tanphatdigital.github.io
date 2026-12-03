@@ -200,6 +200,16 @@ URL không đổi nên không ảnh hưởng SEO nếu website hoạt động b�
 
 Các việc này nằm trong [checklist bảo trì website hằng tháng](/bai-viet/checklist-bao-tri-website-hang-thang/).
 
+## Email doanh nghiệp: đừng đặt chung với hosting website
+
+Nhiều doanh nghiệp dùng email đi kèm gói hosting. Khi website gặp sự cố, bị khóa vì gửi thư rác, hoặc khi chuyển hosting, email cũng bị ảnh hưởng. Nên tách:
+
+- Email tên miền dùng dịch vụ chuyên dụng (Google Workspace, Microsoft 365 hoặc nhà cung cấp email riêng).
+- Website gửi email thông báo (form, đơn hàng) qua dịch vụ SMTP giao dịch có xác thực.
+- Cấu hình SPF, DKIM, DMARC cho tên miền để email không vào thư rác.
+
+Như vậy chuyển hosting website không làm gián đoạn email.
+
 ## Lỗi thường gặp
 
 1. Chọn gói rẻ nhất cho website chạy quảng cáo lớn.

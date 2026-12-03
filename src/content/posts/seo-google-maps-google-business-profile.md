@@ -173,6 +173,13 @@ Khi người dùng hỏi AI Mode hoặc trợ lý AI "nha khoa uy tín quận 7 
 
 Vì vậy những việc trong bài này, đặc biệt là **thuộc tính đầy đủ**, **giờ mở cửa chính xác**, **dịch vụ chi tiết** và **đánh giá có nội dung cụ thể**, ngày càng có giá trị: chúng giúp hồ sơ khớp với những câu hỏi nhiều điều kiện mà người dùng đặt cho AI.
 
+## Xử lý khi hồ sơ bị chỉnh sửa hoặc có hồ sơ trùng
+
+- **Người khác đề xuất chỉnh sửa** (đổi giờ, số điện thoại, vị trí ghim): kiểm tra thông báo trong trang quản lý hồ sơ thường xuyên, từ chối đề xuất sai.
+- **Hồ sơ trùng** cho cùng một địa điểm: yêu cầu gộp hoặc báo trùng qua công cụ của Google, tránh để hai hồ sơ chia nhau đánh giá.
+- **Hồ sơ cũ do nhân viên, đơn vị cũ tạo:** yêu cầu quyền sở hữu, chuyển về tài khoản doanh nghiệp.
+- **Chuyển địa điểm:** cập nhật địa chỉ trên hồ sơ hiện tại thay vì tạo hồ sơ mới, nếu vẫn là cùng doanh nghiệp.
+
 ## Lịch tối ưu gợi ý
 
 | Thời gian | Việc |
