@@ -185,6 +185,19 @@ Xem thêm [bảo mật dữ liệu khách hàng trong CRM](/bai-viet/bao-mat-du-
 | 5 | Quảng cáo | Khi ngân sách quảng cáo đủ lớn để tối ưu theo dữ liệu chốt |
 | 6 | Dashboard | Khi dữ liệu đã đủ sạch |
 
+## Ví dụ: hành trình một lead khi đã tích hợp đầy đủ
+
+1. Khách bấm quảng cáo Google, đọc 3 trang rồi gửi form báo giá. UTM và mã nhấp quảng cáo đã được lưu từ trang đầu tiên.
+2. Trong vài giây, CRM tạo lead, nhận diện số điện thoại chưa có trong hệ thống, giao cho nhân viên phụ trách khu vực, gửi thông báo qua ứng dụng.
+3. Nhân viên bấm gọi từ CRM. Cuộc gọi, ghi âm và thời lượng tự lưu vào hồ sơ.
+4. Khách quan tâm OA và nhắn thêm câu hỏi. Tin nhắn hiện trong lịch sử tương tác, nhân viên khác vẫn đọc được khi người phụ trách nghỉ phép.
+5. Báo giá gửi qua email theo mẫu, CRM ghi nhận đã gửi và nhắc theo dõi sau 3 ngày.
+6. Khách đồng ý. Cơ hội chuyển "Đã chốt", phần mềm kế toán tự tạo khách hàng và đơn hàng, xuất hóa đơn điện tử.
+7. Khi khách thanh toán, trạng thái cập nhật ngược về CRM, hoa hồng của nhân viên hiện trên dashboard.
+8. CRM gửi chuyển đổi kèm giá trị hợp đồng về Google Ads, giúp quảng cáo tìm thêm khách tương tự.
+
+Không ai phải nhập lại dữ liệu ở bất kỳ bước nào. Đó là mục tiêu của tích hợp.
+
 ## Đo hiệu quả tích hợp
 
 - Thời gian từ lúc lead vào đến lần liên hệ đầu tiên.

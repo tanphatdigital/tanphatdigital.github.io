@@ -141,6 +141,37 @@ Các chỉ số này có thể đưa vào [dashboard marketing hợp nhất](/ba
 - **Tách tác động của các hoạt động khác:** quảng cáo, PR, mùa vụ cũng ảnh hưởng lượt tìm kiếm thương hiệu.
 - **Cẩn thận với ảnh chụp màn hình đơn lẻ.** Một câu trả lời đẹp không đại diện cho xu hướng.
 
+## Ví dụ: đọc báo cáo sau ba tháng
+
+Giả sử một doanh nghiệp dịch vụ triển khai GEO từ tháng 9. Số liệu nền tháng 8 và tháng 11 (minh họa):
+
+| Chỉ số | Tháng 8 (nền) | Tháng 11 |
+|---|---|---|
+| Lượt hiển thị trong tính năng AI của Search | thấp, chủ yếu trang chủ | tăng rõ, thêm 6 bài kiến thức và 2 trang dịch vụ |
+| Lượt truy cập từ trợ lý AI | vài chục | khoảng gấp ba |
+| Tỉ lệ câu hỏi có nhắc thương hiệu | 3/40 | 11/40 |
+| Lỗi mô tả thương hiệu | AI ghi sai khu vực phục vụ | đã hết sau khi đồng bộ hồ sơ doanh nghiệp |
+| Khách mới khai nguồn AI | 0 | 4 |
+
+Cách đọc:
+
+- **Tín hiệu tốt:** nhiều trang hơn được AI dùng, đúng các trang đã viết lại theo cấu trúc trả lời trực tiếp. Đây là bằng chứng cách làm đang hiệu quả, nên mở rộng sang nhóm chủ đề khác.
+- **Cần thận trọng:** 4 khách tự khai nguồn AI là số nhỏ, chưa đủ để kết luận về doanh thu. Tiếp tục theo dõi thêm một quý.
+- **Việc tiếp theo:** những câu hỏi so sánh vẫn chưa nhắc thương hiệu, cần bài so sánh trung thực và nhắc tên trên các nguồn bên thứ ba.
+
+Một báo cáo tốt luôn kết thúc bằng quyết định cụ thể cho tháng sau, không chỉ liệt kê số.
+
+## Kết nối đo lường GEO với doanh thu
+
+Ban giám đốc thường hỏi: GEO mang lại bao nhiêu tiền? Câu trả lời trung thực là chưa thể đo chính xác hoàn toàn, nhưng có thể tiến gần:
+
+1. **Ghi nguồn khách hàng trong CRM**, có lựa chọn "AI" khi khách tự khai.
+2. **Gắn lượt truy cập từ trợ lý AI với chuyển đổi** trong GA4 (gửi form, gọi điện).
+3. **Theo dõi khách hàng tìm thương hiệu** rồi liên hệ, vì nhiều người biết đến qua AI nhưng quay lại bằng tìm kiếm tên.
+4. **Tính giá trị hợp đồng** của nhóm khách có liên quan đến AI theo quý.
+
+Khi có [CRM tích hợp với website](/bai-viet/tich-hop-crm-zalo-oa-website-tong-dai/), các bước này gần như tự động.
+
 ## Sai lầm thường gặp
 
 1. **Chỉ báo cáo bằng ảnh chụp** vài câu trả lời AI có nhắc tên.

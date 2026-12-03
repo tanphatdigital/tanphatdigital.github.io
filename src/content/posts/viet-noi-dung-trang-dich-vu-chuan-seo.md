@@ -149,6 +149,44 @@ H2: Câu hỏi thường gặp về [X]
 
 Đoạn sau trả lời được: dịch vụ gồm gì, cho ai, ở đâu, làm việc thế nào, giá ra sao. Đoạn trước không trả lời được câu nào.
 
+## Viết cho từng loại trang dịch vụ
+
+### Dịch vụ địa phương (sửa chữa, vệ sinh, phòng khám)
+
+- Đưa **khu vực phục vụ, giờ làm việc, thời gian có mặt** lên đầu trang.
+- Số điện thoại bấm gọi được trên di động, luôn hiển thị.
+- Ảnh thật cửa hàng, đội ngũ, xe dịch vụ.
+- Liên kết hồ sơ Google Business Profile và đánh giá. Xem [SEO Google Maps](/bai-viet/seo-google-maps-google-business-profile/).
+- Nếu phục vụ nhiều quận, chỉ tạo trang riêng cho khu vực khi có nội dung riêng thật (đội ngũ, thời gian, dự án ở khu vực đó), không nhân bản trang chỉ đổi tên quận.
+
+### Dịch vụ B2B giá trị lớn (phần mềm, tư vấn, xây dựng)
+
+- Nhấn mạnh **quy trình, phương pháp, đội ngũ** và **dự án tương tự**.
+- Mô tả rõ đầu ra của từng giai đoạn, cách nghiệm thu.
+- Có tài liệu tải về (hồ sơ năng lực, mẫu báo cáo) để thu lead ở giai đoạn tìm hiểu.
+- Lời kêu gọi phù hợp với chu kỳ dài: "Đặt lịch tư vấn 30 phút" thay vì "Mua ngay".
+
+### Dịch vụ theo gói (bảo trì, hosting, chăm sóc)
+
+- **Bảng so sánh gói** rõ ràng: hạng mục, tần suất, thời gian phản hồi, giá.
+- Ghi rõ điều kiện, cam kết và những gì nằm ngoài gói.
+- Gợi ý gói phù hợp theo quy mô khách hàng.
+
+## Phân bổ từ khóa phụ vào các khối
+
+Từ khóa phụ không nên rải ngẫu nhiên. Mỗi khối nội dung trả lời một nhóm ý định:
+
+| Khối | Loại từ khóa phù hợp | Ví dụ (dịch vụ thiết kế website) |
+|---|---|---|
+| H1, mở đầu | Từ khóa chính | thiết kế website chuẩn SEO |
+| Hạng mục | Từ khóa tính năng | website responsive, tốc độ, bảo mật |
+| Quy trình | Từ khóa "quy trình", "các bước" | quy trình thiết kế website |
+| Bảng giá | Từ khóa giá | chi phí thiết kế website, báo giá |
+| FAQ | Câu hỏi dài | thiết kế website mất bao lâu |
+| Dự án | Từ khóa ngành | website cho công ty xây dựng |
+
+Cách này giúp trang bao phủ nhiều truy vấn mà vẫn đọc tự nhiên.
+
 ## Tối ưu SEO on-page cho trang dịch vụ
 
 - **Từ khóa chính** trong title, H1, đoạn đầu, một vài heading, một cách tự nhiên.
