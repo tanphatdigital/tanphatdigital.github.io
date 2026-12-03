@@ -1,77 +1,179 @@
 ---
-title: "Thiết kế website đa ngôn ngữ chuẩn SEO: cấu trúc URL, hreflang và nội dung"
-description: "Cách thiết kế website song ngữ hoặc đa ngôn ngữ để mỗi phiên bản xếp hạng đúng thị trường: chọn cấu trúc URL, cài hreflang, dịch nội dung và tránh lỗi trùng lặp."
+title: "Thiết kế website đa ngôn ngữ chuẩn SEO: cấu trúc URL, hreflang, dịch nội dung và vận hành"
+description: "Hướng dẫn website đa ngôn ngữ chuẩn SEO: chọn cấu trúc URL, cài hreflang đúng, dịch và bản địa hóa nội dung, chuyển ngôn ngữ, sitemap, schema, đo lường từng thị trường và lỗi thường gặp."
 pubDate: 2026-12-23
-category: seo
+category: cong-nghe-web
 tags: ["Website đa ngôn ngữ", "Hreflang", "SEO quốc tế"]
+mainKeyword: "thiết kế website đa ngôn ngữ chuẩn SEO"
+secondaryKeywords: ["website song ngữ", "hreflang", "SEO quốc tế", "website tiếng Anh cho doanh nghiệp Việt", "bản địa hóa website", "cấu trúc URL đa ngôn ngữ"]
 service: web
 cover: { id: 326503, slug: "two-imac-s-with-keyboard-and-phones-on-desk-326503", alt: "Hai màn hình hiển thị website nhiều ngôn ngữ" }
 faq:
-  - q: "Dùng plugin dịch tự động có được không?"
-    a: "Bản dịch máy không qua biên tập thường kém tự nhiên, có thể bị coi là nội dung chất lượng thấp. Nên dùng dịch máy làm bản nháp rồi có người biên tập, đặc biệt với trang dịch vụ và sản phẩm."
-  - q: "Có nên tự chuyển ngôn ngữ theo IP người dùng?"
-    a: "Không nên chuyển hướng bắt buộc. Hãy gợi ý ngôn ngữ phù hợp bằng một thanh thông báo và để người dùng tự chọn. Chuyển hướng tự động có thể khiến Google không thu thập được các phiên bản khác."
+  - q: "Nên dùng thư mục con, tên miền phụ hay tên miền riêng cho từng ngôn ngữ?"
+    a: "Với phần lớn doanh nghiệp Việt, thư mục con (example.com/en/) là lựa chọn cân bằng nhất: dễ quản lý, tận dụng uy tín tên miền chính. Tên miền riêng theo quốc gia phù hợp khi có pháp nhân, hoạt động thật ở thị trường đó."
+  - q: "Dùng Google Translate tự động có được không?"
+    a: "Dịch máy chưa qua biên tập thường kém chất lượng, có thể bị coi là nội dung tự động giá trị thấp và làm mất uy tín với khách nước ngoài. Có thể dùng máy dịch làm bản nháp, nhưng cần người hiểu ngôn ngữ và ngành biên tập."
+  - q: "Có nên tự động chuyển hướng theo vị trí hoặc ngôn ngữ trình duyệt không?"
+    a: "Không nên chuyển hướng bắt buộc. Googlebot thường thu thập từ một khu vực, chuyển hướng tự động có thể khiến bot không thấy các phiên bản khác. Hãy gợi ý ngôn ngữ bằng một thanh thông báo và để người dùng chọn."
+  - q: "Mọi trang có cần dịch không?"
+    a: "Không bắt buộc. Dịch các trang quan trọng cho thị trường đó trước. Trang chưa dịch thì không khai báo hreflang cho ngôn ngữ đó."
 ---
 
-Doanh nghiệp xuất khẩu, du lịch, giáo dục quốc tế hay khách sạn thường cần website ít nhất hai ngôn ngữ. Làm đa ngôn ngữ sai cách dẫn đến tình trạng phổ biến: bản tiếng Anh không bao giờ xuất hiện trên Google ở nước ngoài, hoặc hai phiên bản tranh nhau và cùng tụt hạng.
+Doanh nghiệp Việt làm website đa ngôn ngữ vì nhiều lý do: xuất khẩu, du lịch, khách hàng là doanh nghiệp nước ngoài tại Việt Nam, gọi vốn, tuyển dụng quốc tế. Nhưng phần lớn website song ngữ có phiên bản tiếng Anh gần như không mang về khách nào từ Google: URL lộn xộn, hreflang sai hoặc thiếu, nội dung dịch máy, trang tiếng Anh chỉ có một nửa nội dung.
+
+Bài này hướng dẫn **thiết kế website đa ngôn ngữ chuẩn SEO** từ quyết định kiến trúc đến vận hành hằng ngày.
+
+## Bước 0: Xác định mục tiêu từng ngôn ngữ
+
+Trước khi chọn kỹ thuật, trả lời:
+
+- **Ngôn ngữ hay thị trường?** Tiếng Anh cho khách quốc tế nói chung, hay riêng cho thị trường Mỹ, Úc, Singapore? Sự khác biệt quyết định cách khai báo hreflang và nội dung.
+- **Khách ở thị trường đó tìm gì?** Nghiên cứu từ khóa bằng ngôn ngữ đó, không dịch từ khóa tiếng Việt.
+- **Ai sẽ tiếp nhận khách?** Có người trả lời email, điện thoại bằng ngôn ngữ đó không?
+- **Trang nào cần có?** Thường bắt đầu với trang chủ, giới thiệu, dịch vụ chính, dự án, liên hệ.
+
+Website tiếng Anh không ai trả lời khách bằng tiếng Anh sẽ gây hại cho thương hiệu nhiều hơn không có.
 
 ## Bước 1: Chọn cấu trúc URL
 
-| Cấu trúc | Ví dụ | Ưu điểm | Nhược điểm |
+| Cấu trúc | Ví dụ | Ưu | Nhược |
 |---|---|---|---|
-| Thư mục con | `example.com/en/` | Dùng chung uy tín tên miền, dễ quản lý | Một server cho mọi thị trường |
-| Tên miền phụ | `en.example.com` | Tách hạ tầng được | Uy tín tên miền ít được chia sẻ hơn |
-| Tên miền quốc gia | `example.co.uk` | Tín hiệu quốc gia mạnh nhất | Đắt, mỗi tên miền phải xây uy tín riêng |
-| Tham số | `example.com?lang=en` | Dễ làm | Không khuyến nghị |
+| Thư mục con | example.com/en/ | Dễ quản lý, chung uy tín tên miền, một hosting | Tín hiệu quốc gia yếu hơn tên miền quốc gia |
+| Tên miền phụ | en.example.com | Tách biệt kỹ thuật | Quản lý phức tạp hơn |
+| Tên miền quốc gia | example.co.uk, example.jp | Tín hiệu thị trường rõ | Chi phí, quản lý nhiều website, uy tín tách rời |
+| Tham số | example.com/?lang=en | | Không khuyến nghị |
+| Cùng URL, đổi theo cookie | | | Google không thấy các phiên bản, không nên dùng |
 
-Với đa số doanh nghiệp vừa và nhỏ, **thư mục con** là lựa chọn hợp lý nhất. Website chính của Tấn Phát Digital cũng dùng cấu trúc `/vi/` và `/en/`.
+**Khuyến nghị cho phần lớn doanh nghiệp Việt:** thư mục con. Ví dụ:
+
+```text
+example.com/              → tiếng Việt (mặc định)
+example.com/en/           → tiếng Anh
+example.com/ja/           → tiếng Nhật
+```
+
+Hoặc đặt cả tiếng Việt trong thư mục `/vi/` để cấu trúc đồng đều. Quan trọng là **mỗi phiên bản ngôn ngữ có URL riêng, cố định**.
+
+### Slug theo ngôn ngữ
+
+Đường dẫn nên dùng từ ngữ của ngôn ngữ đó:
+
+```text
+/vi/dich-vu/thiet-ke-website/
+/en/services/website-design/
+```
+
+Slug tiếng Anh giúp người dùng và công cụ tìm kiếm hiểu nội dung, tốt hơn giữ slug tiếng Việt không dấu trong phiên bản tiếng Anh.
 
 ## Bước 2: Cài hreflang đúng
 
-Hreflang cho Google biết các trang là bản dịch của nhau và phiên bản nào dành cho ngôn ngữ, khu vực nào.
+Hreflang cho Google biết các trang là phiên bản ngôn ngữ của nhau, để hiển thị đúng phiên bản cho đúng người dùng.
 
 ```html
-<link rel="alternate" hreflang="vi" href="https://example.com/vi/dich-vu/" />
-<link rel="alternate" hreflang="en" href="https://example.com/en/services/" />
-<link rel="alternate" hreflang="x-default" href="https://example.com/en/services/" />
+<link rel="alternate" hreflang="vi" href="https://example.com/vi/dich-vu/thiet-ke-website/" />
+<link rel="alternate" hreflang="en" href="https://example.com/en/services/website-design/" />
+<link rel="alternate" hreflang="x-default" href="https://example.com/en/services/website-design/" />
 ```
 
-Quy tắc bắt buộc:
+### Quy tắc
 
-- **Trả về hai chiều:** trang tiếng Việt trỏ sang tiếng Anh thì trang tiếng Anh cũng phải trỏ lại tiếng Việt.
-- **Tự trỏ về chính nó** trong danh sách.
-- **Mã ngôn ngữ đúng chuẩn:** `vi`, `en`, `en-US`, `zh-Hans`... Lỗi hay gặp là dùng `vn` (mã quốc gia) thay cho `vi` (mã ngôn ngữ).
-- **Canonical của mỗi phiên bản trỏ về chính nó**, không trỏ sang bản ngôn ngữ khác.
-- `x-default` cho trang dùng khi không khớp ngôn ngữ nào.
+- **Mỗi trang khai báo chính nó và mọi phiên bản tương ứng.**
+- **Khai báo hai chiều:** trang A trỏ đến B thì B phải trỏ lại A. Thiếu chiều ngược lại, Google có thể bỏ qua.
+- **URL tuyệt đối,** trả về 200, là URL chuẩn (canonical) của chính nó.
+- **Mã đúng chuẩn:** ngôn ngữ theo ISO 639-1 (`vi`, `en`, `ja`), có thể kèm vùng theo ISO 3166-1 (`en-US`, `en-SG`). Sai phổ biến: `en-UK` (đúng là `en-GB`), `vn` (đúng là `vi`).
+- **x-default** cho trang mặc định khi không có phiên bản phù hợp (thường là trang chọn ngôn ngữ hoặc phiên bản tiếng Anh).
+- **Canonical của mỗi phiên bản trỏ về chính nó**, không trỏ tất cả về bản tiếng Việt. Đây là lỗi rất phổ biến, khiến các phiên bản khác không được lập chỉ mục.
 
-Với Next.js, khai báo trong `alternates.languages` của metadata, xem [SEO cho Next.js](/bai-viet/seo-cho-nextjs-ssr-ssg-metadata-sitemap/).
+### Cách khai báo
 
-## Bước 3: Nội dung cho từng thị trường
+- **Thẻ trong `<head>`:** phổ biến nhất.
+- **Trong sitemap XML:** phù hợp website lớn.
+- **HTTP header:** cho file PDF.
 
-Dịch đúng chữ chưa đủ. Khách nước ngoài tìm bằng từ khóa khác, quan tâm thông tin khác:
+Chọn một cách và làm nhất quán. Kiểm tra bằng công cụ crawl có tính năng kiểm tra hreflang.
 
-- **Nghiên cứu từ khóa riêng** cho từng ngôn ngữ. "Thiết kế website" dịch sát là "website design", nhưng khách quốc tế có thể tìm "web development agency Vietnam".
-- **Slug URL theo ngôn ngữ đó:** `/en/services/web-design/`, không giữ `/en/dich-vu/`.
-- **Đơn vị tiền tệ, múi giờ, phương thức liên hệ** phù hợp (WhatsApp, email thay cho Zalo).
-- **Bằng chứng phù hợp thị trường:** dự án với khách quốc tế, chứng nhận quốc tế.
+## Bước 3: Dịch và bản địa hóa nội dung
 
-## Bước 4: Thiết kế giao diện cho nhiều ngôn ngữ
+### Dịch máy hay người dịch
 
-- Bộ chọn ngôn ngữ dễ thấy, dùng tên ngôn ngữ (English, Tiếng Việt), không chỉ dùng cờ.
-- Bố cục chịu được độ dài chữ khác nhau. Tiếng Đức có thể dài hơn tiếng Anh đáng kể, tiếng Trung ngắn hơn.
-- Font hỗ trợ đầy đủ dấu tiếng Việt và ký tự các ngôn ngữ khác.
-- Ảnh có chữ phải có bản theo từng ngôn ngữ, hoặc tốt hơn là không dùng ảnh chứa chữ.
+- Dịch máy chưa biên tập: rủi ro chất lượng, có thể bị đánh giá là nội dung tự động giá trị thấp.
+- Quy trình thực tế: dịch máy hoặc AI làm bản nháp → **người hiểu ngôn ngữ và ngành biên tập** → người trong doanh nghiệp kiểm tra thuật ngữ, thông tin.
 
-## Lỗi hay gặp khi audit
+### Bản địa hóa, không chỉ dịch
 
-- Chỉ dịch menu và trang chủ, các trang khác vẫn tiếng Việt dưới URL `/en/`.
-- Hreflang trỏ đến URL đã redirect hoặc 404.
-- Dùng JavaScript đổi ngôn ngữ trên cùng một URL, Google chỉ thấy một phiên bản.
-- Sitemap chỉ có bản tiếng Việt.
+- **Từ khóa theo ngôn ngữ đích:** người Anh tìm "web design agency Vietnam", không tìm bản dịch từng chữ của "công ty thiết kế website".
+- **Đơn vị, tiền tệ, định dạng ngày, số điện thoại** theo thói quen thị trường. Có thể hiển thị giá bằng USD cho khách quốc tế.
+- **Ví dụ, dự án, chứng nhận** phù hợp với khách nước ngoài: khách quốc tế quan tâm kinh nghiệm làm việc với đối tác nước ngoài, quy trình bằng tiếng Anh, múi giờ.
+- **Kênh liên hệ quen thuộc:** khách quốc tế dùng email, WhatsApp, LinkedIn nhiều hơn Zalo.
+- **Thông tin pháp lý:** chính sách bảo mật, điều khoản bằng ngôn ngữ đó.
 
-## Kiểm tra sau khi ra mắt
+### Metadata
 
-- Search Console: lọc báo cáo Hiệu suất theo quốc gia để xem bản tiếng Anh có lượt hiển thị ở thị trường mục tiêu không.
-- Crawl website, kiểm tra hreflang trả về hai chiều trên toàn bộ trang.
+Title, meta description, alt ảnh, nội dung schema phải được dịch, không để tiếng Việt trên trang tiếng Anh.
 
-Website đa ngôn ngữ nằm trong gói Chuyên nghiệp của [dịch vụ thiết kế website Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh), cấu hình hreflang và sitemap theo ngôn ngữ ngay từ đầu. Xem thêm cách đặt [cấu trúc URL và sitemap](/bai-viet/cau-truc-url-sitemap-website-chuan-seo/).
+## Bước 4: Bộ chuyển ngôn ngữ
+
+- **Hiển thị rõ** ở đầu trang (và chân trang).
+- **Ghi tên ngôn ngữ bằng chính ngôn ngữ đó** ("Tiếng Việt", "English", "日本語"), không chỉ dùng cờ (cờ là quốc gia, không phải ngôn ngữ).
+- **Chuyển đến đúng trang tương ứng**, không về trang chủ.
+- Trang chưa có bản dịch: ẩn lựa chọn hoặc dẫn đến trang gần nhất kèm thông báo.
+- **Không chuyển hướng tự động bắt buộc** theo IP hoặc ngôn ngữ trình duyệt. Có thể hiện thanh gợi ý "This page is available in English".
+
+## Bước 5: Kỹ thuật khác
+
+- **Thuộc tính `lang`** trên thẻ `<html>` đúng ngôn ngữ của trang.
+- **Sitemap** chứa mọi phiên bản, có thể kèm hreflang.
+- **Schema** theo ngôn ngữ, `inLanguage` cho bài viết.
+- **Font** hỗ trợ ký tự của ngôn ngữ (tiếng Nhật, tiếng Hàn, tiếng Trung cần font riêng, chú ý dung lượng).
+- **Tốc độ cho khách quốc tế:** CDN có điểm phân phối gần thị trường đích. Hosting đặt tại Việt Nam có thể chậm với khách ở Mỹ, châu Âu nếu không có CDN.
+- **CMS hỗ trợ đa ngôn ngữ gốc:** liên kết các bản dịch của cùng một trang, quản lý trạng thái dịch.
+
+Với Next.js, tính năng định tuyến quốc tế hóa và thư viện i18n giúp quản lý URL và hreflang. Với WordPress, các plugin đa ngôn ngữ phổ biến hỗ trợ hreflang tự động, cần kiểm tra cấu hình canonical. Xem [Next.js hay WordPress](/bai-viet/nextjs-hay-wordpress-cho-website-doanh-nghiep/).
+
+## Bước 6: Đo lường từng thị trường
+
+- **Search Console:** lọc theo thư mục `/en/`, theo quốc gia; báo cáo hiệu suất theo ngôn ngữ.
+- **GA4:** phân tích theo ngôn ngữ trang, quốc gia; chuyển đổi theo phiên bản.
+- **Form liên hệ** ghi nhận ngôn ngữ, quốc gia để biết lead từ thị trường nào.
+- **Thứ hạng từ khóa** theo từng thị trường, đo từ vị trí của thị trường đó.
+
+## Ví dụ: agency Việt Nam làm website tiếng Anh
+
+Mục tiêu: nhận dự án từ doanh nghiệp nước ngoài cần đối tác phát triển phần mềm tại Việt Nam.
+
+- **Cấu trúc:** `/en/` thư mục con, slug tiếng Anh.
+- **Trang ưu tiên:** trang chủ, dịch vụ (web development, CRM development), dự án với khách quốc tế, quy trình làm việc từ xa, giá tham khảo theo USD, liên hệ.
+- **Từ khóa:** "web development company Vietnam", "offshore web development Vietnam", "custom CRM development".
+- **Nội dung bản địa hóa:** múi giờ làm việc chồng lấn, công cụ quản lý dự án, hợp đồng, phương thức thanh toán quốc tế.
+- **Liên hệ:** email, đặt lịch họp trực tuyến, WhatsApp.
+- **Đo lường:** lead từ `/en/`, theo quốc gia.
+
+## Lỗi thường gặp
+
+1. **Canonical của mọi phiên bản trỏ về bản tiếng Việt.**
+2. **Hreflang thiếu chiều ngược lại** hoặc sai mã (`vn`, `en-UK`).
+3. **Đổi ngôn ngữ bằng JavaScript, cùng một URL.**
+4. **Dịch máy không biên tập.**
+5. **Chỉ dịch phần thân, để title, menu, chân trang tiếng Việt.**
+6. **Chuyển hướng tự động theo IP**, khóa người dùng và bot trong một phiên bản.
+7. **Dùng cờ quốc gia để chọn ngôn ngữ.**
+8. **Không có người tiếp nhận khách** bằng ngôn ngữ đó.
+9. **Trang tiếng Anh ít nội dung hơn hẳn**, không thể cạnh tranh.
+
+## Checklist
+
+- [ ] Mỗi ngôn ngữ có URL riêng, cấu trúc thống nhất.
+- [ ] Slug theo ngôn ngữ đích.
+- [ ] Hreflang hai chiều, mã đúng, có x-default.
+- [ ] Canonical mỗi phiên bản trỏ về chính nó.
+- [ ] `lang` trên thẻ html đúng.
+- [ ] Title, description, alt, schema đã dịch.
+- [ ] Nội dung do người biên tập, từ khóa nghiên cứu theo thị trường.
+- [ ] Bộ chuyển ngôn ngữ dẫn đến trang tương ứng.
+- [ ] Không chuyển hướng tự động bắt buộc.
+- [ ] Sitemap chứa mọi phiên bản.
+- [ ] Đo lường tách theo ngôn ngữ, quốc gia.
+
+## Làm cùng Tấn Phát Digital
+
+[Tấn Phát Digital thiết kế website](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh) đa ngôn ngữ với cấu trúc URL, hreflang và canonical đúng chuẩn ngay từ đầu, hỗ trợ quy trình dịch và biên tập nội dung. Website chính của chúng tôi cũng vận hành song ngữ Việt – Anh. Với website đã có và muốn thêm ngôn ngữ, xem [chuyển website cũ sang mới không mất SEO](/bai-viet/chuyen-website-cu-sang-moi-khong-mat-seo/) và [dịch vụ thiết kế website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/).
