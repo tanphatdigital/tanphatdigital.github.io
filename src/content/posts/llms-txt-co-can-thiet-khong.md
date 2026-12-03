@@ -123,6 +123,17 @@ llms-full.txt chứa toàn bộ nội dung văn bản của website trong một 
 
 Phần lớn website doanh nghiệp không cần llms-full.txt.
 
+## Câu hỏi doanh nghiệp hay hỏi chúng tôi
+
+**"Đối thủ có llms.txt, mình chưa có thì có bị thiệt không?"**
+Khó có khả năng. Nếu đối thủ đang được AI nhắc đến nhiều hơn, nguyên nhân thường nằm ở nội dung, độ nhận diện thương hiệu, đánh giá và các nguồn bên thứ ba nhắc đến họ, không phải ở một file văn bản.
+
+**"Có nên chặn bot AI bằng llms.txt để bảo vệ nội dung?"**
+llms.txt không chặn được gì. Muốn hạn chế bot thu thập dữ liệu để huấn luyện mô hình, dùng robots.txt với đúng tên user-agent của từng bot, và hiểu rằng chặn bot tìm kiếm AI có thể làm giảm khả năng được trích dẫn.
+
+**"Website WordPress tạo llms.txt thế nào?"**
+Có plugin tạo tự động, hoặc tạo file tĩnh thủ công tải lên thư mục gốc. Kiểm tra sau khi tạo bằng cách mở trực tiếp đường dẫn `/llms.txt` trên trình duyệt.
+
 ## Cảnh giác với lời hứa
 
 Nếu một đơn vị hứa "làm llms.txt để lên ChatGPT" hay "AI sẽ ưu tiên website có llms.txt", hãy hỏi:
