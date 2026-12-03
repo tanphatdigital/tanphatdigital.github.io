@@ -47,4 +47,4 @@ Quy tắc nội dung:
 
 ## SEO có sẵn
 
-sitemap (`/sitemap-index.xml`), `robots.txt`, RSS (`/rss.xml`), canonical, Open Graph/Twitter, schema `Organization`, `WebSite`, `BlogPosting`, `BreadcrumbList`, `FAQPage`, `ProfilePage`. Trang tag đặt `noindex` và không nằm trong sitemap.
+sitemap duy nhất (`/sitemap.xml`, tự cập nhật bài hẹn giờ mỗi ngày), `robots.txt`, RSS (`/rss.xml`), canonical, Open Graph/Twitter, schema `Organization`, `WebSite`, `BlogPosting`, `BreadcrumbList`, `FAQPage`, `ProfilePage`. Trang tag đặt `noindex` và không nằm trong sitemap.

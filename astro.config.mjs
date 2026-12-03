@@ -1,6 +1,5 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -41,11 +40,6 @@ function rehypeHideUnpublishedLinks() {
 export default defineConfig({
   site: 'https://tanphatdigital.github.io',
   trailingSlash: 'always',
-  integrations: [
-    sitemap({
-      filter: (page) => !page.includes('/404') && !page.includes('/tag/'),
-    }),
-  ],
   markdown: {
     shikiConfig: { theme: 'github-dark' },
     rehypePlugins: [rehypeHideUnpublishedLinks],
