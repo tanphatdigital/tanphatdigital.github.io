@@ -189,6 +189,10 @@ Kết hợp số cuộc gọi với ghi nhận cuộc gọi trong tổng đài h
 
 Doanh nghiệp giữ quyền quản trị cao nhất; đơn vị thiết kế, SEO, quảng cáo được cấp vai trò phù hợp (chỉnh sửa, phân tích, xem) bằng email của họ. Khi kết thúc hợp tác, thu hồi quyền. Không chia sẻ mật khẩu tài khoản Google của doanh nghiệp.
 
+## Kiểm tra định kỳ
+
+Mỗi tháng, gửi thử một form và bấm thử nút gọi trên điện thoại, xác nhận sự kiện xuất hiện trong báo cáo. Sau mỗi lần sửa website, kiểm tra lại mã theo dõi vẫn hoạt động.
+
 ## Tóm tắt những điểm chính
 
 1. Tài khoản GA4 phải thuộc doanh nghiệp.

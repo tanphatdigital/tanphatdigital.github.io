@@ -187,6 +187,10 @@ Phiên bản đầu của app React Native gồm: danh sách việc trong ngày 
 
 Sau khi đưa vào sử dụng, văn phòng không còn nhập lại phiếu; khách nhận biên bản điện tử ngay khi hoàn thành; quản lý thấy tiến độ công việc trong ngày theo thời gian thực. App không cần lên cửa hàng công khai vì chỉ dùng nội bộ.
 
+## Câu hỏi nên trả lời trước khi làm app
+
+Ai dùng app, bao lâu một lần? Việc gì họ làm trên app mà website không làm được? Ai cập nhật nội dung, ai trả lời khách trong app? Ngân sách bảo trì mỗi năm là bao nhiêu?
+
 ## Tóm tắt những điểm chính
 
 1. Chỉ làm app khi người dùng dùng thường xuyên hoặc cần tính năng thiết bị, thông báo đẩy.

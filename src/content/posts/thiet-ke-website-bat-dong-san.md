@@ -187,6 +187,10 @@ Khách đã đăng ký có thể nhận cập nhật qua Zalo OA hoặc email th
 6. Tối ưu tốc độ, SEO, kiểm thử trên điện thoại thật.
 7. Vận hành: cập nhật tiến độ, giá, chính sách theo từng đợt.
 
+## Câu hỏi khách hay hỏi nên có sẵn trên website
+
+Pháp lý đến đâu? Khi nào bàn giao? Phí quản lý bao nhiêu? Thanh toán theo tiến độ thế nào? Ngân hàng nào hỗ trợ vay? Có được cho thuê lại không?
+
 ## Tóm tắt những điểm chính
 
 1. Dùng website thương hiệu làm trung tâm, mỗi dự án một trang trên cùng tên miền để tích lũy uy tín.
