@@ -176,3 +176,15 @@ Khi viết xong một bài lấp ô ☐, sửa bảng này: chuyển slug sang c
 - Nội dung so sánh và AI Search
 - GEO cho doanh nghiệp B2B
 - Câu hỏi thường gặp (FAQ) tối ưu cho AI
+
+## 7. Dữ liệu thật của Tấn Phát Digital được phép dùng trong bài
+
+Ưu tiên dùng các dữ liệu sau thay cho ví dụ giả định (ghi rõ là dự án, số liệu của Tấn Phát Digital, kèm link nguồn trên tanphatdigital.com). Không bịa thêm khách hàng, số liệu ngoài danh sách này.
+
+- Bảng giá website (từ): Cơ bản 5 triệu (1–5 trang), Chuyên nghiệp 12 triệu (5–15 trang), Thương mại điện tử 25 triệu, Giải pháp doanh nghiệp 50 triệu; bảo hành 12 tháng, miễn phí tên miền năm đầu, bàn giao mã nguồn. Nguồn: trang chủ.
+- SEO tổng thể/tháng: 12 / 25 / 50 triệu (30 / 50–100 / 200+ từ khóa; 5 / 10–15 / 30+ bài). Không cam kết thứ hạng. Nguồn: /vi/services/dich-vu-seo-tong-the.
+- Kết quả SEO công bố: Amor Spa (2 tháng, top 3 "spa quận 1 uy tín", 150+ đặt lịch/tháng); Vạn Phúc City (4 tháng, +350% traffic tự nhiên, +200% đăng ký tư vấn); Yarraland Group (3 tháng, +120% traffic, +40% tỉ lệ gửi form).
+- GEO (website tanphatdigital.com, 03–30/11/2026): 7.790 lượt nhấp, 270.000 hiển thị từ AI Overviews/AI Mode; CTR AI 2,9% so 2,4% toàn site; gần 10% tổng lượt nhấp. Nguồn: /vi/services/dich-vu-geo.
+- Dịch vụ Excel/dashboard: từ 15 triệu.
+- Dự án (tên, ngành, thời gian): CRM SmartLink POS (12 tuần, 7 vai trò × 5 thao tác); CRM Xuyên Việt Group (16 tuần, 17 phân hệ, lãi lỗ thời gian thực); PSY Việt Nam (12 tuần); Mavis (8 tuần); Floria Garden (10 tuần, tư vấn hoa bằng AI, quản lý kho); SellKit (16 tuần, thanh toán Sepay/Momo tự động); Bo Dệt An Dương (5 tuần, song ngữ, 95 mẫu); Phó Võ Tech (6 tuần); Kim Hải (4 tuần, đặt lịch, công cụ chẩn đoán); The56 Cellar (8 tuần, song ngữ); CUP CUP Bakery (8 tuần, VNPAY/Momo); RealFruits (6 tuần); Amor Spa (6 tuần, đặt lịch); Ruby Spa (5 tuần); SGI Dental (2 tuần); EchoMedi (12 tuần, TMĐT thiết bị y tế); BYD Long Biên (5 tuần, đặt lái thử); Meratech, Socalrise, DZUS (nền tảng học trực tuyến 10–14 tuần); Vạn Phúc City (2 tuần) và Vạn Phúc City cho thuê (7 tuần, 360°). Nguồn: /vi/projects/featured.
+- Quy trình phần mềm 6 bước: khảo sát miễn phí → chốt phạm vi, báo giá cố định → duyệt UX/UI → phát triển theo giai đoạn → nghiệm thu → bảo hành, bảo trì.
