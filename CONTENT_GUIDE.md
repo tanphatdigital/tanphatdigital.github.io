@@ -81,14 +81,14 @@ Mỗi nhóm từ khóa có một bài trụ (pillar) và các bài vệ tinh ph�
 
 | Case | Bài đã có | Còn trống |
 |---|---|---|
-| Kỹ thuật | audit-seo-website, core-web-vitals, schema-markup, cau-truc-url-sitemap, da-thu-thap-du-lieu-chua-lap-chi-muc, seo-cho-nextjs | ☐ Canonical ☐ Redirect 301/302/410 ☐ SEO hình ảnh |
-| Nội dung | content-seo-pillar-cluster, viet-noi-dung-trang-dich-vu, toi-uu-title-meta, nghien-cuu-tu-khoa, internal-link-cau-truc-silo | ☐ Content refresh ☐ Keyword cannibalization |
-| Uy tín | backlink-an-toan, eeat | ☐ Digital PR cho doanh nghiệp nhỏ |
-| Địa phương | seo-google-maps-google-business-profile | ☐ SEO nhiều chi nhánh |
-| Đo lường | thiet-lap-ga4 | ☐ Đọc báo cáo Hiệu suất Search Console ☐ Báo cáo SEO hằng tháng gồm gì |
-| Chi phí, chọn đơn vị | | ☐ Chi phí dịch vụ SEO và cách đánh giá báo giá ☐ Tự làm SEO hay thuê ngoài |
-| Tình huống | seo-cho-website-moi-90-ngay-dau | ☐ Mất thứ hạng đột ngột: chẩn đoán ☐ Google cập nhật thuật toán |
-| Thương mại điện tử | | ☐ SEO trang danh mục, trang sản phẩm |
+| Kỹ thuật | audit-seo-website, core-web-vitals, schema-markup, cau-truc-url-sitemap, da-thu-thap-du-lieu-chua-lap-chi-muc, seo-cho-nextjs, the-canonical-dung-dung-loi-thuong-gap, redirect-301-302-410-khi-nao-dung, seo-hinh-anh | ☐ JavaScript SEO ☐ Hreflang chi tiết |
+| Nội dung | content-seo-pillar-cluster, viet-noi-dung-trang-dich-vu, toi-uu-title-meta, nghien-cuu-tu-khoa, internal-link-cau-truc-silo, cap-nhat-noi-dung-cu-content-refresh, keyword-cannibalization-an-thit-tu-khoa | ☐ Dùng AI viết nội dung SEO đúng cách |
+| Uy tín | backlink-an-toan, eeat, digital-pr-cho-doanh-nghiep-nho | |
+| Địa phương | seo-google-maps-google-business-profile, seo-nhieu-chi-nhanh | |
+| Đo lường | thiet-lap-ga4, doc-bao-cao-hieu-suat-search-console, bao-cao-seo-hang-thang-gom-gi | |
+| Chi phí, chọn đơn vị | chi-phi-dich-vu-seo, tu-lam-seo-hay-thue-ngoai | |
+| Tình huống | seo-cho-website-moi-90-ngay-dau, mat-thu-hang-dot-ngot-chan-doan, google-cap-nhat-thuat-toan-lam-gi | |
+| Thương mại điện tử | seo-trang-danh-muc-thuong-mai-dien-tu | |
 
 ### Cụm 3 — CRM doanh nghiệp (trụ: dich-vu-thiet-ke-crm-doanh-nghiep)
 
@@ -127,6 +127,13 @@ Mỗi nhóm từ khóa có một bài trụ (pillar) và các bài vệ tinh ph�
 | Đo lường | do-luong-hieu-qua-geo, checklist-geo-2027 | ☐ Thiết lập nhóm kênh AI trong GA4 (hướng dẫn từng bước) |
 | Chi phí, chọn đơn vị | | ☐ Chi phí dịch vụ GEO, cách đánh giá đơn vị GEO |
 | Theo ngành | geo-cho-thuong-mai-dien-tu, geo-cho-doanh-nghiep-dia-phuong | ☐ GEO cho B2B ☐ GEO cho y tế, giáo dục (YMYL) |
+
+**Thứ tự ưu tiên lấp ô ☐ (theo đợt 14 bài):**
+1. SEO: chi phí, kỹ thuật, nội dung, đo lường (đợt 14–20/01/2027, đã viết; còn JavaScript SEO, hreflang, AI viết nội dung).
+2. GEO: chi phí dịch vụ GEO, nhóm kênh AI trong GA4, Bing/IndexNow, schema cho AI, FAQ cho AI, nội dung so sánh, GEO cho B2B, GEO cho YMYL, đánh giá khách hàng và AI.
+3. Website theo ngành: spa, xây dựng, khách sạn, du lịch, sản xuất/xuất khẩu B2B, phòng khám, giáo dục, logistics; cộng hợp đồng thiết kế website, bảng giá theo loại website.
+4. CRM/Dashboard: CRM cho agency, xây dựng; cổng khách hàng; hợp đồng và gia hạn; Zalo ZNS; triển khai CRM thất bại; KPI theo phòng ban; dashboard bán lẻ/F&B, đa sàn, chăm sóc khách hàng, sản xuất.
+5. Phần còn lại của bảng, rồi mục 6.
 
 Khi viết xong một bài lấp ô ☐, sửa bảng này: chuyển slug sang cột "Bài đã có" trong cùng commit.
 
