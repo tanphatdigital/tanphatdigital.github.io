@@ -185,6 +185,10 @@ Kết hợp số cuộc gọi với ghi nhận cuộc gọi trong tổng đài h
 6. UTM không thống nhất, nguồn bị tách vụn.
 7. Gửi email, số điện thoại vào tham số sự kiện.
 
+## Cấp quyền cho đơn vị bên ngoài
+
+Doanh nghiệp giữ quyền quản trị cao nhất; đơn vị thiết kế, SEO, quảng cáo được cấp vai trò phù hợp (chỉnh sửa, phân tích, xem) bằng email của họ. Khi kết thúc hợp tác, thu hồi quyền. Không chia sẻ mật khẩu tài khoản Google của doanh nghiệp.
+
 ## Tóm tắt những điểm chính
 
 1. Tài khoản GA4 phải thuộc doanh nghiệp.

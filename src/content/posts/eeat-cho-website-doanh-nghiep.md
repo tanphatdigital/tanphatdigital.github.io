@@ -188,6 +188,14 @@ Bài viết của tác giả: [danh sách]
 6. Nội dung YMYL không có người chuyên môn kiểm duyệt.
 7. Hứa hẹn tuyệt đối không có cơ sở.
 
+## Tóm tắt những điểm chính
+
+1. Độ tin cậy là thành phần quan trọng nhất của E-E-A-T.
+2. Kinh nghiệm thật (ví dụ, số liệu, ảnh từ công việc thực tế) là lợi thế mà nội dung viết hàng loạt không có.
+3. Tác giả rõ ràng, trang tác giả thật, người kiểm duyệt chuyên môn với nội dung YMYL.
+4. Minh bạch doanh nghiệp, nguồn số liệu, ngày cập nhật, không hứa hẹn tuyệt đối.
+5. Uy tín đến từ sự công nhận bên ngoài: báo chí, hiệp hội, đối tác, trích dẫn.
+
 ## Làm cùng Tấn Phát Digital
 
 [Dịch vụ viết content SEO của Tấn Phát Digital](https://tanphatdigital.com/vi/services/dich-vu-viet-content-seo) bắt đầu từ phỏng vấn chuyên gia của doanh nghiệp để lấy kinh nghiệm thật, xây trang tác giả, quy trình kiểm duyệt chuyên môn và cập nhật nội dung định kỳ. Website kiến thức bạn đang đọc cũng áp dụng tác giả, ngày cập nhật và nguồn tham khảo cho từng bài. Xem thêm [pillar – cluster](/bai-viet/content-seo-pillar-cluster/) và [dịch vụ SEO tổng thể](/bai-viet/dich-vu-seo-tong-the-gom-nhung-gi/).

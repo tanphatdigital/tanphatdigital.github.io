@@ -181,6 +181,10 @@ Thay vì hỏi "cần bao nhiêu backlink", hãy xem:
 6. Dùng công cụ từ chối liên kết tùy tiện.
 7. Chỉ làm backlink mà bỏ qua nội dung, kỹ thuật.
 
+## Thuộc tính rel cần nhớ
+
+`rel="sponsored"` cho liên kết trả phí, tài trợ; `rel="ugc"` cho nội dung người dùng tạo; `rel="nofollow"` khi không muốn bảo chứng cho trang đích. Gắn đúng giúp liên kết hợp lệ với chính sách của Google.
+
 ## Tóm tắt những điểm chính
 
 1. Chất lượng, mức độ liên quan quan trọng hơn số lượng liên kết.

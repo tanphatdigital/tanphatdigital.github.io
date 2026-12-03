@@ -187,6 +187,14 @@ Khách đã đăng ký có thể nhận cập nhật qua Zalo OA hoặc email th
 6. Tối ưu tốc độ, SEO, kiểm thử trên điện thoại thật.
 7. Vận hành: cập nhật tiến độ, giá, chính sách theo từng đợt.
 
+## Tóm tắt những điểm chính
+
+1. Dùng website thương hiệu làm trung tâm, mỗi dự án một trang trên cùng tên miền để tích lũy uy tín.
+2. Trang dự án trả lời trước câu hỏi về vị trí, giá, chính sách, pháp lý, tiến độ.
+3. Landing page quảng cáo khớp thông điệp, tải nhanh, form ngắn có câu hỏi sàng lọc.
+4. Lead vào CRM ngay kèm nguồn chiến dịch, gửi dữ liệu khách thật ngược về nền tảng quảng cáo.
+5. Thông tin pháp lý, quy hoạch, tiến độ phải trung thực và có ngày cập nhật.
+
 ## Làm cùng Tấn Phát Digital
 
 [Tấn Phát Digital thiết kế landing page và website bất động sản](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-landing-page) tải nhanh trên điện thoại, thu lead thẳng vào CRM kèm nguồn chiến dịch, và có thể xây [CRM bất động sản](/bai-viet/crm-cho-doanh-nghiep-bat-dong-san/) với giỏ hàng, chống tranh khách, hoa hồng. Xem thêm [dịch vụ thiết kế website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/).

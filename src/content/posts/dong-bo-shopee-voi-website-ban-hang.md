@@ -179,6 +179,14 @@ Sau vài tháng, đơn hủy do bán vượt gần như không còn; website b�
 5. Không theo dõi lỗi đồng bộ, bán vượt trong ngày khuyến mãi.
 6. Vi phạm chính sách sàn khi dẫn khách sang website.
 
+## Tóm tắt những điểm chính
+
+1. Sàn là nơi có khách, website là tài sản doanh nghiệp sở hữu; dùng cả hai.
+2. Tồn kho quản lý tập trung ở một nguồn chính, đẩy ra mọi kênh để tránh bán vượt.
+3. SKU thống nhất giữa các kênh là điều kiện tiên quyết để đồng bộ.
+4. Website cần nội dung sâu hơn và lý do mua trực tiếp, không copy mô tả từ sàn.
+5. Đọc kỹ chính sách của từng sàn về dẫn khách ra ngoài và dữ liệu người mua.
+
 ## Làm cùng Tấn Phát Digital
 
 Tấn Phát Digital xây [website thương mại điện tử](https://tanphatdigital.com/vi/services/goi-website-thuong-mai-dien-tu) có thể kết nối với phần mềm quản lý bán hàng đa kênh hoặc tích hợp trực tiếp API khi doanh nghiệp đủ điều kiện, với tồn kho quản lý tập trung và nội dung sản phẩm tối ưu SEO riêng cho website. Với doanh nghiệp cần quy trình kho, đơn hàng đặc thù, xem [phần mềm quản lý nội bộ dạng web app](/bai-viet/phan-mem-quan-ly-noi-bo-web-app/).

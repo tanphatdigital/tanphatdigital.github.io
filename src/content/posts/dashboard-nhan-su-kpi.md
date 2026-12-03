@@ -204,6 +204,10 @@ Doanh nghiệp điều chỉnh: tuyển thêm nhân viên bán thời gian cho c
 5. Dashboard chỉ để giám sát, không giúp nhân viên thấy tiến độ của chính mình.
 6. Không ghi lý do nghỉ việc, không biết cần cải thiện gì.
 
+## Khảo sát gắn kết
+
+Khảo sát ngắn định kỳ (ẩn danh) về mức độ hài lòng, khối lượng công việc, quản lý trực tiếp giúp phát hiện sớm nguy cơ nghỉ việc mà dữ liệu chấm công không cho thấy. Chỉ hiển thị kết quả tổng hợp cho nhóm đủ lớn để giữ ẩn danh.
+
 ## Tóm tắt những điểm chính
 
 1. Bắt đầu với vài chỉ số: quy mô, nghỉ việc, chi phí nhân sự trên doanh thu, vị trí đang tuyển.

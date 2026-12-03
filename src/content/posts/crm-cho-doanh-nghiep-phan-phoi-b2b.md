@@ -181,6 +181,10 @@ Sale phân phối dùng ứng dụng cả ngày trên đường, nên ứng dụ
 5. Theo dõi vị trí nhân viên liên tục không thông báo.
 6. Không có cổng đại lý, đơn vẫn về qua Zalo.
 
+## Chỉ số theo dõi hằng tháng
+
+Số đại lý mua hàng trong tháng, tỉ lệ đại lý hoạt động, doanh số trung bình mỗi đại lý, số ngày thu tiền bình quân, tỉ lệ công nợ quá hạn, tỉ lệ viếng thăm đúng kế hoạch, doanh số tăng thêm từ chương trình khuyến mãi.
+
 ## Tóm tắt những điểm chính
 
 1. CRM phân phối cần bảng giá theo cấp, công nợ, khuyến mãi sản lượng, viếng thăm thị trường.

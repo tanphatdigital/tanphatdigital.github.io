@@ -215,6 +215,14 @@ SEO cần thời gian. Trong 90 ngày đầu, nếu cần khách hàng sớm:
 - [ ] Đăng bài đều đặn.
 - [ ] Báo cáo 90 ngày so với ngày 0, kế hoạch quý tiếp theo.
 
+## Tóm tắt những điểm chính
+
+1. Trong 90 ngày đầu, đo bằng lượt hiển thị và số truy vấn tăng dần, không phải vị trí từ khóa chính.
+2. Gỡ chặn lập chỉ mục, gửi sitemap, kiểm tra URL và thiết lập đo lường ngay tuần đầu.
+3. Hoàn thiện trang dịch vụ trước khi viết nhiều bài.
+4. Xây uy tín ban đầu bằng đối tác, hiệp hội, đánh giá thật; tránh mua liên kết.
+5. Chạy quảng cáo song song nếu cần khách sớm, dùng dữ liệu đó định hướng SEO.
+
 ## Làm cùng Tấn Phát Digital
 
 Mọi website do [Tấn Phát Digital thiết kế](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh) được thiết lập Search Console, GA4, sitemap, schema và kiểm tra lập chỉ mục khi ra mắt. Doanh nghiệp muốn đi tiếp giai đoạn 90 ngày có thể dùng [dịch vụ SEO website](https://tanphatdigital.com/vi/services/seo-website) theo đúng kế hoạch trên. Xem thêm [dịch vụ thiết kế website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/) và [audit SEO website](/bai-viet/audit-seo-website/).
