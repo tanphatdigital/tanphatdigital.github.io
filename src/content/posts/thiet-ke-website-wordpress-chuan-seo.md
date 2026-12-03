@@ -194,6 +194,26 @@ WordPress có sẵn các vai trò: Quản trị viên, Biên tập viên, Tác g
 - **Danh sách plugin** và lý do sử dụng, giấy phép (nếu trả phí) thuộc doanh nghiệp.
 - **Kế hoạch bảo trì:** cập nhật, sao lưu, kiểm tra bảo mật, tốc độ. Xem [checklist bảo trì website hằng tháng](/bai-viet/checklist-bao-tri-website-hang-thang/).
 
+## Cứu một website WordPress chậm, nhiều lỗi
+
+Nhiều doanh nghiệp đã có website WordPress cũ và hỏi nên sửa hay làm lại. Một quy trình đánh giá nhanh:
+
+1. **Đo tốc độ và Core Web Vitals** trên di động, xem nhóm trang nào kém nhất.
+2. **Liệt kê theme, plugin**, phiên bản, lần cập nhật cuối, plugin nào không còn được phát triển.
+3. **Quét mã độc**, kiểm tra tài khoản quản trị lạ, file lạ trong thư mục tải lên.
+4. **Kiểm tra lập chỉ mục** trong Search Console: số trang được lập chỉ mục so với số trang thật cần thiết.
+5. **Kiểm tra hosting:** thời gian phản hồi máy chủ, phiên bản PHP, tài nguyên.
+
+Kết luận thường rơi vào ba hướng:
+
+| Tình trạng | Hướng xử lý |
+|---|---|
+| Theme ổn, plugin thừa, hosting yếu | Tối ưu: gỡ plugin, đổi hosting, cache, ảnh |
+| Theme nặng, page builder chồng chéo, nhưng nội dung tốt | Dựng lại giao diện trên theme nhẹ, giữ nội dung và URL |
+| Bị mã độc nhiều lần, mã nguồn lộn xộn, không ai nắm | Làm lại sạch, chuyển nội dung, chuyển hướng đầy đủ |
+
+Dù chọn hướng nào, giữ nguyên URL đang có thứ hạng hoặc chuyển hướng 301 đúng. Xem [chuyển website cũ sang mới không mất SEO](/bai-viet/chuyen-website-cu-sang-moi-khong-mat-seo/).
+
 ## Những điều cần tránh
 
 1. Theme, plugin lậu.
