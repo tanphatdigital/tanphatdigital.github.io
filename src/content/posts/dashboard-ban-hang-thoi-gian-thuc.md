@@ -1,6 +1,6 @@
 ---
 title: "Thiết kế dashboard bán hàng theo thời gian thực: chỉ số, màn hình và động lực đội sale"
-description: "Dashboard bán hàng cho trưởng phòng và nhân viên: doanh số so mục tiêu, dự báo, pipeline, phễu, bảng xếp hạng, hoa hồng thời gian thực, cảnh báo cơ hội treo, công thức cần thống nhất và cách triển khai."
+description: "Dashboard bán hàng cho trưởng phòng và nhân viên: doanh số so mục tiêu, dự báo, pipeline, phễu, bảng xếp hạng, hoa hồng thời gian thực, cảnh báo cơ hội treo và cách triển khai."
 pubDate: 2026-12-13
 category: crm-dashboard
 tags: ["Dashboard bán hàng", "Thiết kế Dashboard", "Quản lý sale"]

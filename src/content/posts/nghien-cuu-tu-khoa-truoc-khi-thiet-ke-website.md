@@ -1,6 +1,6 @@
 ---
 title: "Nghiên cứu từ khóa trước khi thiết kế website: bước bị bỏ qua đắt giá nhất"
-description: "Vì sao phải nghiên cứu từ khóa trước khi lên sitemap và thiết kế, quy trình 5 bước với công cụ miễn phí, cách phân loại ý định, nhóm từ khóa, chấm điểm ưu tiên và biến bảng từ khóa thành danh sách trang."
+description: "Vì sao phải nghiên cứu từ khóa trước khi lên sitemap, quy trình 5 bước với công cụ miễn phí, phân loại ý định, nhóm từ khóa, chấm điểm ưu tiên và biến bảng từ khóa thành danh sách trang."
 pubDate: 2026-12-08
 category: seo
 tags: ["Nghiên cứu từ khóa", "Thiết kế website chuẩn SEO", "Content SEO"]
