@@ -197,6 +197,18 @@ Liên kết từ website khác vẫn là tín hiệu quan trọng, nhưng cũng 
 
 Cần tránh: mua liên kết hàng loạt, mạng lưới blog vệ tinh kém chất lượng, trao đổi liên kết quy mô lớn, bình luận spam. Các cách này có thể bị hệ thống chống spam của Google vô hiệu hóa hoặc dẫn đến xử lý thủ công. Hãy yêu cầu đơn vị SEO liệt kê nguồn liên kết cụ thể trong báo cáo.
 
+## Tự kiểm tra website trong 15 phút trước khi thuê SEO
+
+1. Gõ `site:tenmien.com` trên Google: số kết quả có gần với số trang thật không, có trang lạ không?
+2. Mở Search Console, báo cáo Lập chỉ mục trang: trang dịch vụ quan trọng có được lập chỉ mục không?
+3. Báo cáo Hiệu suất: 20 truy vấn hàng đầu có liên quan đến dịch vụ bạn bán không, hay toàn tên thương hiệu?
+4. Mở trang dịch vụ chính trên điện thoại: có trả lời được dịch vụ gì, giá khoảng bao nhiêu, quy trình thế nào, liên hệ ra sao không?
+5. PageSpeed Insights trang chủ trên di động: dữ liệu người dùng thật đạt hay chưa?
+6. GA4: có ghi nhận sự kiện gửi form, bấm gọi không?
+7. Google Business Profile (nếu có địa điểm): thông tin đầy đủ, đánh giá gần đây không?
+
+Mang kết quả này đến buổi tư vấn giúp đơn vị SEO đề xuất sát thực tế hơn, và giúp bạn đánh giá đề xuất của họ.
+
 ## Doanh nghiệp tự làm SEO được đến đâu
 
 Không phải mọi việc đều cần thuê ngoài. Nhiều doanh nghiệp tự làm tốt:
