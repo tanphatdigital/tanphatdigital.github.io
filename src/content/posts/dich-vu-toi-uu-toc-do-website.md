@@ -149,6 +149,32 @@ Vấn đề phổ biến: gửi quá nhiều JavaScript về trình duyệt, ả
 
 Trang danh mục nhiều ảnh, bộ lọc, giỏ hàng động. Cần cache có loại trừ trang giỏ hàng, thanh toán. Xem [website thương mại điện tử chuẩn SEO](/bai-viet/thiet-ke-website-thuong-mai-dien-tu-chuan-seo/).
 
+## Những việc doanh nghiệp tự làm được ngay
+
+Trước khi thuê dịch vụ, có vài việc đơn giản bạn có thể tự làm:
+
+1. **Nén ảnh trước khi tải lên.** Dùng công cụ nén miễn phí, xuất WebP, chiều rộng không quá kích thước hiển thị tối đa.
+2. **Gỡ plugin, widget không dùng.** Mỗi thứ bị tắt nhưng chưa gỡ vẫn có thể để lại rác.
+3. **Rà soát Google Tag Manager:** xóa thẻ của chiến dịch cũ, pixel của nền tảng không còn chạy.
+4. **Bỏ slider tự chạy ở đầu trang chủ,** thay bằng một ảnh và một thông điệp rõ ràng.
+5. **Thay video nhúng tự phát** bằng ảnh xem trước có nút phát.
+6. **Kiểm tra số lượng nút nổi** (chat, Zalo, Messenger, gọi điện, lên đầu trang): giữ tối đa một hai nút cần thiết.
+7. **Bật cache** nếu hosting có sẵn.
+
+Sau đó đo lại bằng PageSpeed Insights. Nếu vẫn chậm, nguyên nhân thường nằm ở theme, mã nguồn hoặc máy chủ, cần người có chuyên môn.
+
+## Bảng giá tham khảo theo phạm vi
+
+Chi phí phụ thuộc nền tảng, số loại trang, mức độ cần can thiệp mã nguồn. Có thể chia ba mức:
+
+| Mức | Phạm vi điển hình |
+|---|---|
+| Cơ bản | Nén ảnh, cache, CDN, gỡ plugin thừa, trì hoãn script |
+| Nâng cao | Thêm tối ưu CSS, JavaScript, font, script bên thứ ba, tối ưu theo từng nhóm trang |
+| Chuyên sâu | Viết lại phần giao diện, thay theme, tối ưu framework, đổi hạ tầng |
+
+Báo giá chính xác cần bước đánh giá hiện trạng.
+
 ## Nghiệm thu: hỏi gì khi thuê dịch vụ
 
 1. **Mục tiêu nghiệm thu là gì?** Nên là Core Web Vitals dữ liệu thật đạt ngưỡng Tốt cho các nhóm trang chính, không chỉ điểm PageSpeed.

@@ -141,6 +141,28 @@ Tài khoản hosting, tên miền **đứng tên doanh nghiệp**, doanh nghiệ
 
 Đây là gợi ý xuất phát. Tài nguyên cụ thể (CPU, RAM) phụ thuộc lượng truy cập, độ phức tạp và cách tối ưu ứng dụng.
 
+## VPS: những việc quản trị không thể bỏ qua
+
+Nếu chọn VPS, cần có người (nội bộ hoặc thuê ngoài) chịu trách nhiệm các việc sau:
+
+| Việc | Tần suất |
+|---|---|
+| Cập nhật bản vá hệ điều hành, phần mềm máy chủ | Hằng tuần hoặc khi có bản vá bảo mật |
+| Cấu hình tường lửa, chỉ mở cổng cần thiết | Khi cài đặt, rà soát định kỳ |
+| Đăng nhập SSH bằng khóa, tắt đăng nhập mật khẩu cho tài khoản quản trị | Khi cài đặt |
+| Sao lưu ứng dụng và cơ sở dữ liệu ra ngoài máy chủ | Hằng ngày |
+| Thử khôi phục từ bản sao lưu | Hằng quý |
+| Giám sát CPU, RAM, ổ đĩa, cảnh báo gần đầy | Liên tục |
+| Gia hạn chứng chỉ SSL | Tự động, kiểm tra |
+| Xem nhật ký lỗi, truy cập bất thường | Hằng tuần |
+| Cập nhật phiên bản Node.js, PHP, PostgreSQL | Theo vòng đời hỗ trợ |
+
+Không ai làm những việc này thì VPS trở thành rủi ro lớn hơn shared hosting. Đây là phần thường bị bỏ quên khi so sánh giá.
+
+### Dùng Docker
+
+Đóng gói ứng dụng bằng Docker giúp môi trường chạy nhất quán giữa máy phát triển và máy chủ, dễ chuyển sang máy chủ khác, dễ chạy nhiều ứng dụng trên cùng VPS. Đổi lại cần hiểu cách quản lý container, dữ liệu bền vững và cập nhật image.
+
 ## Kiểm tra trước khi chọn
 
 1. Đo tốc độ một website mẫu đang chạy trên gói hosting đó.
