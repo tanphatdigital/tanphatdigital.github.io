@@ -195,6 +195,10 @@ Dấu hiệu cần cảnh giác: báo cáo chủ yếu bằng lượt hiển th�
 - **Lịch:** tăng hoặc giảm hiển thị theo giờ có người nghe máy; ngoài giờ có thể chuyển sang mục tiêu gửi form thay vì gọi.
 - **Thiết bị:** so sánh chuyển đổi trên di động và máy tính để điều chỉnh.
 
+## Tiếp thị lại
+
+Người đã vào website nhưng chưa liên hệ có thể được hiển thị lại quảng cáo trên YouTube, mạng hiển thị với thông điệp phù hợp (ưu đãi, bằng chứng, câu hỏi thường gặp). Danh sách tiếp thị lại cần tuân thủ chính sách quảng cáo cá nhân hóa của Google và chính sách quyền riêng tư của website.
+
 ## Tóm tắt những điểm chính
 
 1. Bắt đầu với chiến dịch tìm kiếm cho từ khóa có ý định mua rõ.

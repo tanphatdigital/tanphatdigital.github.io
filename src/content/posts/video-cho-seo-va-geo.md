@@ -196,6 +196,10 @@ Một cách nhanh để video có giá trị: tìm các trang đang có nhiều 
 
 Video ngắn về không gian, đội ngũ, quy trình làm việc đăng trên hồ sơ Google Business Profile giúp khách tìm trên Google Maps hình dung rõ hơn về doanh nghiệp. Video trên fanpage, Zalo OA tiếp cận khách hiện có. Cùng một buổi quay có thể tạo nội dung cho nhiều kênh: video dài cho YouTube và website, video ngắn cho mạng xã hội, ảnh cắt từ video cho hồ sơ doanh nghiệp. Giữ thông điệp, tên thương hiệu, thông tin liên hệ nhất quán ở mọi nơi để củng cố thực thể thương hiệu.
 
+## Quyền và sự đồng ý
+
+Khi quay khách hàng, nhân viên, bệnh nhân hoặc không gian có người, cần sự đồng ý của họ trước khi đăng. Nhạc nền, hình ảnh dùng trong video phải có bản quyền phù hợp.
+
 ## Tóm tắt những điểm chính
 
 1. Chọn chủ đề video từ câu hỏi thật của khách và dữ liệu tìm kiếm, ưu tiên nội dung cần xem để hiểu.
