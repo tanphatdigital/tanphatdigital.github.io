@@ -1,81 +1,184 @@
 ---
-title: "Cách chọn công ty thiết kế website uy tín: 10 câu hỏi và 7 dấu hiệu cần tránh"
-description: "Hướng dẫn đánh giá và so sánh các đơn vị thiết kế website: xem portfolio đúng cách, câu hỏi cần đặt, cách đọc hợp đồng và những dấu hiệu rủi ro."
+title: "Cách chọn công ty thiết kế website uy tín: 12 tiêu chí và câu hỏi nên hỏi trước khi ký"
+description: "Tiêu chí chọn đơn vị thiết kế website: năng lực thật, quy trình, SEO kỹ thuật, quyền sở hữu mã nguồn và tài khoản, hợp đồng, bảo hành, hỗ trợ sau bàn giao, dấu hiệu cảnh báo và câu hỏi nên hỏi."
 pubDate: 2026-12-27
 category: cong-nghe-web
-tags: ["Chọn agency", "Thiết kế website", "Hợp đồng"]
+tags: ["Chọn công ty thiết kế website", "Hợp đồng website", "Kinh nghiệm"]
+mainKeyword: "chọn công ty thiết kế website uy tín"
+secondaryKeywords: ["công ty thiết kế website uy tín", "đơn vị thiết kế website", "kinh nghiệm thuê thiết kế website", "hợp đồng thiết kế website", "thiết kế website trọn gói", "agency thiết kế website TP.HCM"]
 service: web
 cover: { id: 4173195, slug: "businessman-singing-a-contract-4173195", alt: "Ký hợp đồng thiết kế website" }
 faq:
-  - q: "Thuê freelancer hay công ty thiết kế website?"
-    a: "Freelancer phù hợp dự án nhỏ, ngân sách hạn chế và khi bạn có người kiểm tra kỹ thuật. Công ty phù hợp khi cần nhiều vai trò (thiết kế, lập trình, SEO, nội dung), cần hợp đồng và hóa đơn, cần bảo trì lâu dài."
-  - q: "Có nên chọn đơn vị báo giá thấp nhất?"
-    a: "Chỉ khi phạm vi công việc giống nhau. So sánh theo từng hạng mục, không so tổng tiền. Báo giá thấp thường thiếu nội dung, SEO, bảo hành hoặc không bàn giao mã nguồn."
+  - q: "Nên chọn freelancer hay công ty thiết kế website?"
+    a: "Freelancer có thể phù hợp với website nhỏ, ngân sách thấp, nếu người đó giỏi và đáng tin. Công ty phù hợp khi cần đội ngũ nhiều vai trò (thiết kế, lập trình, SEO, nội dung), quy trình rõ ràng và hỗ trợ lâu dài không phụ thuộc một cá nhân."
+  - q: "Website giá rẻ vài triệu có dùng được không?"
+    a: "Có thể dùng được cho nhu cầu rất đơn giản. Rủi ro thường gặp là dùng giao diện mẫu dùng chung, không sở hữu mã nguồn, hosting kém, không tối ưu SEO, khó nâng cấp. Hãy hỏi rõ những gì nằm trong và ngoài giá."
+  - q: "Có nên chọn đơn vị cam kết lên top Google?"
+    a: "Cần thận trọng. Không ai kiểm soát được thuật toán của Google, nên không thể đảm bảo vị trí. Đơn vị nghiêm túc cam kết về hạng mục công việc, chất lượng kỹ thuật và báo cáo minh bạch."
+  - q: "Thiết kế website mất bao lâu?"
+    a: "Website doanh nghiệp thông thường mất khoảng 3–8 tuần tùy số trang, mức độ tùy biến và tốc độ cung cấp nội dung từ phía doanh nghiệp. Website thương mại điện tử, tích hợp nhiều hệ thống cần lâu hơn."
 ---
 
-Tìm "thiết kế website" trên Google cho ra hàng trăm đơn vị, ai cũng nói chuyên nghiệp, chuẩn SEO, giá tốt. Bài này giúp bạn lọc nhanh bằng những câu hỏi và dấu hiệu cụ thể, dựa trên những gì chúng tôi thấy khi nhận làm lại website cho khách hàng từng gặp vấn đề với đơn vị trước.
+Thị trường thiết kế website ở Việt Nam có giá từ vài triệu đến vài trăm triệu đồng cho những thứ đều được gọi là "website chuẩn SEO". Doanh nghiệp không chuyên rất khó phân biệt. Hậu quả của lựa chọn sai thường chỉ lộ ra sau vài tháng: website chậm, không lên Google, muốn sửa thì đơn vị cũ không hỗ trợ, muốn chuyển đi thì không có mã nguồn, tên miền nằm trong tài khoản của người khác.
 
-## Bước 1: Xem portfolio đúng cách
+Bài này đưa ra 12 tiêu chí và danh sách câu hỏi để **chọn công ty thiết kế website uy tín**, viết từ góc nhìn của một agency nhưng nhằm giúp bạn đánh giá bất kỳ đơn vị nào, kể cả chúng tôi.
 
-Đừng chỉ xem ảnh chụp màn hình đẹp. Hãy:
+## Trước khi tìm đơn vị: biết mình cần gì
 
-- **Mở website thật** trong portfolio, xem trên điện thoại.
-- **Chạy PageSpeed Insights** cho 2–3 website họ làm. Điểm di động thấp đều là dấu hiệu quy trình kỹ thuật yếu.
-- **Kiểm tra website còn hoạt động** không, có bị bỏ hoang hay lỗi không.
-- **Tìm tên website trên Google:** có lên top cho từ khóa của ngành đó không?
-- **Hỏi xin liên hệ một khách hàng cũ** để tham khảo.
+Chuẩn bị một trang tóm tắt:
 
-## Bước 2: 10 câu hỏi nên đặt
+- **Mục tiêu:** website để giới thiệu, thu lead, bán hàng, tuyển dụng?
+- **Khách hàng mục tiêu** và cách họ tìm doanh nghiệp.
+- **Các trang, chức năng cần có** (danh sách sơ bộ).
+- **Tích hợp:** CRM, Zalo OA, thanh toán, phần mềm bán hàng?
+- **Ai cung cấp nội dung**, hình ảnh?
+- **Ngân sách và thời hạn** dự kiến.
+- **Website tham khảo** thích và không thích, vì sao.
 
-1. Website làm trên nền tảng gì? Vì sao chọn cho trường hợp của tôi? (xem [Next.js hay WordPress](/bai-viet/nextjs-hay-wordpress-cho-website-doanh-nghiep/))
-2. Có nghiên cứu từ khóa và lên sitemap trước khi thiết kế không?
-3. Thiết kế riêng hay dùng mẫu có sẵn? Bao nhiêu vòng chỉnh sửa?
-4. Ai viết nội dung, ai cung cấp hình ảnh?
-5. "Chuẩn SEO" cụ thể gồm những hạng mục nào? (đối chiếu [15 tiêu chí](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/))
-6. Cam kết điểm tốc độ trên di động không?
-7. Tên miền, hosting đăng ký dưới tên ai?
-8. Có bàn giao mã nguồn và tài khoản quản trị cao nhất không?
-9. Bảo hành bao lâu, gồm những lỗi gì, sau bảo hành tính phí thế nào?
-10. Nếu làm lại website cũ, có làm redirect 301 để giữ thứ hạng không?
+Bản tóm tắt này giúp các đơn vị báo giá trên cùng một cơ sở để so sánh được.
 
-Đơn vị làm thật trả lời được cụ thể và sẵn sàng ghi vào hợp đồng.
+## 12 tiêu chí đánh giá
 
-## Bước 3: 7 dấu hiệu cần tránh
+### 1. Dự án thật, kiểm chứng được
 
-1. **Cam kết "lên top 1 Google"** trong thời gian ngắn cho từ khóa cạnh tranh. Không ai kiểm soát được thứ hạng.
-2. **Báo giá một dòng** "Thiết kế website trọn gói", không có danh sách hạng mục.
-3. **Tên miền đăng ký dưới tên đơn vị làm web.** Bạn có thể mất quyền kiểm soát tên miền của chính mình.
-4. **Không bàn giao mã nguồn** hoặc chỉ cho quyền biên tập viên, không có quyền quản trị cao nhất.
-5. **Website khóa vào nền tảng riêng** của đơn vị, muốn chuyển đi phải làm lại từ đầu.
-6. **Không có hợp đồng, không xuất hóa đơn.**
-7. **Portfolio toàn website đã ngừng hoạt động** hoặc tốc độ rất chậm.
+- Xem dự án đang chạy (không chỉ ảnh chụp), mở trên điện thoại.
+- Đo tốc độ bằng PageSpeed Insights.
+- Ưu tiên dự án cùng ngành hoặc cùng loại (dịch vụ, bán hàng, B2B).
+- Nếu được, hỏi một khách hàng cũ về trải nghiệm làm việc.
 
-## Bước 4: Đọc hợp đồng
+Lưu ý: một số dự án không thể công khai vì thỏa thuận bảo mật, nhưng đơn vị nên có đủ dự án công khai để bạn đánh giá.
 
-Những điều khoản cần có:
+### 2. Quy trình làm việc rõ ràng
 
-| Điều khoản | Nội dung cần ghi rõ |
-|---|---|
-| Phạm vi | Danh sách trang, chức năng, số vòng chỉnh sửa |
-| Tiến độ | Mốc thời gian từng giai đoạn, trách nhiệm hai bên khi trễ |
-| Thanh toán | Theo mốc nghiệm thu, không trả hết trước |
-| Nghiệm thu | Tiêu chí cụ thể (chức năng, hiển thị, tốc độ, SEO) |
-| Sở hữu | Mã nguồn, thiết kế, nội dung thuộc về doanh nghiệp sau khi thanh toán |
-| Bảo hành | Thời gian, phạm vi, thời gian phản hồi khi có lỗi |
-| Tài khoản | Danh sách tài khoản bàn giao |
+Đơn vị nghiêm túc mô tả được từng giai đoạn, đầu ra, thời gian, ai duyệt:
 
-Tham khảo thêm cách đọc báo giá trong bài [chi phí thiết kế website gồm những gì](/bai-viet/chi-phi-thiet-ke-website-gom-nhung-gi/).
+```text
+Khảo sát → Nghiên cứu từ khóa, sitemap → Wireframe → Thiết kế → Lập trình → Nội dung → Kiểm thử → Ra mắt → Bàn giao
+```
 
-## Bước 5: Đánh giá cách làm việc
+Xem ví dụ tại [quy trình thiết kế website chuẩn SEO](/bai-viet/quy-trinh-thiet-ke-website-chuan-seo/).
 
-Trong buổi trao đổi đầu tiên, để ý:
+### 3. "Chuẩn SEO" cụ thể là gì
 
-- Họ hỏi về mục tiêu kinh doanh của bạn hay chỉ hỏi "anh muốn màu gì"?
-- Họ có nói "không nên" với một yêu cầu nào đó và giải thích vì sao không?
-- Có một người đầu mối rõ ràng, phản hồi trong thời gian hợp lý không?
+Hỏi họ liệt kê. Câu trả lời tốt bao gồm: nghiên cứu từ khóa trước khi lập sitemap, cấu trúc URL, heading, title, meta, schema, sitemap XML, robots.txt, tốc độ và Core Web Vitals, di động, liên kết nội bộ, chuyển hướng khi thay website cũ, thiết lập Search Console và GA4.
 
-Một đơn vị dám nói "không" với yêu cầu không có lợi cho bạn (như slider 8 ảnh đầu trang) thường đáng tin hơn đơn vị đồng ý mọi thứ.
+Câu trả lời "đã cài plugin SEO" là chưa đủ. Xem [dịch vụ thiết kế website chuẩn SEO](/bai-viet/dich-vu-thiet-ke-website-chuan-seo/).
+
+### 4. Thiết kế riêng hay dùng giao diện mẫu
+
+Cả hai đều có thể phù hợp, quan trọng là **minh bạch**. Giao diện mẫu nhanh và rẻ; thiết kế riêng phù hợp nhận diện thương hiệu và mục tiêu chuyển đổi. Hãy hỏi rõ và xem bản thiết kế trước khi lập trình.
+
+### 5. Công nghệ phù hợp, không phải "hot" nhất
+
+Đơn vị nên giải thích vì sao chọn WordPress, Next.js hay nền tảng khác cho trường hợp của bạn, dựa trên nhu cầu (ai cập nhật nội dung, tốc độ, tích hợp, ngân sách bảo trì). Xem [Next.js hay WordPress](/bai-viet/nextjs-hay-wordpress-cho-website-doanh-nghiep/).
+
+### 6. Quyền sở hữu
+
+Đây là tiêu chí quan trọng nhất nhưng hay bị bỏ qua:
+
+- **Tên miền** đăng ký đứng tên doanh nghiệp.
+- **Hosting** đứng tên doanh nghiệp, hoặc có cam kết chuyển giao.
+- **Mã nguồn** bàn giao đầy đủ.
+- **Tài khoản quản trị** cao nhất thuộc doanh nghiệp.
+- **Tài khoản Search Console, GA4, Google Business Profile** thuộc doanh nghiệp, đơn vị chỉ được cấp quyền.
+- **Bản quyền** hình ảnh, font, plugin trả phí rõ ràng.
+
+### 7. Báo giá chi tiết
+
+Báo giá tốt liệt kê từng hạng mục, số trang, chức năng, ai làm nội dung, số lần chỉnh sửa, hosting, tên miền, thời gian bảo hành. Báo giá một dòng "Thiết kế website trọn gói: X triệu" khiến bạn khó biết mình nhận được gì. Xem [chi phí thiết kế website gồm những gì](/bai-viet/chi-phi-thiet-ke-website-gom-nhung-gi/).
+
+### 8. Hợp đồng
+
+Hợp đồng nên có:
+
+- Phạm vi công việc chi tiết (phụ lục).
+- Tiến độ, mốc thanh toán gắn với mốc nghiệm thu.
+- Tiêu chí nghiệm thu (tốc độ, hiển thị di động, chức năng).
+- Quyền sở hữu, bàn giao.
+- Bảo hành: thời gian, phạm vi.
+- Xử lý khi chậm tiến độ, khi muốn chấm dứt.
+- Bảo mật thông tin.
+
+### 9. Bảo hành và hỗ trợ sau bàn giao
+
+- Bảo hành lỗi kỹ thuật bao lâu?
+- Sau bảo hành, chi phí bảo trì thế nào?
+- Thời gian phản hồi khi website lỗi?
+- Có đào tạo đội nội bộ cập nhật nội dung không?
+
+Xem [bảo trì và chăm sóc website khác nhau thế nào](/bai-viet/bao-tri-va-cham-soc-website-khac-nhau/).
+
+### 10. Giao tiếp
+
+Trong giai đoạn tư vấn, để ý:
+
+- Họ hỏi về mục tiêu kinh doanh của bạn hay chỉ hỏi thích màu gì?
+- Trả lời rõ ràng, đúng hẹn?
+- Có một người phụ trách dự án cố định?
+- Giải thích được bằng ngôn ngữ dễ hiểu?
+
+Cách giao tiếp lúc bán hàng thường phản ánh cách làm việc trong dự án.
+
+### 11. Năng lực mở rộng
+
+Website thường là bước đầu. Sau đó doanh nghiệp có thể cần SEO, nội dung, quảng cáo, CRM, tích hợp. Đơn vị có năng lực hoặc đối tác cho các nhu cầu này giúp bạn không phải đổi nhà cung cấp và làm lại.
+
+### 12. Minh bạch về giới hạn
+
+Đơn vị đáng tin nói rõ điều họ không làm được, điều không thể cam kết (như vị trí trên Google), và rủi ro có thể xảy ra. Lời hứa "lên top 1 trong 30 ngày", "website không bao giờ bị hack" là dấu hiệu cần cảnh giác.
+
+## Dấu hiệu cảnh báo
+
+- Cam kết thứ hạng Google cụ thể trong thời gian ngắn.
+- Giá rất thấp nhưng không giải thích hạng mục.
+- Không cho xem dự án đang chạy.
+- Tên miền, hosting đăng ký bằng tài khoản của đơn vị, không cam kết chuyển giao.
+- Không có hợp đồng, hoặc hợp đồng không có phụ lục phạm vi.
+- Thanh toán toàn bộ trước khi bắt đầu.
+- Không hỏi gì về mục tiêu kinh doanh.
+- Dùng theme, plugin không rõ bản quyền.
+
+## Câu hỏi nên hỏi trong buổi tư vấn
+
+1. Anh/chị có thể cho xem 3 dự án tương tự đang chạy không?
+2. Quy trình gồm những bước nào, tôi duyệt ở bước nào?
+3. "Chuẩn SEO" trong báo giá gồm những hạng mục cụ thể nào?
+4. Website có đạt Core Web Vitals trên di động khi bàn giao không, đo bằng gì?
+5. Tên miền, hosting, mã nguồn, tài khoản quản trị đứng tên ai?
+6. Báo giá đã gồm nội dung, hình ảnh chưa? Gồm bao nhiêu lần chỉnh sửa?
+7. Nếu tôi đang có website cũ, xử lý chuyển hướng thế nào để không mất thứ hạng?
+8. Bảo hành bao lâu, sau đó bảo trì tính phí thế nào?
+9. Ai là người phụ trách dự án, liên hệ qua kênh nào?
+10. Nếu sau này muốn chuyển sang đơn vị khác, tôi nhận được những gì?
+
+## So sánh báo giá
+
+Khi có 2–3 báo giá, so sánh theo bảng:
+
+| Tiêu chí | Đơn vị A | Đơn vị B | Đơn vị C |
+|---|---|---|---|
+| Số trang, chức năng | | | |
+| Thiết kế riêng hay mẫu | | | |
+| Nghiên cứu từ khóa | | | |
+| Nội dung (ai viết) | | | |
+| Tốc độ cam kết | | | |
+| Hosting, tên miền | | | |
+| Quyền sở hữu | | | |
+| Bảo hành | | | |
+| Thời gian | | | |
+| Tổng chi phí năm đầu | | | |
+| Chi phí duy trì hằng năm | | | |
+
+Báo giá rẻ nhất thường không phải rẻ nhất khi tính cả chi phí sửa chữa, làm lại và cơ hội kinh doanh bị mất.
+
+## Sau khi chọn: làm gì để dự án suôn sẻ
+
+- Chỉ định một người phía doanh nghiệp có quyền quyết định.
+- Cung cấp nội dung, hình ảnh đúng hạn (lý do trễ dự án phổ biến nhất).
+- Duyệt ở từng bước, tránh thay đổi lớn ở giai đoạn cuối.
+- Kiểm tra trên điện thoại thật trước khi nghiệm thu.
+- Nhận đủ tài khoản và tài liệu bàn giao.
 
 ## Về Tấn Phát Digital
 
-Tấn Phát Digital đã thực hiện hơn 100 dự án ở 21 ngành nghề. Mọi báo giá đều có Phạm vi công việc, Chi phí theo hạng mục và Tiến độ theo mốc. Doanh nghiệp được toàn quyền sở hữu mã nguồn, tên miền và tài khoản. Bạn có thể xem [dịch vụ thiết kế website](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh) hoặc [liên hệ](https://tanphatdigital.com/vi/contact) để nhận báo giá chi tiết và tự đối chiếu với 10 câu hỏi ở trên.
+Tấn Phát Digital là agency thiết kế website, SEO và phát triển phần mềm tại TP.HCM. Chúng tôi khuyến khích khách hàng dùng chính danh sách câu hỏi trên khi làm việc với chúng tôi: xem dự án đang chạy, hỏi rõ hạng mục SEO, kiểm tra quyền sở hữu. Tên miền, hosting, mã nguồn và tài khoản luôn đứng tên khách hàng. Xem [dịch vụ thiết kế website](https://tanphatdigital.com/vi/services/dich-vu-thiet-ke-website-tai-ho-chi-minh), hoặc liên hệ qua [trang liên hệ](https://tanphatdigital.com/vi/contact) để nhận tư vấn và báo giá chi tiết.

@@ -196,6 +196,19 @@ Phụ thuộc số bài mỗi tháng, độ chuyên sâu nội dung, có thiết
 
 Một lần website bị hack có thể tốn chi phí làm sạch, thời gian website ngừng hoạt động, mất thứ hạng nếu bị gắn cảnh báo, mất niềm tin khách hàng. Chi phí bảo trì định kỳ thường nhỏ hơn nhiều so với một sự cố nghiêm trọng.
 
+## Mức độ sự cố và thời gian phản hồi
+
+Hợp đồng bảo trì tốt phân loại sự cố để cam kết thời gian phù hợp:
+
+| Mức | Ví dụ | Phản hồi gợi ý |
+|---|---|---|
+| Nghiêm trọng | Website không truy cập được, bị hack, form toàn bộ không gửi được | Trong vài giờ |
+| Cao | Một chức năng quan trọng lỗi, thanh toán lỗi, trang dịch vụ chính lỗi hiển thị | Trong ngày làm việc |
+| Trung bình | Lỗi hiển thị nhỏ, liên kết hỏng | Vài ngày làm việc |
+| Yêu cầu thay đổi | Thêm trang, sửa nội dung, thêm tính năng | Theo kế hoạch, có thể tính phí riêng |
+
+Phân biệt rõ **sửa lỗi** (thuộc bảo trì) và **yêu cầu thay đổi** (thường ngoài phạm vi) giúp tránh tranh cãi về sau.
+
 ## Hợp đồng nên có
 
 - **Phạm vi** cụ thể từng hạng mục, tần suất.
