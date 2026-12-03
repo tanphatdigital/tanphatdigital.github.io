@@ -153,6 +153,18 @@ Tính 1 điểm cho mỗi "Có", 0,5 cho "Một phần". Với doanh nghiệp kh
 | Ngày 46–90 | Viết lại 5–10 trang dịch vụ và bài quan trọng theo cấu trúc trả lời trực tiếp; bắt đầu xây nguồn bên thứ ba |
 | Sau 90 ngày | Báo cáo hằng tháng, mở rộng cụm nội dung, đánh giá lại checklist sau 6 tháng |
 
+## Ví dụ kết quả đánh giá
+
+Một công ty dịch vụ B2B tại TP.HCM tự chấm và đạt khoảng 55%:
+
+- **Nhóm 1:** đạt phần lớn, nhưng dịch vụ chống bot của CDN đang chặn một số bot AI mà doanh nghiệp muốn cho phép.
+- **Nhóm 2:** trang Giới thiệu chỉ có khẩu hiệu, hai số điện thoại khác nhau giữa website và hồ sơ doanh nghiệp, chưa có schema Organization.
+- **Nhóm 3:** trang dịch vụ mô tả chung chung, không có quy trình, không có thông tin chi phí.
+- **Nhóm 6:** gần như chưa có nguồn bên thứ ba.
+- **Nhóm 7:** chưa có số liệu nền.
+
+Kế hoạch 30 ngày đầu: mở bot đúng chính sách, thống nhất thông tin liên hệ, viết lại trang Giới thiệu, thêm schema, thiết lập GA4 và bộ câu hỏi theo dõi. Đây đều là việc chi phí thấp nhưng gỡ được các rào cản lớn nhất trước khi đầu tư vào nội dung.
+
 ## Những điều checklist không làm được
 
 - Không thay thế chất lượng dịch vụ thật. Đánh giá xấu và trải nghiệm kém sẽ được AI tóm tắt lại.

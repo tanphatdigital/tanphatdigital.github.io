@@ -137,6 +137,30 @@ Với Next.js, tính năng định tuyến quốc tế hóa và thư viện i18n
 - **Form liên hệ** ghi nhận ngôn ngữ, quốc gia để biết lead từ thị trường nào.
 - **Thứ hạng từ khóa** theo từng thị trường, đo từ vị trí của thị trường đó.
 
+## Quy trình vận hành nội dung đa ngôn ngữ
+
+Ra mắt website đa ngôn ngữ chỉ là bắt đầu. Khó khăn thường đến sau vài tháng, khi bản tiếng Việt được cập nhật mà bản tiếng Anh bị bỏ quên.
+
+- **Quy định ngôn ngữ gốc:** nội dung viết ở ngôn ngữ nào trước, các ngôn ngữ khác dịch theo.
+- **Trạng thái dịch trong CMS:** mỗi trang có trạng thái "đã dịch", "cần cập nhật", "chưa dịch". Khi bản gốc thay đổi, bản dịch tự chuyển sang "cần cập nhật".
+- **Bảng thuật ngữ:** tên dịch vụ, tên sản phẩm, thuật ngữ ngành được dịch thống nhất.
+- **Người chịu trách nhiệm** cho từng ngôn ngữ.
+- **Rà soát định kỳ:** giá, chính sách, thông tin liên hệ khớp giữa các phiên bản.
+
+### Blog có cần dịch toàn bộ không?
+
+Không cần. Chọn bài phù hợp với thị trường đích, hoặc viết bài riêng cho thị trường đó dựa trên nghiên cứu từ khóa của họ. Một bài viết riêng cho khách quốc tế về "cách làm việc với đối tác phát triển phần mềm ở Việt Nam" có giá trị hơn bản dịch của một bài viết cho khách trong nước.
+
+## Chi phí cần tính
+
+| Hạng mục | Ghi chú |
+|---|---|
+| Kiến trúc, lập trình đa ngôn ngữ | Rẻ nhất khi làm từ đầu, đắt hơn khi thêm vào website có sẵn |
+| Nghiên cứu từ khóa từng thị trường | |
+| Dịch và biên tập nội dung | Theo số trang, độ chuyên môn |
+| Cập nhật nội dung liên tục | Thường bị bỏ quên khi lập ngân sách |
+| Nhân sự tiếp nhận khách | Bằng ngôn ngữ đó |
+
 ## Ví dụ: agency Việt Nam làm website tiếng Anh
 
 Mục tiêu: nhận dự án từ doanh nghiệp nước ngoài cần đối tác phát triển phần mềm tại Việt Nam.
