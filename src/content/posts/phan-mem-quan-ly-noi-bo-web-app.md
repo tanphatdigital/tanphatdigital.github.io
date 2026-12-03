@@ -157,6 +157,16 @@ Quy trình chi tiết với ví dụ CRM: [quy trình xây dựng CRM doanh nghi
 
 Khi so sánh với phần mềm thuê bao, tính tổng chi phí 3–5 năm với số người dùng dự kiến tăng, cộng chi phí thời gian đang mất cho việc làm song song.
 
+## Chuẩn bị phía doanh nghiệp
+
+Dự án phần mềm nội bộ thành công phụ thuộc nhiều vào sự chuẩn bị của chính doanh nghiệp:
+
+- **Người chủ trì dự án** có quyền quyết định về quy trình, dành thời gian mỗi tuần để duyệt và trả lời câu hỏi.
+- **Người dùng chính** của từng bộ phận tham gia khảo sát và thử nghiệm, không chỉ lãnh đạo.
+- **Mẫu biểu, file đang dùng** gửi đầy đủ, kể cả những file "lộn xộn", vì đó là nơi chứa quy tắc nghiệp vụ thực tế.
+- **Sẵn sàng chuẩn hóa quy trình.** Phần mềm là dịp tốt để bỏ bớt bước thừa, thống nhất cách làm giữa các chi nhánh.
+- **Cam kết chuyển hẳn sang hệ thống mới** sau giai đoạn chạy song song ngắn.
+
 ## Rủi ro và cách giảm
 
 | Rủi ro | Cách giảm |

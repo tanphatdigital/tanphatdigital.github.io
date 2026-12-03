@@ -171,6 +171,41 @@ Khi có 2–3 báo giá, so sánh theo bảng:
 
 Báo giá rẻ nhất thường không phải rẻ nhất khi tính cả chi phí sửa chữa, làm lại và cơ hội kinh doanh bị mất.
 
+## Các mức giá và điều thường nhận được
+
+Mức giá thiết kế website trên thị trường rất rộng. Để dễ hình dung, có thể chia ba nhóm (không phải bảng giá cố định):
+
+| Nhóm | Thường gồm | Rủi ro cần hỏi |
+|---|---|---|
+| Giá thấp | Giao diện mẫu dùng chung, vài trang, hosting đi kèm | Quyền sở hữu, tốc độ, SEO cơ bản có thật không, gia hạn bao nhiêu |
+| Giá trung bình | Thiết kế theo nhận diện, nghiên cứu từ khóa, SEO kỹ thuật, tối ưu tốc độ, bàn giao đầy đủ | Nội dung ai viết, số lần chỉnh sửa, bảo hành |
+| Giá cao | Thiết kế riêng hoàn toàn, nhiều chức năng, tích hợp CRM, đa ngôn ngữ, thương mại điện tử | Phạm vi chi tiết, tiến độ theo mốc, quản lý thay đổi |
+
+Điều quan trọng không phải chọn nhóm rẻ hay đắt, mà là **giá tương xứng với mục tiêu**. Website chỉ để có địa chỉ online khác hẳn website là kênh bán hàng chính.
+
+## Những chi phí ẩn thường gặp
+
+- Phí gia hạn hosting, tên miền cao hơn năm đầu.
+- Plugin, theme trả phí theo năm.
+- Chỉnh sửa vượt số lần trong báo giá.
+- Viết nội dung, chụp ảnh không nằm trong báo giá.
+- Phí bảo trì sau thời gian bảo hành.
+- Phí "chuyển giao" khi muốn rời đơn vị.
+
+Hỏi rõ từng mục trước khi ký giúp tránh bất ngờ về sau.
+
+## Website cho ngành đặc thù
+
+Một số ngành có yêu cầu riêng mà đơn vị thiết kế nên hiểu:
+
+- **Y tế, nha khoa, thẩm mỹ:** quy định quảng cáo dịch vụ y tế, nội dung cần chuyên gia kiểm duyệt.
+- **Bất động sản:** landing page dự án, tích hợp CRM, cập nhật bảng hàng.
+- **Giáo dục:** form tuyển sinh, lịch khai giảng, dữ liệu học viên nhỏ tuổi.
+- **Thương mại điện tử:** thanh toán, vận chuyển, thông báo website thương mại điện tử theo quy định.
+- **Xuất khẩu:** website đa ngôn ngữ, tốc độ cho khách quốc tế.
+
+Hỏi đơn vị đã làm dự án nào trong ngành của bạn và họ xử lý các yêu cầu đặc thù thế nào.
+
 ## Sau khi chọn: làm gì để dự án suôn sẻ
 
 - Chỉ định một người phía doanh nghiệp có quyền quyết định.

@@ -184,6 +184,16 @@ Báo giá chính xác cần bước đánh giá hiện trạng.
 5. **Nếu dữ liệu thật sau 28 ngày chưa đạt** thì xử lý thế nào?
 6. **Có hướng dẫn duy trì** để tốc độ không giảm lại không?
 
+## Giữ tốc độ sau khi tối ưu
+
+Tốc độ thường giảm dần trong vài tháng vì những thay đổi nhỏ: một plugin mới, một mã theo dõi chiến dịch, một banner ảnh chưa nén. Quy tắc giúp giữ kết quả:
+
+- **Ngân sách hiệu năng:** giới hạn dung lượng trang, số script bên thứ ba, kích thước ảnh tối đa.
+- **Quy trình thêm script mới:** marketing muốn thêm pixel hay widget thì kiểm tra tác động trước.
+- **Hướng dẫn đăng bài:** nén ảnh trước khi tải lên.
+- **Kiểm tra hằng tháng** báo cáo Core Web Vitals trong Search Console.
+- **Cảnh báo** khi một nhóm trang chuyển sang trạng thái "Cần cải thiện".
+
 ## Tốc độ và kinh doanh
 
 - **Quảng cáo:** trang đích nhanh giảm tỉ lệ thoát, cải thiện trải nghiệm trang đích.
