@@ -1,80 +1,185 @@
 ---
 title: "Bảo trì website và chăm sóc website khác nhau thế nào? Doanh nghiệp cần gói nào"
-description: "Phân biệt dịch vụ bảo trì website (kỹ thuật, bảo mật, sao lưu) và chăm sóc website (nội dung, cập nhật, SEO cơ bản), phạm vi từng gói, cam kết cần có trong hợp đồng."
+description: "Phân biệt bảo trì website (kỹ thuật, an toàn, ổn định) và chăm sóc website (nội dung, SEO, tăng trưởng): hạng mục, tần suất, chi phí, dấu hiệu cần mỗi loại và cách chọn gói phù hợp."
 pubDate: 2026-12-26
 category: cong-nghe-web
 tags: ["Bảo trì website", "Chăm sóc website", "Vận hành website"]
+mainKeyword: "bảo trì website"
+secondaryKeywords: ["chăm sóc website", "dịch vụ bảo trì website", "dịch vụ chăm sóc website", "gói bảo trì website", "quản trị website", "chi phí bảo trì website"]
 service: maintain
 cover: { id: 41227, slug: "silver-imac-turned-on-41227", alt: "Màn hình theo dõi website" }
 faq:
   - q: "Website mới làm có cần bảo trì ngay không?"
-    a: "Website mới thường có thời gian bảo hành từ đơn vị thiết kế. Sau bảo hành, website vẫn cần cập nhật bảo mật, sao lưu và giám sát định kỳ."
-  - q: "Thời gian phản hồi sự cố bao nhiêu là hợp lý?"
-    a: "Tùy mức độ quan trọng của website. Với website bán hàng hoặc là kênh lead chính, sự cố làm website ngừng hoạt động cần được xử lý trong vài giờ. Hãy ghi rõ thời gian phản hồi và thời gian khắc phục trong hợp đồng."
+    a: "Có. Website mới vẫn cần cập nhật bảo mật, sao lưu, giám sát và gia hạn. Lỗ hổng trong plugin, thư viện được phát hiện liên tục, kể cả với website vừa ra mắt."
+  - q: "Doanh nghiệp tự bảo trì được không?"
+    a: "Được nếu có người hiểu kỹ thuật và dành thời gian đều đặn. Rủi ro là các việc định kỳ bị bỏ quên khi bận, và không biết xử lý khi có sự cố nghiêm trọng."
+  - q: "Chăm sóc website có bao gồm SEO không?"
+    a: "Tùy gói. Chăm sóc website thường gồm cập nhật nội dung, đăng bài, tối ưu cơ bản. SEO chuyên sâu (nghiên cứu từ khóa, chiến lược nội dung, liên kết, kỹ thuật) thường là dịch vụ riêng."
+  - q: "Hợp đồng bảo trì nên có những cam kết gì?"
+    a: "Phạm vi công việc, tần suất, thời gian phản hồi sự cố, thời gian khắc phục, chính sách sao lưu và khôi phục, báo cáo định kỳ, và những việc nằm ngoài phạm vi kèm cách tính phí."
 ---
 
-Sau khi website ra mắt, doanh nghiệp thường nhận được hai loại đề xuất: "gói bảo trì" và "gói chăm sóc website". Tên gọi gần giống nhau nhưng phạm vi khác nhau, và chọn sai gói dễ dẫn đến tình trạng trả tiền hằng tháng mà website vẫn bị hack, hoặc vẫn không ai cập nhật nội dung.
+Doanh nghiệp thường nghe hai cụm từ "bảo trì website" và "chăm sóc website" như thể là một. Thực tế chúng giải quyết hai nhu cầu khác nhau: một bên giữ website **an toàn và hoạt động ổn định**, một bên giúp website **có nội dung mới và tăng trưởng**. Nhầm lẫn dẫn đến hai tình huống phổ biến: trả tiền "chăm sóc" nhưng website bị hack vì không ai cập nhật, hoặc trả tiền "bảo trì" nhưng website đứng yên nhiều năm không có bài mới.
 
-## Định nghĩa
+Bài này phân biệt rõ **bảo trì website** và chăm sóc website, giúp bạn biết doanh nghiệp đang cần gì.
 
-- **Bảo trì website:** giữ cho website **chạy ổn định và an toàn**. Tập trung vào kỹ thuật.
-- **Chăm sóc website:** giữ cho website **sống và hiệu quả**. Tập trung vào nội dung và hoạt động marketing, thường bao gồm cả phần bảo trì.
+## Định nghĩa ngắn
 
-## So sánh phạm vi
-
-| Hạng mục | Bảo trì | Chăm sóc |
+| | Bảo trì website | Chăm sóc website |
 |---|---|---|
-| Sao lưu tự động hằng ngày | ✓ | ✓ |
-| Cập nhật lõi, plugin, thư viện | ✓ | ✓ |
-| Giám sát uptime, bảo mật | ✓ | ✓ |
-| Sửa lỗi kỹ thuật | ✓ | ✓ |
-| Tối ưu tốc độ, cơ sở dữ liệu định kỳ | ✓ | ✓ |
-| Báo cáo tình trạng kỹ thuật | ✓ | ✓ |
-| Cập nhật nội dung theo yêu cầu (giá, sản phẩm, banner) | Hạn chế | ✓ |
-| Đăng bài viết định kỳ | | ✓ |
-| Theo dõi Search Console, sửa lỗi SEO cơ bản | | ✓ |
-| Báo cáo traffic, chuyển đổi | | ✓ |
+| Mục tiêu | An toàn, ổn định, nhanh | Nội dung mới, thu hút khách, tăng trưởng |
+| Bản chất | Kỹ thuật | Nội dung, marketing |
+| Nếu không làm | Website chậm dần, bị hack, sập, mất dữ liệu | Website lỗi thời, không có khách mới từ tìm kiếm |
+| Người làm | Kỹ thuật viên, lập trình viên | Biên tập viên, chuyên viên nội dung, SEO |
+| Đo bằng | Uptime, tốc độ, sự cố, bản vá | Bài đăng, traffic, lead, thứ hạng |
 
-Danh sách công việc bảo trì chi tiết xem trong [checklist bảo trì website hằng tháng](/bai-viet/checklist-bao-tri-website-hang-thang/).
+Ví von: bảo trì là bảo dưỡng xe định kỳ (thay dầu, kiểm tra phanh); chăm sóc là dùng xe để chở khách và làm cho xe hấp dẫn hơn. Xe đẹp mà không bảo dưỡng sẽ hỏng giữa đường; xe được bảo dưỡng tốt mà để trong gara thì không tạo ra doanh thu.
 
-## Doanh nghiệp nào cần gói nào
+## Bảo trì website gồm những gì
 
-**Chỉ cần bảo trì khi:**
+### Bảo mật
 
-- Có người nội bộ tự cập nhật nội dung.
-- Website ít thay đổi (website giới thiệu, hồ sơ năng lực).
-- Đã có đơn vị khác lo SEO và nội dung.
+- Cập nhật lõi CMS, theme, plugin, thư viện, framework.
+- Theo dõi và vá lỗ hổng được công bố.
+- Quét mã độc, kiểm tra file lạ, tài khoản quản trị lạ.
+- Tường lửa, giới hạn đăng nhập, xác thực hai lớp.
+- Rà soát quyền người dùng.
 
-**Nên chọn chăm sóc khi:**
+Xem [bảo mật website WordPress: 12 việc cần làm](/bai-viet/bao-mat-website-wordpress-12-viec-can-lam/).
 
-- Không có nhân sự phụ trách website.
-- Thường xuyên cần đổi giá, thêm sản phẩm, cập nhật khuyến mãi.
-- Muốn website có bài viết mới đều đặn để duy trì SEO.
+### Sao lưu và khôi phục
 
-**Cần cả bảo trì chuyên sâu lẫn SEO riêng khi:**
+- Sao lưu tự động mã nguồn, cơ sở dữ liệu, file tải lên.
+- Lưu ngoài máy chủ, giữ nhiều phiên bản.
+- Thử khôi phục định kỳ.
 
-- Website là kênh bán hàng hoặc lead chính.
-- Website có chức năng riêng (đặt lịch, thanh toán, tích hợp CRM).
+### Giám sát
 
-## Cam kết cần có trong hợp đồng
+- Giám sát uptime, cảnh báo khi website không truy cập được.
+- Theo dõi tốc độ, Core Web Vitals.
+- Theo dõi lỗi máy chủ, lỗi ứng dụng, liên kết hỏng.
+- Theo dõi tài nguyên máy chủ (với VPS).
 
-- **Tần suất sao lưu** và nơi lưu (phải ngoài server chính).
+### Gia hạn và hạ tầng
+
+- Nhắc và gia hạn tên miền, hosting, chứng chỉ SSL, giấy phép plugin trả phí.
+- Cập nhật phiên bản PHP, Node.js, cơ sở dữ liệu.
+- Tối ưu cơ sở dữ liệu, dọn rác.
+
+### Xử lý sự cố
+
+- Khắc phục khi website lỗi, bị hack, sập.
+- Sửa lỗi hiển thị, form không gửi được, email không đến.
+
+### Kiểm tra kỹ thuật SEO cơ bản
+
+- Lỗi thu thập, lập chỉ mục trong Search Console.
+- robots.txt, sitemap, noindex sai.
+- Tốc độ giảm sau cập nhật.
+
+Danh sách chi tiết: [checklist bảo trì website hằng tháng](/bai-viet/checklist-bao-tri-website-hang-thang/).
+
+## Chăm sóc website gồm những gì
+
+### Nội dung
+
+- Đăng bài viết, tin tức định kỳ theo kế hoạch.
+- Cập nhật thông tin dịch vụ, sản phẩm, bảng giá, khuyến mãi.
+- Cập nhật dự án, đánh giá khách hàng mới.
+- Thay ảnh, banner theo mùa, chiến dịch.
+
+### SEO cơ bản
+
+- Tối ưu title, meta, heading cho bài mới.
+- Liên kết nội bộ giữa bài viết và trang dịch vụ.
+- Cập nhật bài cũ có thông tin lỗi thời.
+- Theo dõi Search Console: truy vấn mới, trang giảm thứ hạng.
+
+### Trải nghiệm và chuyển đổi
+
+- Điều chỉnh bố cục, nút kêu gọi hành động theo dữ liệu.
+- Thêm FAQ từ câu hỏi thật của khách.
+- Tạo landing page cho chiến dịch.
+
+### Báo cáo
+
+- Traffic, nguồn truy cập, lead, trang hiệu quả.
+- Đề xuất nội dung tháng tiếp theo.
+
+## So sánh hạng mục theo tần suất
+
+| Tần suất | Bảo trì | Chăm sóc |
+|---|---|---|
+| Liên tục | Giám sát uptime, sao lưu tự động | |
+| Hằng tuần | Cập nhật bảo mật, kiểm tra lỗi | Đăng bài, cập nhật tin |
+| Hằng tháng | Báo cáo kỹ thuật, tối ưu cơ sở dữ liệu, kiểm tra tốc độ | Báo cáo traffic, lead, kế hoạch nội dung |
+| Hằng quý | Thử khôi phục, rà soát quyền, rà soát plugin | Cập nhật bài cũ, rà soát trang dịch vụ |
+| Hằng năm | Gia hạn, nâng cấp phiên bản lớn | Đánh giá chiến lược nội dung |
+
+## Dấu hiệu cần mỗi loại
+
+### Bạn đang thiếu bảo trì nếu
+
+- Không biết lần cuối website được cập nhật là khi nào.
+- Trang quản trị báo hàng chục bản cập nhật đang chờ.
+- Không chắc có bản sao lưu, hoặc chưa từng khôi phục thử.
+- Website từng bị chèn link lạ, chuyển hướng sang trang khác.
+- Khách báo website lỗi trước khi bạn biết.
+- Tên miền từng suýt hết hạn.
+
+### Bạn đang thiếu chăm sóc nếu
+
+- Bài viết mới nhất từ hơn sáu tháng trước.
+- Bảng giá, thông tin liên hệ, dự án trên website đã cũ.
+- Lượng truy cập từ Google đứng yên hoặc giảm dần.
+- Website gần như không mang lại lead.
+- Đối thủ liên tục có nội dung mới, bạn thì không.
+
+## Doanh nghiệp cần gói nào
+
+| Tình huống | Gợi ý |
+|---|---|
+| Website giới thiệu, ít thay đổi, không dựa vào Google để có khách | Bảo trì cơ bản |
+| Website là kênh bán hàng, chạy quảng cáo | Bảo trì đầy đủ, giám sát chặt |
+| Muốn có khách từ Google, có ngân sách nội dung | Bảo trì + chăm sóc |
+| Cạnh tranh mạnh trên tìm kiếm | Bảo trì + SEO chuyên sâu |
+| Website có CRM, ứng dụng đi kèm | Bảo trì kỹ thuật mở rộng cho cả ứng dụng |
+
+**Bảo trì là mức tối thiểu cho mọi website.** Chăm sóc là đầu tư tăng trưởng, chọn khi website đóng vai trò thu hút khách.
+
+## Chi phí: tính gì
+
+### Bảo trì
+
+Phụ thuộc nền tảng (WordPress, Next.js, tự xây), số lượng plugin, độ phức tạp, mức cam kết thời gian phản hồi, có bao gồm hosting không.
+
+### Chăm sóc
+
+Phụ thuộc số bài mỗi tháng, độ chuyên sâu nội dung, có thiết kế hình ảnh không, có làm SEO không.
+
+### So sánh với chi phí sự cố
+
+Một lần website bị hack có thể tốn chi phí làm sạch, thời gian website ngừng hoạt động, mất thứ hạng nếu bị gắn cảnh báo, mất niềm tin khách hàng. Chi phí bảo trì định kỳ thường nhỏ hơn nhiều so với một sự cố nghiêm trọng.
+
+## Hợp đồng nên có
+
+- **Phạm vi** cụ thể từng hạng mục, tần suất.
 - **Thời gian phản hồi và khắc phục** theo mức độ sự cố.
-- **Số giờ hoặc số yêu cầu cập nhật** mỗi tháng (với gói chăm sóc).
-- **Phạm vi không bao gồm:** phát triển tính năng mới, thiết kế lại giao diện thường tính riêng.
-- **Báo cáo:** nội dung, tần suất.
-- **Xử lý khi website bị hack:** có nằm trong gói không.
+- **Sao lưu:** tần suất, nơi lưu, thời gian khôi phục.
+- **Báo cáo** hằng tháng gồm những gì.
+- **Ngoài phạm vi:** việc gì tính phí riêng, cách tính.
+- **Quyền truy cập:** doanh nghiệp giữ tài khoản quản trị, hosting, tên miền.
+- **Chấm dứt hợp đồng:** bàn giao tài khoản, bản sao lưu.
 
-## Câu hỏi nên đặt khi chọn đơn vị
+## Lỗi thường gặp
 
-1. Sao lưu lưu ở đâu, đã thử khôi phục bao giờ chưa?
-2. Ai nhận cảnh báo khi website sập, lúc nửa đêm thì sao?
-3. Có môi trường thử (staging) để cập nhật trước không?
-4. Báo cáo tháng gồm những gì? Có mẫu báo cáo không?
-5. Nếu ngừng hợp tác, bàn giao lại những gì?
+1. Nghĩ website mới không cần bảo trì.
+2. Thuê "chăm sóc" mà không ai cập nhật bảo mật.
+3. Chỉ dựa vào sao lưu của hosting.
+4. Đăng bài nhiều nhưng không liên kết đến trang dịch vụ, không đo lead.
+5. Tài khoản quản trị, tên miền nằm trong tay đơn vị bảo trì, doanh nghiệp không có.
+6. Không có báo cáo, không biết đơn vị đã làm gì.
 
-## Website WordPress và website code riêng
+## Làm cùng Tấn Phát Digital
 
-Website WordPress nhiều plugin cần bảo trì thường xuyên hơn vì lỗ hổng plugin là nguyên nhân bị tấn công hàng đầu, xem [12 việc bảo mật WordPress](/bai-viet/bao-mat-website-wordpress-12-viec-can-lam/). Website Next.js dựng tĩnh ít việc hơn nhưng vẫn cần cập nhật thư viện, CMS, server và theo dõi Search Console.
-
-Tấn Phát Digital có cả hai dịch vụ: [bảo trì website](https://tanphatdigital.com/vi/services/dich-vu-bao-tri-website-tai-ho-chi-minh) với sao lưu hằng ngày, giám sát 24/7, sửa lỗi trong 24 giờ; và [chăm sóc website](https://tanphatdigital.com/vi/services/dich-vu-cham-soc-website) bổ sung cập nhật nội dung theo yêu cầu và báo cáo hằng tháng.
+Tấn Phát Digital tách rõ hai dịch vụ: [bảo trì website](https://tanphatdigital.com/vi/services/dich-vu-bao-tri-website-tai-ho-chi-minh) cho phần kỹ thuật (cập nhật, sao lưu, giám sát, xử lý sự cố) và [chăm sóc website](https://tanphatdigital.com/vi/services/dich-vu-cham-soc-website) cho phần nội dung và tăng trưởng, kèm báo cáo hằng tháng. Doanh nghiệp có thể chọn một hoặc kết hợp. Với mục tiêu tăng khách từ Google, xem thêm [dịch vụ SEO tổng thể](/bai-viet/dich-vu-seo-tong-the-gom-nhung-gi/) và [chọn hosting, VPS cho website](/bai-viet/chon-hosting-vps-cho-website-doanh-nghiep/).
